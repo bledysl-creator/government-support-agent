@@ -1,5 +1,5 @@
 """기업마당·K-Startup 공식 API에서 공고를 받아 data/raw/YYYY-MM-DD.json 으로 저장한다.
-판단은 하지 않는다. 판단·캘린더 등록·대시보드 갱신은 평일 9시 Claude 실행이 맡는다.
+판단은 하지 않는다. 판단·대시보드 갱신은 평일 9시 Claude 실행이 맡는다.
 인증키는 GitHub Secrets(BIZINFO_API_KEY, DATA_GO_KR_API_KEY)에서 읽는다. 키가 없으면 해당 수집처를 건너뛴다."""
 import json, os, sys, datetime, urllib.parse, urllib.request
 
