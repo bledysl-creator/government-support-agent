@@ -1,0 +1,1031 @@
+{
+ "collected_at": "2026-12-01T11:08+09:00",
+ "sources": {
+  "IRIS": {
+   "ok": true,
+   "tried": [
+    {
+     "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do",
+     "status": 200,
+     "links": 54,
+     "final": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do",
+     "title": "접수중 < 사업공고 < 범부처통합연구지원시스템(IRIS)",
+     "sample": ""
+    }
+   ],
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do",
+   "title": "접수중 < 사업공고 < 범부처통합연구지원시스템(IRIS)",
+   "links": [
+    {
+     "t": "본문으로 바로가기",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do#content"
+    },
+    {
+     "t": "주메뉴 바로가기",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do#gnb"
+    },
+    {
+     "t": "국가연구자정보시스템(NRI)",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do#"
+    },
+    {
+     "t": "전자평가시스템(EVAL)",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do#"
+    },
+    {
+     "t": "조사·분석입력시스템(SIMS)",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do#"
+    },
+    {
+     "t": "연구비통합관리시스템(Ezbaro)",
+     "h": "https://www.gaia.go.kr/"
+    },
+    {
+     "t": "연구비통합관리시스템(RCMS)",
+     "h": "https://www.rcms.go.kr/"
+    },
+    {
+     "t": "국가과학기술지식정보서비스(NTIS)",
+     "h": "https://www.ntis.go.kr/"
+    },
+    {
+     "t": "추진배경 및 근거",
+     "h": "https://www.iris.go.kr/contents/retrieveProplBasInfoView.do"
+    },
+    {
+     "t": "추진경과 및 내용",
+     "h": "https://www.iris.go.kr/contents/retrieveProplCnInfoView.do"
+    },
+    {
+     "t": "참여부처 및 기관",
+     "h": "https://www.iris.go.kr/contents/retrievePtcpGovdOrgnInfoView.do"
+    },
+    {
+     "t": "공모예고(사업일정)",
+     "h": "https://www.iris.go.kr/contents/retrieveAncmPrntcListView.do"
+    },
+    {
+     "t": "사업관련 서식·자료",
+     "h": "https://www.iris.go.kr/contents/retrieveCntnDataListView.do"
+    },
+    {
+     "t": "IRIS 사용 매뉴얼",
+     "h": "https://www.iris.go.kr/contents/retrieveOnlHlpInfoView.do"
+    },
+    {
+     "t": "국가R&D법령·매뉴얼",
+     "h": "https://www.ntis.go.kr/rndtrend/rndlaw/lawList.do"
+    },
+    {
+     "t": "연구비통합관리시스템(RCMS)",
+     "h": "https://www.iris.go.kr/contents/retrieveRndPlcyRCMSInfoView.do"
+    },
+    {
+     "t": "연구비통합관리시스템(Ezbaro)",
+     "h": "https://www.iris.go.kr/contents/retrieveRndPlcyEzBaroInfoView.do"
+    },
+    {
+     "t": "서비스 바로가기",
+     "h": "https://www.iris.go.kr/contents/retrieveRndPlcySiteInfoView.do"
+    },
+    {
+     "t": "국가과학기술지식정보서비스(NTIS)",
+     "h": "https://www.ntis.go.kr/ThMain.do"
+    },
+    {
+     "t": "기초학문자료센터(KRM)",
+     "h": "https://www.krm.or.kr/"
+    },
+    {
+     "t": "한국학술지인용색인(KCI)",
+     "h": "https://www.kci.go.kr/kciportal/main.kci"
+    },
+    {
+     "t": "국가 R&D 성과평가정보시스템(R&D PEIS)",
+     "h": "https://www.ntis.go.kr/rndeval/prog/othbc/intro/bzEvalGuidanceView.do"
+    },
+    {
+     "t": "국가연구자번호 조회API 신청",
+     "h": "https://www.iris.go.kr/contents/retrieveNriApiReq.do"
+    },
+    {
+     "t": "IRIS-기관 간 협약변경 연계",
+     "h": "https://www.iris.go.kr/contents/retrieveMisTransNoticeListView.do"
+    },
+    {
+     "t": "연계 담당자 신청",
+     "h": "https://www.iris.go.kr/contents/retrieveMisManagerReq.do"
+    },
+    {
+     "t": "추진배경 및 근거",
+     "h": "https://www.iris.go.kr/contents/retrieveProplBasInfoView.do"
+    },
+    {
+     "t": "추진경과 및 내용",
+     "h": "https://www.iris.go.kr/contents/retrieveProplCnInfoView.do"
+    },
+    {
+     "t": "참여부처 및 기관",
+     "h": "https://www.iris.go.kr/contents/retrievePtcpGovdOrgnInfoView.do"
+    },
+    {
+     "t": "공모예고(사업일정)",
+     "h": "https://www.iris.go.kr/contents/retrieveAncmPrntcListView.do"
+    },
+    {
+     "t": "사업관련 서식·자료",
+     "h": "https://www.iris.go.kr/contents/retrieveCntnDataListView.do"
+    },
+    {
+     "t": "IRIS 사용 매뉴얼",
+     "h": "https://www.iris.go.kr/contents/retrieveOnlHlpInfoView.do"
+    },
+    {
+     "t": "국가R&D법령·매뉴얼",
+     "h": "https://www.ntis.go.kr/rndtrend/rndlaw/lawList.do"
+    },
+    {
+     "t": "연구비통합관리시스템(RCMS)",
+     "h": "https://www.iris.go.kr/contents/retrieveRndPlcyRCMSInfoView.do"
+    },
+    {
+     "t": "연구비통합관리시스템(Ezbaro)",
+     "h": "https://www.iris.go.kr/contents/retrieveRndPlcyEzBaroInfoView.do"
+    },
+    {
+     "t": "서비스 바로가기",
+     "h": "https://www.iris.go.kr/contents/retrieveRndPlcySiteInfoView.do"
+    },
+    {
+     "t": "국가과학기술지식정보서비스(NTIS)",
+     "h": "https://www.ntis.go.kr/ThMain.do"
+    },
+    {
+     "t": "기초학문자료센터(KRM)",
+     "h": "https://www.krm.or.kr/"
+    },
+    {
+     "t": "한국학술지인용색인(KCI)",
+     "h": "https://www.kci.go.kr/kciportal/main.kci"
+    },
+    {
+     "t": "국가 R&D 성과평가정보시스템(R&D PEIS)",
+     "h": "https://www.ntis.go.kr/rndeval/prog/othbc/intro/bzEvalGuidanceView.do"
+    },
+    {
+     "t": "국가연구자번호 조회API 신청",
+     "h": "https://www.iris.go.kr/contents/retrieveNriApiReq.do"
+    },
+    {
+     "t": "IRIS-기관 간 협약변경 연계",
+     "h": "https://www.iris.go.kr/contents/retrieveMisTransNoticeListView.do"
+    },
+    {
+     "t": "연계 담당자 신청",
+     "h": "https://www.iris.go.kr/contents/retrieveMisManagerReq.do"
+    },
+    {
+     "t": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D)",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "2027년도 리더연구 후속과제 공모",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "2027년도 1차 개인기초연구(세종과학펠로우십(국내트랙)) 신규과제 공모",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "2027년도 1차 개인기초연구(핵심연구(유형A)) 신규과제 공모",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "2027년도 1차 개인기초연구(핵심연구(유형B)) 신규과제 공모",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "2027년도 1차 개인기초연구(핵심연구(유형C)) 신규과제 공모",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "2027년도 1차 개인기초연구(핵심연구(한우물파기 기초연구)) 신규과제 공모",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "2027년도 1차 개인기초연구(핵심연구(도약형)) 신규과제 공모",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "2027년도 1차 개인기초연구(신진연구(유형B)) 신규과제 공모",
+     "h": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do"
+    },
+    {
+     "t": "1877-2041042-862-1500고객센터",
+     "h": "https://www.iris.go.kr/contents/retrieveCusGuidView.do"
+    },
+    {
+     "t": "개인정보처리방침",
+     "h": "https://www.iris.go.kr/contents/retrievePrvcHdlg.do"
+    }
+   ],
+   "text": "본문으로 바로가기\n주메뉴 바로가기\nIRIS 시스템\nIRIS 관련사이트\nEnglish\n로그인\n회원가입\n통합검색어 입력\n \n통합검색\nIRIS 소개\n사업정보\n알림·소식\n참여소통\nR&D정보\nHome\n사업정보\n사업공지\n사업공고\n프린트하기\n사업공고\n접수예정\n접수중\n마감\n검색\n공고명\n검색\n소관부처 \n전체선택\n범부처\n과학기술정보통신부\n산업통상부\n중소벤처기업부\n국토교통부\n교육부\n기상청\n농림축산식품부\n농촌진흥청\n국가유산청\n문화체육관광부\n방위사업청\n보건복지부\n산림청\n식품의약품안전처\n원자력안전위원회\n해양수산부\n행정안전부\n기후에너지환경부\n법무부\n국방부\n고용노동부\n경찰청\n재정경제부\n소방청\n해양경찰청\n관세청\n조달청\n질병관리청\n개인정보보호위원회\n국민안전처\n대통령경호처\n우주항공청\n방송미디어통신위원회\n고준위 방사성폐기물 관리위원회\n전문기관 \n전체선택\n한국과학기술기획평가원\n한국연구재단\n국토교통과학기술진흥원\n중소기업기술정보진흥원\n정보통신기획평가원\n한국산업기술기획평가원\n한국산업기술진흥원\n한국에너지기술평가원\n한국보건산업진흥원\n농촌진흥청\n해양수산과학기술진흥원\n농림식품기술기획평가원\n한국환경산업기술원\n한국기상산업기술원\n식품의약품안전평가원\n국방기술품질원\n한국콘텐츠진흥원\n국립문화유산연구원\n한국원자력안전재단\n국립재난안전연구원\n한국임업진흥원\n재단법인 범부처의료기기연구개발사업단\n범부처재생의료기술개발사업단\n재단법인 국가신약개발재단\n한국농업기술진흥원\n과학기술사업화진흥원\n한국인터넷진흥원\n과학치안진흥센터\n한국탄소산업진흥원\n한국여성과학기술인육성재단\n혁신형소형모듈원자로기술개발사업단\n한국원자력연구원\n국립암센터\n연구개발특구진흥재단\n정보통신산업진흥원\n한국기초과학지원연구원\n나노종합기술원\n우주항공청\n소형모듈원자로규제연구추진단\n한국조달연구원\n한국산업안전보건공단\n한국에너지공단\n기술분야 \n전체선택\n수학\n물리학\n화학\n지구과학(지구/대기/해양/천문)\n생명과학\n농림수산식품\n보건의료\n기계\n재료\n화공\n전기/전자\n정보/통신\n에너지/자원\n원자력\n환경\n건설/교통\n뇌과학\n인지/감성과학\n과학기술과 인문사회\n문화예술체육학\n인문학\n사회과학\n\n전체15건 현재 페이지 1/2\n\n접수중\n다부처 > 정보통신산업진흥원\n2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D)\n공고번호 :과학기술정보통신부 공고 제2026-1123호\n공고일자 :2026-11-27\n공고상태 : 공고접수중\n공모유형 :지정공모\n접수중\n과학기술정보통신부 > 한국연구재단\n2027년도 리더연구 후속과제 공모\n공고번호 :NR_2026_092\n공고일자 :2026-11-09\n공고상태 : 공고접수중\n공모유형 :자유공모\n접수중\n과학기술정보통신부 > 한국연구재단\n2027년도 1차 개인기초연구(세종과학펠로우십(복귀·유치트랙)) 신규과제 공모\n공고번호 :과학기술정보통신부 공고 제2026-1069호\n공고일자 :2026-11-05\n공고상태 : 공고접수중\n공모유형 :자유공모\n접수중\n과학기술정보통신부 > 한국연구재단\n2027년도 1차 개인기초연구(세종과학펠로우십(국내트랙)) 신규과제 공모\n공고번호 :과학기술정보통신부 공고 제2026-1069호\n공고일자 :2026-11-05\n공고상태 : 공고접수중\n공모유형 :자유공모\n접수중\n과학기술정보통신부 > 한국연구재단\n2027년도 1차 개인기초연구(핵심연구(유형A)) 신규과제 공모\n공고번호 :과학기술정보통신부 공고 제 2026-1069호\n공고일자 :2026-11-05\n공고상태 : 공고접수중\n공모유형 :자유공모\n접수중\n과학기술정보통신부 > 한국연구재단\n2027년도 1차 개인기초연구(핵심연구(유형B)) 신규과제 공모\n공고번호 :과학기술정보통신부 공고 제 2026-1069호\n공고일자 :2026-11-05\n공고상태 : 공고접수중\n공모유형 :자유공모\n접수중\n과학기술정보통신부 > 한국연구재단\n2027년도 1차 개인기초연구(핵심연구(유형C)) 신규과제 공모\n공고번호 :과학기술정보통신부 공고 제 2026-1069호\n공고일자 :2026-11-05\n공고상태 : 공고접수중\n공모유형 :자유공모\n접수중\n과학기술정보통신부 > 한국연구재단\n2027년도 1차 개인기초연구(핵심연구(한우물파기 기초연구)) 신규과제 공모\n공고번호 :과학기술정보통신부 공고 제 2026-1069호\n공고일자 :2026-11-05\n공고상태 : 공고접수중\n공모유형 :자유공모\n접수중\n과학기술정보통신부 > 한국연구재단\n2027년도 1차 개인기초연구(핵심연구(도약형)) 신규과제 공모\n공고번호 :과학기술정보통신부 공고 제2026-1069호\n공고일자 :2026-11-05\n공고상태 : 공고접수중\n공모유형 :자유공모\n접수중\n과학기술정보통신부 > 한국연구재단\n2027년도 1차 개인기초연구(신진연구(유형B)) 신규과제 공모\n공고번호 :과학기술정보통신부 공고 제 2026-1069호\n공고일자 :2026-11-05\n공고상태 : 공고접수중\n공모유형 :자유공모\n접수중\n12\n상담챗봇\nQUICK\nTOP\n충청북도 음성군 맹동면 원중로 1339 한국과학기술기획평가원\n부가통화 1877-2041(평일 09시~18시)\n일반번호 042-862-1500(평일 09시~18시)\n관련부처 홈페이지 선택\n관련부처\n교육부\n국가유산청\n국토교통부\n과학기술정보통신부\n기상청\n농림축산식품부\n농촌진흥청\n문화체육관광부\n방위사업청\n보건복지부\n산림청\n산업통상부\n식품의약품안전처\n우주항공청\n원자력안전위원회\n중소벤처기업부\n해양수산부\n행정안전부\n기후에너지환경부\n이동\n전문기관 홈페이지 선택\n전문기관\n한국연구재단\n중소기업기술정보진흥원\n한국산업기술기획평가원\n한국보건산업진흥원\n정보통신기획평가원\n한국산업기술진흥원\n농촌진흥청\n한국에너지기술평가원\n국토교통과학기술진흥원\n연구개발특구진흥재단\n과학기술사업화진흥원\n농림식품기술기획평가원\n한국환경산업기술원\n해양수산과학기술진흥원\n재단법인 국가신약개발재단\n한국기초과학지원연구원(국가연구시설장비진흥센터)\n재단법인 범부처의료기기연구개발사업단\n우주항공청\n한국원자력안전재단\n한국콘텐츠진흥원\n범부처재생의료기술개발사업단\n한국임업진흥원\n한국농업기술진흥원\n국립암센터\n한국기상산업기술원\n과학치안진흥센터\n한국탄소산업진흥원\n소형모듈원자로규제연구추진단\n국립재난안전연구원\n나노종합기술원\n국립문화유산연구원\n혁신형소형모듈원자로기술개발사업단\n식품의약품안전평가원\n한국조달연구원\n한국원자력연구원\n한국인터넷진흥원\n국방기술품질원\n정보통신산업진흥원\n한국산업안전보건공단\n이동\n개인정보처리방침 공지사항 고객센터 이용안내"
+  },
+  "NIPA": {
+   "ok": true,
+   "tried": [
+    {
+     "url": "https://www.nipa.kr/home/2-2",
+     "status": 200,
+     "links": 107,
+     "final": "https://www.nipa.kr/home/2-2",
+     "title": "전략분야별 검색 - 사업공고 - 알림마당 - 정보통신산업진흥원",
+     "sample": ""
+    }
+   ],
+   "url": "https://www.nipa.kr/home/2-2",
+   "title": "전략분야별 검색 - 사업공고 - 알림마당 - 정보통신산업진흥원",
+   "links": [
+    {
+     "t": "국가·산업 전반의 인공지능 확산",
+     "h": "https://www.nipa.kr/home/bsnsAll/3"
+    },
+    {
+     "t": "지역산업 혁신과 SW신산업 육성 선도",
+     "h": "https://www.nipa.kr/home/bsnsAll/4"
+    },
+    {
+     "t": "ICT산업 글로벌 경쟁력 확보",
+     "h": "https://www.nipa.kr/home/bsnsAll/6"
+    },
+    {
+     "t": "NIPA발간자료",
+     "h": "https://www.nipa.kr/home/2-7-1-1"
+    },
+    {
+     "t": "법령 및 규정서식",
+     "h": "https://www.nipa.kr/home/2-8"
+    },
+    {
+     "t": "우리원 관련 웹사이트",
+     "h": "https://www.nipa.kr/home/2-9-1"
+    },
+    {
+     "t": "ESG 열린경영",
+     "h": "https://www.nipa.kr/home/3-1"
+    },
+    {
+     "t": "ESG 경영공시",
+     "h": "https://www.nipa.kr/home/3-1-2"
+    },
+    {
+     "t": "부패임직원현황공개",
+     "h": "https://www.nipa.kr/home/3-3-3"
+    },
+    {
+     "t": "윤리경영정책현황",
+     "h": "https://www.nipa.kr/home/3-3-4"
+    },
+    {
+     "t": "신고물품 처리결과공개",
+     "h": "https://www.nipa.kr/home/3-3-5"
+    },
+    {
+     "t": "인권경영 이행지침",
+     "h": "https://www.nipa.kr/home/3-4-3"
+    },
+    {
+     "t": "안전진단 결과공개",
+     "h": "https://www.nipa.kr/home/3-5-3"
+    },
+    {
+     "t": "핵심서비스 이행표준",
+     "h": "https://www.nipa.kr/home/3-6-2"
+    },
+    {
+     "t": "고객응대서비스 이행표준",
+     "h": "https://www.nipa.kr/home/3-6-3"
+    },
+    {
+     "t": "핵심서비스 이행표준 실적",
+     "h": "https://www.nipa.kr/home/3-6-4"
+    },
+    {
+     "t": "기업성장응답센터",
+     "h": "https://www.nipa.kr/home/3-7-1"
+    },
+    {
+     "t": "기업성장응답센터 소개",
+     "h": "https://www.nipa.kr/home/3-7-1"
+    },
+    {
+     "t": "기업민원보호헌장",
+     "h": "https://www.nipa.kr/home/3-7-2"
+    },
+    {
+     "t": "청탁금지법위반/부패신고",
+     "h": "https://www.nipa.kr/home/3-8-3"
+    },
+    {
+     "t": "복지보조금부정신고",
+     "h": "https://www.nipa.kr/home/3-8-5"
+    },
+    {
+     "t": "중소기업 옴부즈만",
+     "h": "https://www.nipa.kr/home/3-8-8"
+    },
+    {
+     "t": "감사계획 및 결과",
+     "h": "https://www.nipa.kr/home/3-9-1-1"
+    },
+    {
+     "t": "범죄유형별 형사처분 임직원 현황",
+     "h": "https://www.nipa.kr/home/3-9-2"
+    },
+    {
+     "t": "업무추진비 사용내역",
+     "h": "https://alio.go.kr/item/itemReportTerm.do?apbaId=C0394&reportFormRootNo=20701&disclosureNo="
+    },
+    {
+     "t": "정관 및 주요규정",
+     "h": "https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0394&reportFormRootNo=21110"
+    },
+    {
+     "t": "원규 제ㆍ개정 예고",
+     "h": "https://www.nipa.kr/home/3-9-6"
+    },
+    {
+     "t": "환경경영체계 확립(E)",
+     "h": "https://www.nipa.kr/home/3-10-6"
+    },
+    {
+     "t": "사회적책임경영 실현(S)",
+     "h": "https://www.nipa.kr/home/3-10-7"
+    },
+    {
+     "t": "투명·소통경영 강화(G)",
+     "h": "https://www.nipa.kr/home/3-10-8"
+    },
+    {
+     "t": "인사말 및 주요활동",
+     "h": "https://www.nipa.kr/home/4-1-1"
+    },
+    {
+     "t": "설립목적 및 연혁",
+     "h": "https://www.nipa.kr/home/4-2"
+    },
+    {
+     "t": "기관장 기고 및 인터뷰",
+     "h": "https://www.nipa.kr/home/4-4-2"
+    },
+    {
+     "t": "조직도 및 업무 안내",
+     "h": "https://www.nipa.kr/home/orgInfo"
+    },
+    {
+     "t": "정보공개제도란?",
+     "h": "https://www.nipa.kr/home/5-1-1"
+    },
+    {
+     "t": "불복구제절차방법",
+     "h": "https://www.nipa.kr/home/5-1-4"
+    },
+    {
+     "t": "공공기관 정보청구",
+     "h": "https://www.nipa.kr/home/5-1-5"
+    },
+    {
+     "t": "공공데이터개방안내",
+     "h": "https://www.nipa.kr/home/5-4-1"
+    },
+    {
+     "t": "국가·산업 전반의 인공지능 확산",
+     "h": "https://www.nipa.kr/home/bsnsAll/3"
+    },
+    {
+     "t": "지역산업 혁신과 SW신산업 육성 선도",
+     "h": "https://www.nipa.kr/home/bsnsAll/4"
+    },
+    {
+     "t": "ICT산업 글로벌 경쟁력 확보",
+     "h": "https://www.nipa.kr/home/bsnsAll/6"
+    },
+    {
+     "t": "NIPA발간자료",
+     "h": "https://www.nipa.kr/home/2-7-1-1"
+    },
+    {
+     "t": "법령 및 규정서식",
+     "h": "https://www.nipa.kr/home/2-8"
+    },
+    {
+     "t": "우리원 관련 웹사이트",
+     "h": "https://www.nipa.kr/home/2-9-1"
+    },
+    {
+     "t": "ESG 열린경영",
+     "h": "javascript:;"
+    },
+    {
+     "t": "ESG 경영공시",
+     "h": "https://www.nipa.kr/home/3-1-2"
+    },
+    {
+     "t": "부패임직원현황공개",
+     "h": "https://www.nipa.kr/home/3-3-3"
+    },
+    {
+     "t": "윤리경영정책현황",
+     "h": "https://www.nipa.kr/home/3-3-4"
+    },
+    {
+     "t": "신고물품 처리결과공개",
+     "h": "https://www.nipa.kr/home/3-3-5"
+    },
+    {
+     "t": "인권경영 이행지침",
+     "h": "https://www.nipa.kr/home/3-4-3"
+    },
+    {
+     "t": "안전진단 결과공개",
+     "h": "https://www.nipa.kr/home/3-5-3"
+    },
+    {
+     "t": "핵심서비스 이행표준",
+     "h": "https://www.nipa.kr/home/3-6-2"
+    },
+    {
+     "t": "고객응대서비스 이행표준",
+     "h": "https://www.nipa.kr/home/3-6-3"
+    },
+    {
+     "t": "핵심서비스 이행표준 실적",
+     "h": "https://www.nipa.kr/home/3-6-4"
+    },
+    {
+     "t": "기업성장응답센터",
+     "h": "https://www.nipa.kr/home/3-7-1"
+    },
+    {
+     "t": "기업성장응답센터 소개",
+     "h": "https://www.nipa.kr/home/3-7-1"
+    },
+    {
+     "t": "기업민원보호헌장",
+     "h": "https://www.nipa.kr/home/3-7-2"
+    },
+    {
+     "t": "청탁금지법위반/부패신고",
+     "h": "https://www.nipa.kr/home/3-8-3"
+    },
+    {
+     "t": "복지보조금부정신고",
+     "h": "https://www.nipa.kr/home/3-8-5"
+    },
+    {
+     "t": "중소기업 옴부즈만",
+     "h": "https://www.nipa.kr/home/3-8-8"
+    },
+    {
+     "t": "감사계획 및 결과",
+     "h": "https://www.nipa.kr/home/3-9-1-1"
+    },
+    {
+     "t": "범죄유형별 형사처분 임직원 현황",
+     "h": "https://www.nipa.kr/home/3-9-2"
+    },
+    {
+     "t": "업무추진비 사용내역",
+     "h": "https://alio.go.kr/item/itemReportTerm.do?apbaId=C0394&reportFormRootNo=20701&disclosureNo="
+    },
+    {
+     "t": "정관 및 주요규정",
+     "h": "https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0394&reportFormRootNo=21110"
+    },
+    {
+     "t": "원규 제ㆍ개정 예고",
+     "h": "https://www.nipa.kr/home/3-9-6"
+    },
+    {
+     "t": "환경경영체계 확립(E)",
+     "h": "https://www.nipa.kr/home/3-10-6"
+    },
+    {
+     "t": "사회적책임경영 실현(S)",
+     "h": "https://www.nipa.kr/home/3-10-7"
+    },
+    {
+     "t": "투명·소통경영 강화(G)",
+     "h": "https://www.nipa.kr/home/3-10-8"
+    },
+    {
+     "t": "인사말 및 주요활동",
+     "h": "https://www.nipa.kr/home/4-1-1"
+    },
+    {
+     "t": "설립목적 및 연혁",
+     "h": "https://www.nipa.kr/home/4-2"
+    },
+    {
+     "t": "기관장 기고 및 인터뷰",
+     "h": "https://www.nipa.kr/home/4-4-2"
+    },
+    {
+     "t": "조직도 및 업무 안내",
+     "h": "https://www.nipa.kr/home/orgInfo"
+    },
+    {
+     "t": "정보공개제도란?",
+     "h": "https://www.nipa.kr/home/5-1-1"
+    },
+    {
+     "t": "불복구제절차방법",
+     "h": "https://www.nipa.kr/home/5-1-4"
+    },
+    {
+     "t": "공공기관 정보청구",
+     "h": "https://www.nipa.kr/home/5-1-5"
+    },
+    {
+     "t": "공공데이터개방안내",
+     "h": "https://www.nipa.kr/home/5-4-1"
+    },
+    {
+     "t": "ESG 열린경영",
+     "h": "https://www.nipa.kr/home/3-1"
+    },
+    {
+     "t": "NIPA발간자료",
+     "h": "https://www.nipa.kr/home/2-7-1-1"
+    },
+    {
+     "t": "법령 및 규정서식",
+     "h": "https://www.nipa.kr/home/2-8"
+    },
+    {
+     "t": "우리원 관련 웹사이트",
+     "h": "https://www.nipa.kr/home/2-9-1"
+    },
+    {
+     "t": "전략분야별 검색",
+     "h": "https://www.nipa.kr/home/2-2?tab=1"
+    },
+    {
+     "t": "지원분야별 검색",
+     "h": "https://www.nipa.kr/home/2-2?tab=2"
+    },
+    {
+     "t": "「첨단 GPU 활용 지원 사업」베타서비스 참여자 모집 공고",
+     "h": "https://www.nipa.kr/home/2-2/17006"
+    },
+    {
+     "t": "2027년 월드프렌즈코리아 NIPA자문단 종합관리센터 운영기관 모집공고",
+     "h": "https://www.nipa.kr/home/2-2/16982"
+    },
+    {
+     "t": "2026년「첨단 GPU 활용 지원 사업」 베타서비스 참여자 모집 공모 안내 (산학연 지원)",
+     "h": "https://www.nipa.kr/home/2-2/16976"
+    },
+    {
+     "t": "2026년 한-두바이 AI 사이버보안 포럼 운영 용역 모집- 잠정 중단 안내",
+     "h": "https://www.nipa.kr/home/2-2/16969"
+    },
+    {
+     "t": "하노이 IT지원센터‘26년 하반기 추가 입주기업 모집 공고",
+     "h": "https://www.nipa.kr/home/2-2/16967"
+    },
+    {
+     "t": "2026년도 고용노동부(안전보건공단) 연계 스마트 안전장비지원 품목 등록 시행계획 공고 2차",
+     "h": "https://www.nipa.kr/home/2-2/16952"
+    },
+    {
+     "t": "2026년도 한-베트남 AI 디지털 포럼 전시 및 비즈니스 매칭 부스 참가기업 모집",
+     "h": "https://www.nipa.kr/home/2-2/16953"
+    },
+    {
+     "t": "2026 인도 BTS(Bengaluru Tech Summit) 전시회 참가 기업 모집",
+     "h": "https://www.nipa.kr/home/2-2/16931"
+    },
+    {
+     "t": "2026년도 한-베트남 AI·디지털 포럼 운영 대행 용역 입찰공고",
+     "h": "https://www.nipa.kr/home/2-2/16922"
+    },
+    {
+     "t": "2026년 아태 AI 특화지구(AHAP) 조성 사업 공고",
+     "h": "https://www.nipa.kr/home/2-2/16921"
+    },
+    {
+     "t": "2023 혁신도시 활성화 및 지역균형발전 우수사례 추진기관 선정 표창",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dt20.png"
+    },
+    {
+     "t": "2022 가족친화우수기관 표창",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dtl7.png"
+    },
+    {
+     "t": "2022 지역문제해결 플랫폼 표창",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dtl8.png"
+    },
+    {
+     "t": "2022 대한적십자사 포장증",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dtl10.jpg"
+    },
+    {
+     "t": "2022 K-스마트 교육 시범도시 구축 표창 (진천군)",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dtl9.png"
+    },
+    {
+     "t": "2020 혁신도시 10대 협업과제 선정 및 최우수 (전국1위) 평가 (관계부처합동/국토부)",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dtl1.png"
+    },
+    {
+     "t": "2020 진로교육 유공 장관표창(교육부)",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dtl2.png"
+    },
+    {
+     "t": "2020 K-스마트교육 시범도시 구축사업 군정발전 공로상 (진천군)",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dtl3.png"
+    },
+    {
+     "t": "2019 혁신도시 우수사례 장관 표창(국토부)",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dtl5.png"
+    },
+    {
+     "t": "2019 진천군장애인복지관 감사패",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/popup_slide_dtl6.png"
+    },
+    {
+     "t": "부패·갑질·인권피해 신고",
+     "h": "https://www.redwhistle.org/report/report.asp?organ=7699&RType=1"
+    },
+    {
+     "t": "(사)한국장애인단체총연합회 한국웹접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)",
+     "h": "https://www.nipa.kr/humanframe/theme/home/assets/img/2026-0425-NIPA.png"
+    },
+    {
+     "t": "홈페이지 개선의견",
+     "h": "https://www.nipa.kr/home/6-5"
+    },
+    {
+     "t": "개인정보처리방침",
+     "h": "https://www.nipa.kr/home/6-2"
+    },
+    {
+     "t": "고정형 영상정보처리기기운영·관리방침",
+     "h": "https://www.nipa.kr/home/6-3"
+    }
+   ],
+   "text": "본문 바로가기\n주요사업\n알림마당\nESG 열린경영\nNIPA소개\n정보공개\n전체검색 열기 ENG 전체메뉴\n알림마당\n홈\n알림마당\n사업공고\n인쇄하기\n공유하기\n사업공고\n\n전략분야별 검색\n\n \n\n지원분야별 검색\n\n \n\n키워드검색\n\n검색영역선택\n전체\n국가·산업 전반의 인공지능 확산\n지역산업 혁신과 SW신산업 육성 선도\nICT산업 글로벌 경쟁력 확보\n \n검색어 입력\n 검색\n최근 등록일\n|\nD-day\n[사업공고] 번호, 남은신청기간, 공고제목, 사업명, 신청기간, 작성자, 작성일자 순으로 정보를 제공합니다.\n346\t종료\t\n「첨단 GPU 활용 지원 사업」베타서비스 참여자 모집 공고\nAI컴퓨팅자원 활용기반 강화사업 (첨단 GPU 활용 지원) 신청기간 : 2026-11-19 11:00 ~ 2026-11-24 15:00\n\t예경민\t2026-11-19\n345\t종료\t\n2027년 월드프렌즈코리아 NIPA자문단 종합관리센터 운영기관 모집공고\n월드프렌즈 NIPA 자문단 해외파견 신청기간 : 2026-10-30 12:00 ~ 2026-11-30 15:00\n\t이윤경\t2026-10-30\n344\t종료\t\n2026년「첨단 GPU 활용 지원 사업」 베타서비스 참여자 모집 공모 안내 (산학연 지원)\nAI컴퓨팅자원 활용기반 강화사업 (첨단 GPU 활용 지원) 신청기간 : 2026-10-23 15:00 ~ 2026-10-28 15:00\n\t예경민\t2026-10-23\n343\t종료\t\n2026년 한-두바이 AI 사이버보안 포럼 운영 용역 모집- 잠정 중단 안내\n해외IT지원센터(UAE) 운영 신청기간 : 2026-10-15 08:00 ~ 2026-11-04 22:00\n\t류한샘\t2026-10-15\n342\t종료\t\n하노이 IT지원센터‘26년 하반기 추가 입주기업 모집 공고\n해외IT지원센터(하노이) 운영 신청기간 : 2026-10-08 14:09 ~ 2026-10-22 23:00\n\t이지수\t2026-10-08\n341\t종료\t\n2026년도 고용노동부(안전보건공단) 연계 스마트 안전장비지원 품목 등록 시행계획 공고 2차\n디지털 안전 선도모델 개발 신청기간 : 2026-10-01 09:00 ~ 2026-10-30 13:00\n\t한상진\t2026-10-01\n340\t종료\t\n2026년도 한-베트남 AI 디지털 포럼 전시 및 비즈니스 매칭 부스 참가기업 모집\n해외IT지원센터(하노이) 운영 신청기간 : 2026-09-29 09:00 ~ 2026-10-10 23:00\n\t김지환\t2026-09-29\n339\t종료\t\n2026 인도 BTS(Bengaluru Tech Summit) 전시회 참가 기업 모집\n한인도SW상생협력센터 운영 신청기간 : 2026-09-11 16:52 ~ 2026-09-30 23:00\n\t홍지명\t2026-09-11\n338\t종료\t\n2026년도 한-베트남 AI·디지털 포럼 운영 대행 용역 입찰공고\n해외IT지원센터(하노이) 운영 신청기간 : 2026-09-04 10:00 ~ 2026-09-15 14:00\n\t김지환\t2026-09-04\n337\t종료\t\n2026년 아태 AI 특화지구(AHAP) 조성 사업 공고\nAI 특화지구 조성(AHAP) 신청기간 : 2026-09-03 15:00 ~ 2026-09-23 15:00\n\t박진홍\t2026-09-03\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n만족도 조사\n\n 이 페이지에서 제공하는 정보에 대하여 어느 정도 만족하셨습니까?\n\n매우불만족 \n불만족 \n보통 \n만족 \n매우만족  의견등록\n \n \n \n \nNIPA표창 이전 슬라이드\n2023 혁신도시 활성화 및\n지역균형발전 우수사례\n추진기관 선정 표창\n2022 가족친화우수기관\n표창\n2022 지역문제해결\n플랫폼 표창\n2022 대한적십자사\n포장증\n2022 K-스마트 교육\n시범도시 구축\n표창 (진천군)\n2020 혁신도시 10대\n협업과제 선정 및 최우수\n(전국1위) 평가\n(관계부처합동/국토부)\n2020 진로교육 유공\n장관표창(교육부)\n2020 K-스마트교육\n시범도시 구축사업\n군정발전 공로상 (진천군)\n2019 혁신도시 우수사례\n장관 표창(국토부)\n2019 진천군장애인복지관\n감사패\nNIPA표창 다음 슬라이드\n[27872] 충청북도 진천군 덕산읍 정통로10\n대표전화 043-931-5000\n팩스 043-931-5129\n\nCopyright © 2022 NIPA All Right Reserved.\n\n부패·갑질·인권피해 신고\n공익신고·보호\n(사)한국장애인단체총연합회 한국웹접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)\n홈페이지 개선의견\n찾아오시는길\n개인정보처리방침\n고정형 영상정보처리기기운영·관리방침"
+  },
+  "K-Startup_웹": {
+   "ok": true,
+   "tried": [
+    {
+     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+     "status": 200,
+     "links": 82,
+     "final": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+     "title": "K-Startup 창업지원포털>사업공고>모집중",
+     "sample": ""
+    }
+   ],
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+   "title": "K-Startup 창업지원포털>사업공고>모집중",
+   "links": [
+    {
+     "t": "통합회원 로그인",
+     "h": "https://www.k-startup.go.kr/imsso/login.do?anyidLginUseYn=N&snsLoginYn=N&returnUrl="
+    },
+    {
+     "t": "페이스북 새창으로 열기",
+     "h": "https://facebook.com/startup.go.kr"
+    },
+    {
+     "t": "블로그 새창으로 열기",
+     "h": "https://blog.naver.com/k-startup"
+    },
+    {
+     "t": "통합회원 로그인",
+     "h": "https://www.k-startup.go.kr/imsso/login.do?anyidLginUseYn=N&snsLoginYn=N&returnUrl="
+    },
+    {
+     "t": "2026년 창업지원사업 통합공고",
+     "h": "https://www.k-startup.go.kr/web/contents/webFSBIPBANC.do"
+    },
+    {
+     "t": "기술개발(R&D)",
+     "h": "https://www.k-startup.go.kr/web/contents/webRND.do"
+    },
+    {
+     "t": "시설ㆍ공간ㆍ보육",
+     "h": "https://www.k-startup.go.kr/web/contents/webFC_SP_NR.do"
+    },
+    {
+     "t": "멘토링ㆍ컨설팅ㆍ교육",
+     "h": "https://www.k-startup.go.kr/web/contents/webMNT_CNS.do"
+    },
+    {
+     "t": "K-Startup Issue & Trend",
+     "h": "https://www.k-startup.go.kr/web/contents/webKSTARTUP_ISSE_TRD.do"
+    },
+    {
+     "t": "창업통계ㆍ연구자료",
+     "h": "https://www.k-startup.go.kr/web/contents/webFND_STATS_RSCH_DATA.do"
+    },
+    {
+     "t": "글로벌 K-파운더 네트워크",
+     "h": "https://www.k-startup.go.kr/web/contents/webGLBL_KF_BUSI_INTR.do"
+    },
+    {
+     "t": "현지 네트워크 및 가이드",
+     "h": "https://www.k-startup.go.kr/web/contents/webGLBL_KF_LOCAL_NET.do"
+    },
+    {
+     "t": "창업사업 시스템 매뉴얼",
+     "h": "https://www.k-startup.go.kr/web/contents/webFBMN.do"
+    },
+    {
+     "t": "벤처투자 부당행위 신고",
+     "h": "https://www.kvic.or.kr/customer-center/report/vc-unfair-report"
+    },
+    {
+     "t": "전체 메뉴 열기",
+     "h": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do#"
+    },
+    {
+     "t": "2026년 창업지원사업 통합공고",
+     "h": "https://www.k-startup.go.kr/web/contents/webFSBIPBANC.do"
+    },
+    {
+     "t": "기술개발(R&D)",
+     "h": "https://www.k-startup.go.kr/web/contents/webRND.do"
+    },
+    {
+     "t": "시설ㆍ공간ㆍ보육",
+     "h": "https://www.k-startup.go.kr/web/contents/webFC_SP_NR.do"
+    },
+    {
+     "t": "멘토링ㆍ컨설팅ㆍ교육",
+     "h": "https://www.k-startup.go.kr/web/contents/webMNT_CNS.do"
+    },
+    {
+     "t": "K-Startup Issue & Trend",
+     "h": "https://www.k-startup.go.kr/web/contents/webKSTARTUP_ISSE_TRD.do"
+    },
+    {
+     "t": "창업통계ㆍ연구자료",
+     "h": "https://www.k-startup.go.kr/web/contents/webFND_STATS_RSCH_DATA.do"
+    },
+    {
+     "t": "글로벌 K-파운더 네트워크",
+     "h": "https://www.k-startup.go.kr/web/contents/webGLBL_KF_BUSI_INTR.do"
+    },
+    {
+     "t": "현지 네트워크 및 가이드",
+     "h": "https://www.k-startup.go.kr/web/contents/webGLBL_KF_LOCAL_NET.do"
+    },
+    {
+     "t": "창업사업 시스템 매뉴얼",
+     "h": "https://www.k-startup.go.kr/web/contents/webFBMN.do"
+    },
+    {
+     "t": "벤처투자 부당행위 신고",
+     "h": "https://www.kvic.or.kr/customer-center/report/vc-unfair-report"
+    },
+    {
+     "t": "중소벤처24 증명서 및 사업신청 통화서비스 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/main/magicsso/requestConnect.jsp"
+    },
+    {
+     "t": "소상공인지식배움터 소상공인 단계별 맞춤형 교육 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sso.sbiz.or.kr/magicsso/requestConnect.jsp?RelayState=/sso/agentLoginAction.do?reqSite=edu"
+    },
+    {
+     "t": "기술보호울타리 기술보호 정부사업 정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.ultari.go.kr/magicsso/requestConnect.jsp"
+    },
+    {
+     "t": "기업마당 중소기업 지원정책 정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.bizinfo.go.kr/magicsso/requestConnect.jsp"
+    },
+    {
+     "t": "산학연플러스 산학연 협력 정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://plus.auri.go.kr/magicsso/requestConnect.jsp"
+    },
+    {
+     "t": "상권정보시스템 업종별 상권분석 정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sso.sbiz.or.kr/magicsso/requestConnect.jsp?RelayState=/sso/agentLoginAction.do?reqSite=sg"
+    },
+    {
+     "t": "소상공인마당 창업 및 운영 정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sso.sbiz.or.kr/magicsso/requestConnect.jsp?RelayState=/sso/agentLoginAction.do?reqSite=sbiz"
+    },
+    {
+     "t": "스마트공장사업관리시스템 스마트공장 시스템 사업 정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smart-factory.kr/magicsso/requestConnect.jsp"
+    },
+    {
+     "t": "중소기업 기술개발사업 종합관리시스템 기술개발지원사업 정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smtech.go.kr/front/magicsso/requestConnect.jsp"
+    },
+    {
+     "t": "중소기업 인력지원사업 종합관리시스템 인력 지원사업 정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/sanhakin/magicsso/requestConnect.jsp?RelayState=/sanhakin/connApi/connClient.jsp"
+    },
+    {
+     "t": "중소기업현황정보시스템 중소기업확인서 신청 및 발급 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sminfo.mss.go.kr/magicsso/requestConnect.jsp"
+    },
+    {
+     "t": "중소벤처기업진흥공단 기업 자금 운영지원 정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.kosmes.or.kr/magicsso/requestConnect.jsp"
+    },
+    {
+     "t": "창업보육센터 네트워크시스템 창업지원 종합정보 제공",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/binet/magicsso/requestConnect.jsp?RelayState=https://www.smes.go.kr/binet/connApi/connClient.jsp"
+    },
+    {
+     "t": "창업기업 확인시스템 창업기업 확인시스템",
+     "h": "https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://cert.k-startup.go.kr/magicsso/requestConnect.jsp?RelayState=/uat/uia/ssoLoginByCi.do"
+    },
+    {
+     "t": "중소벤처24 통합회원 가입하기",
+     "h": "https://www.smes.go.kr/main/mber/selectMemberType"
+    },
+    {
+     "t": "시설ㆍ공간ㆍ보육 D-10 마감일자 2026-12-11 2026 SVC Seoul Membership(Global) Recruitment Announcement 2026 SVC Seoul Membership(Global) Recruitment Announcement 창업진흥원 조회 98,193",
+     "h": "javascript:go_view(178803);"
+    },
+    {
+     "t": "사업화 D-395 마감일자 2027-12-31 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 (Announcement on the Call for Applications for Recommendation for Special Naturalization of Outstanding Private-Sector Talent) 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 창업진흥원 조회 96,264",
+     "h": "javascript:go_view(176286);"
+    },
+    {
+     "t": "사업화 D-30 마감일자 2026-12-31 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 235,446",
+     "h": "javascript:go_view(176076);"
+    },
+    {
+     "t": "사업화 D-30 마감일자 2026-12-31 2026년 중앙부처 및 지자체 창업지원사업 통합공고 2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 346,423",
+     "h": "javascript:go_view(175783);"
+    },
+    {
+     "t": "인력 D-395 마감일자 2027-12-31 [Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa” Announcement on Application for Recommendations for the “Startup Korea Special Visa” 창업진흥원 조회 153,846",
+     "h": "javascript:go_view(171419);"
+    },
+    {
+     "t": "멘토링ㆍ컨설팅ㆍ교육 D-6 마감일자 2026-12-07 스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 7,680",
+     "h": "javascript:go_view(179914);"
+    },
+    {
+     "t": "글로벌 D-27 마감일자 2026-12-28 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 창업진흥원 조회 11,563",
+     "h": "javascript:go_view(179887);"
+    },
+    {
+     "t": "멘토링ㆍ컨설팅ㆍ교육 D-10 마감일자 2026-12-11 신산업 분야 및 시장전문가 예비위원단 공개모집 신산업 분야 및 시장전문가 예비위원단 공개모집 창업진흥원 조회 49,755",
+     "h": "javascript:go_view(179698);"
+    },
+    {
+     "t": "시설ㆍ공간ㆍ보육 D-10 마감일자 2026-12-11 2026 SVC Seoul 멤버십(확장형) 모집공고 2026 SVC Seoul 멤버십(확장형) 모집공고 창업진흥원 조회 116,238",
+     "h": "javascript:go_view(178802);"
+    },
+    {
+     "t": "시설ㆍ공간ㆍ보육 D-10 마감일자 2026-12-11 2026 SVC Seoul Membership(Global) Recruitment Announcement 2026 SVC Seoul Membership(Global) Recruitment Announcement 창업진흥원 조회 98,193",
+     "h": "javascript:go_view(178803);"
+    },
+    {
+     "t": "사업화 D-395 마감일자 2027-12-31 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 (Announcement on the Call for Applications for Recommendation for Special Naturalization of Outstanding Private-Sector Talent) 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 창업진흥원 조회 96,264",
+     "h": "javascript:go_view(176286);"
+    },
+    {
+     "t": "사업화 D-30 마감일자 2026-12-31 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 235,446",
+     "h": "javascript:go_view(176076);"
+    },
+    {
+     "t": "사업화 D-30 마감일자 2026-12-31 2026년 중앙부처 및 지자체 창업지원사업 통합공고 2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 346,423",
+     "h": "javascript:go_view(175783);"
+    },
+    {
+     "t": "인력 D-395 마감일자 2027-12-31 [Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa” Announcement on Application for Recommendations for the “Startup Korea Special Visa” 창업진흥원 조회 153,846",
+     "h": "javascript:go_view(171419);"
+    },
+    {
+     "t": "멘토링ㆍ컨설팅ㆍ교육 D-6 마감일자 2026-12-07 스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 7,680",
+     "h": "javascript:go_view(179914);"
+    },
+    {
+     "t": "글로벌 D-27 마감일자 2026-12-28 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 창업진흥원 조회 11,563",
+     "h": "javascript:go_view(179887);"
+    },
+    {
+     "t": "멘토링ㆍ컨설팅ㆍ교육 D-10 마감일자 2026-12-11 신산업 분야 및 시장전문가 예비위원단 공개모집 신산업 분야 및 시장전문가 예비위원단 공개모집 창업진흥원 조회 49,755",
+     "h": "javascript:go_view(179698);"
+    },
+    {
+     "t": "시설ㆍ공간ㆍ보육 D-10 마감일자 2026-12-11 2026 SVC Seoul 멤버십(확장형) 모집공고 2026 SVC Seoul 멤버십(확장형) 모집공고 창업진흥원 조회 116,238",
+     "h": "javascript:go_view(178802);"
+    },
+    {
+     "t": "시설ㆍ공간ㆍ보육 D-10 마감일자 2026-12-11 2026 SVC Seoul Membership(Global) Recruitment Announcement 2026 SVC Seoul Membership(Global) Recruitment Announcement 창업진흥원 조회 98,193",
+     "h": "javascript:go_view(178803);"
+    },
+    {
+     "t": "사업화 D-395 마감일자 2027-12-31 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 (Announcement on the Call for Applications for Recommendation for Special Naturalization of Outstanding Private-Sector Talent) 민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 창업진흥원 조회 96,264",
+     "h": "javascript:go_view(176286);"
+    },
+    {
+     "t": "사업화 D-30 마감일자 2026-12-31 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 235,446",
+     "h": "javascript:go_view(176076);"
+    },
+    {
+     "t": "사업화 D-30 마감일자 2026-12-31 2026년 중앙부처 및 지자체 창업지원사업 통합공고 2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 346,423",
+     "h": "javascript:go_view(175783);"
+    },
+    {
+     "t": "인력 D-395 마감일자 2027-12-31 [Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa” Announcement on Application for Recommendations for the “Startup Korea Special Visa” 창업진흥원 조회 153,846",
+     "h": "javascript:go_view(171419);"
+    },
+    {
+     "t": "중앙부처 · 지자체 · 공공기관",
+     "h": "javascript:fn_pbancClssCd_click('PBC010');"
+    },
+    {
+     "t": "민간기관 · 교육기관",
+     "h": "javascript:fn_pbancClssCd_click('PBC020');"
+    },
+    {
+     "t": "2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집 새로운게시글",
+     "h": "javascript:go_view(179920);"
+    },
+    {
+     "t": "2027년 DDM 청년창업센터 유니콘 신규 입주기업 모집 새로운게시글",
+     "h": "javascript:go_view(179916);"
+    },
+    {
+     "t": "2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고 새로운게시글",
+     "h": "javascript:go_view(179921);"
+    },
+    {
+     "t": "2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집 새로운게시글",
+     "h": "javascript:go_view(179923);"
+    },
+    {
+     "t": "2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고 새로운게시글",
+     "h": "javascript:go_view(179911);"
+    },
+    {
+     "t": "2026년 한국외대 창업보육센터 입주기업 모집 공고 새로운게시글",
+     "h": "javascript:go_view(179919);"
+    },
+    {
+     "t": "[부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로그램 모집 공고(재공고) 새로운게시글",
+     "h": "javascript:go_view(179918);"
+    },
+    {
+     "t": "대구콘텐츠기업지원센터 2026년 4차 입주기업 모집 새로운게시글",
+     "h": "javascript:go_view(179915);"
+    },
+    {
+     "t": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집",
+     "h": "javascript:go_view(179914);"
+    },
+    {
+     "t": "여주(인천)휴게소 청년창업매장 입점자 모집공고",
+     "h": "javascript:go_view(179909);"
+    },
+    {
+     "t": "[알파브라더스] 「2026 충청 스타트업 벤처포럼」 3회차-파트너링 참가 기업 모집",
+     "h": "javascript:go_view(179889);"
+    },
+    {
+     "t": "스담스담 13회차 참석자 모집",
+     "h": "javascript:go_view(179880);"
+    },
+    {
+     "t": "『춘천시 1인 창조기업 지원센터 입주기업 모집 』공고 (11월)",
+     "h": "javascript:go_view(179897);"
+    },
+    {
+     "t": "[한양대학교] AI 창업 인사이트 특강 참가자 모집(12/2(수) 18:00)",
+     "h": "javascript:go_view(179899);"
+    },
+    {
+     "t": "「유니콘 랩(U-Lab) 대구」2026년 3차 입주기업 모집 공고",
+     "h": "javascript:go_view(179903);"
+    },
+    {
+     "t": "개인정보처리방침",
+     "h": "https://www.k-startup.go.kr/web/contents/webPRVC_PRCS_PLCY.do"
+    },
+    {
+     "t": "홈페이지 바로가기",
+     "h": "https://www.k-startup.go.kr/"
+    }
+   ],
+   "text": "본문 바로가기\n중소벤처기업부\n창업진흥원\n사업신청관리\n자주하는 질문\n로그인\n회원가입\n 통합회원 로그인\n페이스북 새창으로 열기\n블로그 새창으로 열기\n사업소개\n사업공고\n알림마당\n고객센터\n검색하기\n전체 메뉴 열기\n홈\n 사업공고 모집중\n모집중\n예비 창업자와 창업기업을 위한 창업지원사업공고를 확인하실 수 있습니다.\nURL복사 \n인쇄\n페이스북\n트위터\n카카오톡\nRSS 피드\n스크랩\n시설ㆍ공간ㆍ보육 D-10\n\n마감일자 2026-12-11\n\n2026 SVC Seoul Membership(Global) Recruitment Announcement\n\n2026 SVC Seoul Membership(Global) Recruitment Announcement 창업진흥원 조회 98,193\n사업화 D-395\n\n마감일자 2027-12-31\n\n민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 (Announcement on the Call for Applications for Recommendation for Special Naturalization of Outstanding Private-Sector Talent)\n\n민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고  창업진흥원 조회 96,264\n사업화 D-30\n\n마감일자 2026-12-31\n\n2026년 팁스(TIPS) 창업기업 지원계획 수정 공고\n\n2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 235,446\n사업화 D-30\n\n마감일자 2026-12-31\n\n2026년 중앙부처 및 지자체 창업지원사업 통합공고\n\n2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 346,423\n인력 D-395\n\n마감일자 2027-12-31\n\n[Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa”\n\nAnnouncement on Application for Recommendations for the “Startup Korea Special Visa” 창업진흥원 조회 153,846\n멘토링ㆍ컨설팅ㆍ교육 D-6\n\n마감일자 2026-12-07\n\n스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집\n\n스타트업법률지원 창업진흥원 조회 7,680\n글로벌 D-27\n\n마감일자 2026-12-28\n\n2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고\n\n2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 창업진흥원 조회 11,563\n멘토링ㆍ컨설팅ㆍ교육 D-10\n\n마감일자 2026-12-11\n\n신산업 분야 및 시장전문가 예비위원단 공개모집\n\n신산업 분야 및 시장전문가 예비위원단 공개모집 창업진흥원 조회 49,755\n시설ㆍ공간ㆍ보육 D-10\n\n마감일자 2026-12-11\n\n2026 SVC Seoul 멤버십(확장형) 모집공고\n\n2026 SVC Seoul 멤버십(확장형) 모집공고 창업진흥원 조회 116,238\n시설ㆍ공간ㆍ보육 D-10\n\n마감일자 2026-12-11\n\n2026 SVC Seoul Membership(Global) Recruitment Announcement\n\n2026 SVC Seoul Membership(Global) Recruitment Announcement 창업진흥원 조회 98,193\n사업화 D-395\n\n마감일자 2027-12-31\n\n민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 (Announcement on the Call for Applications for Recommendation for Special Naturalization of Outstanding Private-Sector Talent)\n\n민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고  창업진흥원 조회 96,264\n사업화 D-30\n\n마감일자 2026-12-31\n\n2026년 팁스(TIPS) 창업기업 지원계획 수정 공고\n\n2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 235,446\n사업화 D-30\n\n마감일자 2026-12-31\n\n2026년 중앙부처 및 지자체 창업지원사업 통합공고\n\n2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 346,423\n인력 D-395\n\n마감일자 2027-12-31\n\n[Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa”\n\nAnnouncement on Application for Recommendations for the “Startup Korea Special Visa” 창업진흥원 조회 153,846\n멘토링ㆍ컨설팅ㆍ교육 D-6\n\n마감일자 2026-12-07\n\n스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집\n\n스타트업법률지원 창업진흥원 조회 7,680\n글로벌 D-27\n\n마감일자 2026-12-28\n\n2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고\n\n2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고 창업진흥원 조회 11,563\n멘토링ㆍ컨설팅ㆍ교육 D-10\n\n마감일자 2026-12-11\n\n신산업 분야 및 시장전문가 예비위원단 공개모집\n\n신산업 분야 및 시장전문가 예비위원단 공개모집 창업진흥원 조회 49,755\n시설ㆍ공간ㆍ보육 D-10\n\n마감일자 2026-12-11\n\n2026 SVC Seoul 멤버십(확장형) 모집공고\n\n2026 SVC Seoul 멤버십(확장형) 모집공고 창업진흥원 조회 116,238\n시설ㆍ공간ㆍ보육 D-10\n\n마감일자 2026-12-11\n\n2026 SVC Seoul Membership(Global) Recruitment Announcement\n\n2026 SVC Seoul Membership(Global) Recruitment Announcement 창업진흥원 조회 98,193\n사업화 D-395\n\n마감일자 2027-12-31\n\n민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고 (Announcement on the Call for Applications for Recommendation for Special Naturalization of Outstanding Private-Sector Talent)\n\n민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고  창업진흥원 조회 96,264\n사업화 D-30\n\n마감일자 2026-12-31\n\n2026년 팁스(TIPS) 창업기업 지원계획 수정 공고\n\n2026년 팁스(TIPS) 창업기업 지원계획 수정 공고 창업진흥원 조회 235,446\n사업화 D-30\n\n마감일자 2026-12-31\n\n2026년 중앙부처 및 지자체 창업지원사업 통합공고\n\n2026년 중앙부처 및 지자체 창업지원사업 통합공고 창업진흥원 조회 346,423\n인력 D-395\n\n마감일자 2027-12-31\n\n[Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa”\n\nAnnouncement on Application for Recommendations for the “Startup Korea Special Visa” 창업진흥원 조회 153,846\n12345\n이전\n \n정지\n \n다음\n중앙부처 · 지자체 · 공공기관\n민간기관 · 교육기관\n검색어 입력\n초기화\n상세검색\n정렬 유형 선택\n공고등록순\n공고시작일순(오름차순)\n공고시작일순(내림차순)\n공고마감순\n공공 시설ㆍ공간ㆍ보육 D-33 \n\n2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집\n\n 새로운게시글\n2027년 경기창업혁신공간 남서부권(안양) 신규 입주기업 모집 공고\n(재)경기도경제과학진흥원\n등록일자 2026-11-30\n시작일자 2026-12-01\n마감일자 2027-01-03\n조회 1,417\n스크랩\n교육 시설ㆍ공간ㆍ보육 D-10 \n\n2027년 DDM 청년창업센터 유니콘 신규 입주기업 모집\n\n 새로운게시글\n2027년 DDM 청년창업센터 유니콘 신규 입주기업 모집\n광운대학교산학협력단\n등록일자 2026-11-30\n시작일자 2026-11-30\n마감일자 2026-12-11\n조회 1,714\n스크랩\n공공 시설ㆍ공간ㆍ보육 D-30 \n\n2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고\n\n 새로운게시글\n2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고\n충북테크노파크\n등록일자 2026-11-30\n시작일자 2026-12-01\n마감일자 2026-12-31\n조회 1,126\n스크랩\n공공 사업화 D-10 \n\n2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집\n\n 새로운게시글\n마을𐩐청년 공유 플랫폼\n중원유스센터(중원청소년수련관)\n등록일자 2026-11-30\n시작일자 2026-12-01\n마감일자 2026-12-11\n조회 632\n스크랩\n민간 사업화 D-13 \n\n2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고\n\n 새로운게시글\n초기창업패키지\n씨엔티테크(주)\n등록일자 2026-11-30\n시작일자 2026-11-30\n마감일자 2026-12-14\n조회 2,110\n스크랩\n교육 시설ㆍ공간ㆍ보육 D-5 \n\n2026년 한국외대 창업보육센터 입주기업 모집 공고\n\n 새로운게시글\n창업보육센터 지원\n한국외국어대학교연구산학협력단\n등록일자 2026-11-30\n시작일자 2026-11-30\n마감일자 2026-12-06\n조회 1,596\n스크랩\n공공 멘토링ㆍ컨설팅ㆍ교육 D-10 \n\n[부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로그램 모집 공고(재공고)\n\n 새로운게시글\n[부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로그램 모집 공고(재공고)\n부산대학교병원\n등록일자 2026-11-30\n시작일자 2026-11-30\n마감일자 2026-12-11\n조회 1,403\n스크랩\n공공 시설ㆍ공간ㆍ보육 D-8 \n\n대구콘텐츠기업지원센터 2026년 4차 입주기업 모집\n\n 새로운게시글\n대구콘텐츠기업지원센터 2026년 4차 입주기업 모집\n대구디지털혁신진흥원\n등록일자 2026-11-30\n시작일자 2026-11-27\n마감일자 2026-12-09\n조회 1,197\n스크랩\n공공 멘토링ㆍ컨설팅ㆍ교육 D-6 \n\n스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집\n\n스타트업법률지원\n창업진흥원\n등록일자 2026-11-27\n시작일자 2026-11-27\n마감일자 2026-12-07\n조회 7,680\n스크랩\n공공 사업화 D-6 \n\n여주(인천)휴게소 청년창업매장 입점자 모집공고\n\n여주(인천)휴게소 청년창업매장 입점자 모집공고\n한국도로공사\n등록일자 2026-11-27\n시작일자 2026-11-25\n마감일자 2026-12-07\n조회 4,401\n스크랩\n민간 행사ㆍ네트워크 D-9 \n\n[알파브라더스] 「2026 충청 스타트업 벤처포럼」 3회차-파트너링 참가 기업 모집\n\n[알파브라더스] 「2026 충청 스타트업 벤처포럼」 3회차-파트너링 참가 기업 모집\n알파브라더스\n등록일자 2026-11-27\n시작일자 2026-11-25\n마감일자 2026-12-10\n조회 4,181\n스크랩\n공공 멘토링ㆍ컨설팅ㆍ교육 D-2 \n\n스담스담 13회차 참석자 모집\n\n스담스담 13회차 참석자 모집\n(재)경기도경제과학진흥원\n등록일자 2026-11-27\n시작일자 2026-11-24\n마감일자 2026-12-03\n조회 4,110\n스크랩\n공공 시설ㆍ공간ㆍ보육 D-6 \n\n『춘천시 1인 창조기업 지원센터 입주기업 모집 』공고 (11월)\n\n춘천시 1인 창조기업 지원센터 입주기업 모집 공고 (11월)\n춘천시1인창조기업지원센터\n등록일자 2026-11-27\n시작일자 2026-11-26\n마감일자 2026-12-07\n조회 4,149\n스크랩\n교육 사업화 오늘마감 \n\n[한양대학교] AI 창업 인사이트 특강 참가자 모집(12/2(수) 18:00)\n\n창업중심대학\n한양대학교\n등록일자 2026-11-27\n시작일자 2026-11-26\n마감일자 2026-12-01\n조회 5,481\n스크랩\n공공 시설ㆍ공간ㆍ보육 D-9 \n\n「유니콘 랩(U-Lab) 대구」2026년 3차 입주기업 모집 공고\n\n유니콘 랩(U-Lab) 2026년 입주기업 3차 모집 공고 안내\n대구창조경제혁신센터\n등록일자 2026-11-27\n시작일자 2026-11-25\n마감일자 2026-12-10\n조회 4,680\n스크랩\n1\n2\n3\n4\n5\n6\n7\n8\n개인정보처리방침 이용약관\n뉴스레터 신청하기\n \n\n주소 : 우) 30141 세종특별자치시 집현중앙7로 16 (집현동 1010-1번지) 창업진흥원 대표번호 : 국번없이 1357+4(창업), 5(모두의창업)\n\n©2022 BY 중소벤처기업부 창업진흥원. ALL RIGHTS RESERVED.\n\n위로가기\nTOP"
+  }
+ }
+}
