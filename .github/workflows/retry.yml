@@ -1,0 +1,30 @@
+name: 실패 수집처 재수집 (평일 10:20 KST)
+# 9시 실행이 notices.json 에 실패(적색 원)로 남긴 수집처만 다시 읽어 data/raw/YYYY-MM-DD-retry.json 으로 저장한다.
+# 11시 Claude 재수집 실행이 이 파일을 판단에 쓴다.
+on:
+  schedule:
+    - cron: "20 1 * * 1-5"   # UTC 월~금 01:20 = 한국 월~금 10:20
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 브라우저 설치
+        run: pip install playwright==1.49.1 && python -m playwright install --with-deps chromium
+      - name: 실패한 수집처만 다시 읽기
+        run: python scripts/scrape.py --retry
+        continue-on-error: true
+      - name: 저장
+        run: |
+          git config user.name "gov-support-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/raw
+          git diff --cached --quiet || git commit -m "실패 수집처 재수집 원자료 $(TZ=Asia/Seoul date +%F)"
+          git pull --rebase
+          git push

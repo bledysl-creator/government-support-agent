@@ -49,8 +49,42 @@ SOURCES = {
     # 서울시·SBA: 본 사이트가 막히거나 목록이 늦게 그려져서, 서울시 경제분야 누리집의 공고·SBA 태그도 함께 시도
     "서울시":         ["https://news.seoul.go.kr/economy/archives/tag/%ea%b3%b5%ea%b3%a0", "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277", "https://www.seoul.go.kr/news/news_notice.do"],
     "SBA":            ["https://www.sba.seoul.kr/Pages/ContentsMenu/Company_Support.aspx?C=6FA70790-6677-EC11-80E8-9418827691E2", "https://news.seoul.go.kr/economy/archives/tag/sba", "https://www.sba.seoul.kr/"],
+    # Claude 실행 환경에서 자주 막히는 곳: GitHub 서버에서 대신 읽어 둔다
+    "IRIS":           ["https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do", "https://www.iris.go.kr/main.do"],
+    "NIPA":           ["https://www.nipa.kr/home/2-2", "https://www.nipa.kr/"],
+    "K-Startup_웹":   ["https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do", "https://www.k-startup.go.kr/"],
 }
-only = set(sys.argv[1:])  # 인자로 특정 수집처만 돌릴 수 있음
+
+
+def failed_sources():
+    """--retry: 오늘 9시 실행이 notices.json 에 남긴 수집처 결과 중 실패(대시보드 적색 원)한 곳의 이름을 돌려준다.
+    오늘 결과가 없으면(9시 실행이 안 됐으면) None 을 돌려 전체를 다시 읽게 한다."""
+    try:
+        d = json.load(open("notices.json", encoding="utf-8"))
+    except Exception:
+        return None
+    if not str(d.get("updated", "")).startswith(today):
+        return None
+    names = set()
+    for s in d.get("sources", []):
+        note = s.get("note", "") or ""
+        if s.get("ok") is False or "접속 안 됨" in note or "실패" in note:
+            n = s.get("name", "")
+            names.add("K-Startup_웹" if n == "K-Startup" else n.replace(" ", "_"))
+    return names
+
+
+args = [a for a in sys.argv[1:] if a != "--retry"]
+retry = "--retry" in sys.argv[1:]
+only = set(args)  # 인자로 특정 수집처만 돌릴 수 있음
+if retry and not only:
+    fs = failed_sources()
+    if fs is not None:
+        only = {n for n in fs if n in SOURCES}
+        if not only:
+            print("오늘 실패한 수집처 중 브라우저로 다시 읽을 곳 없음:", sorted(fs))
+            sys.exit(0)
+    print("재수집 대상:", sorted(only) if only else "전체(오늘 9시 결과 없음)")
 
 out = {"collected_at": datetime.datetime.now(KST).isoformat(timespec="minutes"), "sources": {}}
 with sync_playwright() as p:
@@ -124,6 +158,7 @@ with sync_playwright() as p:
     browser.close()
 
 os.makedirs("data/raw", exist_ok=True)
-with open(f"data/raw/{today}-web.json", "w", encoding="utf-8") as f:
+fname = f"data/raw/{today}-retry.json" if retry else f"data/raw/{today}-web.json"
+with open(fname, "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
-print("saved", f"data/raw/{today}-web.json")
+print("saved", fname)
