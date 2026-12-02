@@ -1,0 +1,283 @@
+{
+ "collected_at": "2026-12-02T12:39+09:00",
+ "sources": {
+  "의료기기산업협회": {
+   "ok": true,
+   "tried": [
+    {
+     "url": "https://www.kmdia.or.kr/",
+     "status": 200,
+     "links": 3,
+     "final": "https://www.kmdia.or.kr/KO/",
+     "title": "한국의료기기산업협회 통합 게이트",
+     "sample": "KMDIA / 한국의료기기산업협회 KOREA MEDICAL DEVICES INDUSTRY ASSOCIATION 한국의료기기산업협회 생명을 향한 기술 국민과 함께하는 KMDIA 바로가기 한국의료기기산업협회 의료기기 광고 심의위원회 바로가기 주요 업무 의료기기 광고 자율심의 심의결과 정보공개 심의 신청 및 접수 심의 결과 통보 의료기기 광고심의필 발급 의료기기 광고 모니터링 한국의료기기산업협회 인재양성 교육센터 바로가기 주요 업무 의료기기 실무 전문 교육 전주기 인재양성 교육 자격증 과정 교육 특화 과정 교육 교육 과정 조회·신청 수료"
+    },
+    {
+     "url": "https://www.kmdia.or.kr/KO/default.asp",
+     "status": 200,
+     "links": 63,
+     "final": "https://www.kmdia.or.kr/KO/default.asp",
+     "title": ":: KMDIA 한국의료기기산업협회 ::",
+     "sample": ""
+    }
+   ],
+   "url": "https://www.kmdia.or.kr/KO/default.asp",
+   "title": ":: KMDIA 한국의료기기산업협회 ::",
+   "links": [
+    {
+     "t": "KMDIA 소개",
+     "h": "https://www.kmdia.or.kr/KO/document/intro/greeting.asp"
+    },
+    {
+     "t": "설립목적 및 연혁",
+     "h": "https://www.kmdia.or.kr/KO/document/intro/history.asp"
+    },
+    {
+     "t": "더마융복합위원회",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/committee08.asp"
+    },
+    {
+     "t": "표준통관예정보고안내",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/entry01.asp"
+    },
+    {
+     "t": "표준통관예정현황조회",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/entry03.asp"
+    },
+    {
+     "t": "자주하는 질문 / 민원질의",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/entry13.asp"
+    },
+    {
+     "t": "업체 품목코드 조회",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/entry10L.asp"
+    },
+    {
+     "t": "의료기기 요건확인면제 안내",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exemption01.asp"
+    },
+    {
+     "t": "요건면제조건 이행신고 안내",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exemption02.asp"
+    },
+    {
+     "t": "요건면제현황조회",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exemption04L.asp"
+    },
+    {
+     "t": "시험용 · 임상시험용 등",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exemption06.asp"
+    },
+    {
+     "t": "자주하는 질문 / 민원질의",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exemption14L.asp"
+    },
+    {
+     "t": "업체 품목코드 조회",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exemption11L.asp"
+    },
+    {
+     "t": "임상시험용 의료기기 잔량 조회",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exemption12L.asp"
+    },
+    {
+     "t": "임상시험용 DB신청",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exemption07L.asp"
+    },
+    {
+     "t": "수입요건강화사항",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/import01.asp"
+    },
+    {
+     "t": "수입업무 가이드라인영상",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/guide01.asp"
+    },
+    {
+     "t": "신규업체등록/품목DB관리",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/company01.asp"
+    },
+    {
+     "t": "수수료안내 · 조회 / 업체발행",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/fee01.asp"
+    },
+    {
+     "t": "중고의료기기 수출자 정보 등록",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exportinfoL.asp"
+    },
+    {
+     "t": "공정경쟁규약심의 안내",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/fair01.asp"
+    },
+    {
+     "t": "심의건 신청 안내",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/fair02.asp"
+    },
+    {
+     "t": "신고건(심의 제외) 신청 안내",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/fair03.asp"
+    },
+    {
+     "t": "교육 · 자격 인증",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/edu02.asp"
+    },
+    {
+     "t": "공정경쟁규약위반신고",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/fairSupport01L.asp"
+    },
+    {
+     "t": "의료기기 허가심사 소통단",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/regReviewGroupL.asp"
+    },
+    {
+     "t": "기업불편애로신고",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/bizSupportL.asp"
+    },
+    {
+     "t": "불공정무역행위신고",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/unfairSupportL.asp"
+    },
+    {
+     "t": "의료기기 배상책임공제 사업 안내",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/insurance01.asp"
+    },
+    {
+     "t": "회원사 가입안내",
+     "h": "https://www.kmdia.or.kr/KO/document/members/join-info.asp"
+    },
+    {
+     "t": "회원사 가입혜택",
+     "h": "https://www.kmdia.or.kr/KO/document/members/join-benefit.asp"
+    },
+    {
+     "t": "의료기기뉴스라인",
+     "h": "http://www.kmdianews.com/"
+    },
+    {
+     "t": "의료기기뉴스레터",
+     "h": "http://www.kmdianews.com/letter/newsletter.html"
+    },
+    {
+     "t": "협회보/뉴스레터 신청",
+     "h": "https://www.kmdia.or.kr/KO/document/center/newsletter01E.asp"
+    },
+    {
+     "t": "의료기기협회보 지면광고",
+     "h": "https://www.kmdia.or.kr/KO/document/center/adGuide02.asp"
+    },
+    {
+     "t": "의료기기뉴스라인·뉴스레터 배너광고",
+     "h": "https://www.kmdia.or.kr/KO/document/center/adGuide03.asp"
+    },
+    {
+     "t": "강의장 대관안내",
+     "h": "https://www.kmdia.or.kr/KO/document/center/venue01.asp"
+    },
+    {
+     "t": "의료기기 산업통계",
+     "h": "https://www.kmdia.or.kr/KO/document/center/center01.asp"
+    },
+    {
+     "t": "의료기기 품목별 통계(회원사)",
+     "h": "https://www.kmdia.or.kr/KO/document/center/center02.asp"
+    },
+    {
+     "t": "국가별 통계(회원사)",
+     "h": "https://www.kmdia.or.kr/KO/document/center/center03.asp"
+    },
+    {
+     "t": "회원사 가입안내",
+     "h": "https://www.kmdia.or.kr/KO/document/members/join-info.asp"
+    },
+    {
+     "t": "[주한미국대사관] 2027 selectUSA Investment Summit 한국 참관단 모집 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[키엘연구원] 의료기기 시험·인증 인허가 지원 회원사 혜택 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "의료기기 수입 통관 절차 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[한국의료기기산업협회] 공고_제11대 한국의료기기산업협회장 입후보 등록",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[주한미국대사관] 2027 `select`USA Investment Summit 한국 참관단 모집 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[안내] 2027학년도 대학수학능력시험 시행일 협회 업무시간 조정 안내 (11/19,목)",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[복지부·보산진] ‘연구 아이디어 기술사업화 챌린지 DEMO DAY’ 청중평가단 모집 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[KOTRA] 2027 튀르키예 이스탄불 의료기기 전시 한국관 참가기업 모집 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[디지털헬스보안협회] ‘디지털 의료기기 사이버보안 실무 A to Z’ 교육 실시 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[고양시] ‘2026 고양특례시 투자설명회’ 개최 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[동국대학교] ‘2027년 의료기기 전문인력 양성 대학원 입학설명회’ 개최 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[강남세브란스병원] ‘글로벌 의료기기 사용적합성평가 세미나’ 개최 안내",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "[식품의약품안전평가원] ‘2026년 의료기기심사부 종합 업무설명회’ 개최",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "표준통관 예정보고",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/entry01.asp"
+    },
+    {
+     "t": "수수료 안내·조회",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/fee01.asp"
+    },
+    {
+     "t": "회원사 가입안내",
+     "h": "https://www.kmdia.or.kr/KO/document/members/join-info.asp"
+    },
+    {
+     "t": "위탁 사업 표준통관예정보고 의료기기 수입 전 필수 신고 식약처 위탁 통관 지원 업무",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/entry01.asp"
+    },
+    {
+     "t": "회원 지원 수출자별 허가 정보 등록 관리 수출·수입 허가 정보 통합 관리",
+     "h": "https://www.kmdia.or.kr/KO/document/assoc/exportinfoL.asp"
+    },
+    {
+     "t": "자율 규제 광고자율심의 의료기기 광고 자율심의기구 운영",
+     "h": "https://adv.kmdia.or.kr/ADV/main.asp"
+    },
+    {
+     "t": "자율 규제 공정경쟁규약 공정위 승인 업계 자율 규약",
+     "h": "https://www.kmdia.or.kr/FAIR/main.asp"
+    },
+    {
+     "t": "개인정보처리방침",
+     "h": "https://www.kmdia.or.kr/KO/document/footer/privacy.asp"
+    },
+    {
+     "t": "이메일무단수집거부",
+     "h": "https://www.kmdia.or.kr/KO/document/footer/email.asp"
+    }
+   ],
+   "text": "처음으로\n|\nENGLISH\n홈페이지가입\n로그인\nKMDIA 소개\n협회업무\n회원사정보\n정보센터\n마이페이지\nKMDIA 소개\n인사말\n설립목적 및 연혁\n임원현황\n역대회장\n조직현황\n사회공헌활동\n협회업무\n협회활동\n위원회\n법규위원회\n보험위원회\nIVD위원회\n윤리위원회\n국제교류위원회\n혁신산업위원회\n대외협력위원회\n더마융복합위원회\n유통구조위원회\n위원회게시판\n수입업무\n표준통관예정보고\n표준통관예정보고안내\n관련규정\n표준통관예정현황조회\n자료실\n자주하는 질문 / 민원질의\n업체 품목코드 조회\n요건확인면제\n의료기기 요건확인면제 안내\n요건면제조건 이행신고 안내\n관련규정\n요건면제현황조회\n시험용 · 임상시험용 등\n자료실\n자주하는 질문 / 민원질의\n업체 품목코드 조회\n임상시험용 의료기기 잔량 조회\n임상시험용 DB신청\n수입요건강화사항\n수입업무 가이드라인영상\n신규업체등록/품목DB관리\n수수료안내 · 조회 / 업체발행\n중고의료기기 수출자 정보 등록\n실적보고\n실적보고안내\n관련규정\n광고자율심의\n공정경쟁규약\n공정경쟁규약심의 안내\n심의건 신청 안내\n신고건(심의 제외) 신청 안내\n인재양성교육\n교육안내\n교육 · 자격 인증\n공정경쟁규약위반신고\n의료기기 허가심사 소통단\n기업불편애로신고\n불공정무역행위신고\n배상책임공제\n의료기기 배상책임공제 사업 안내\n회원사정보\n회원사 가입안내\n회원사 가입혜택\n회원사 조회\n회원사 광장\n구인구직\n사회공헌소식\n정보센터\n공지사항\n자주하는 질문\n협회채용\n뉴스게시판\n보도자료\n영상뉴스\n포토뉴스\n의료기기협회보\n의료기기뉴스라인\n의료기기뉴스레터\n협회보/뉴스레터 신청\n광고안내\n의료기기협회보 지면광고\n의료기기뉴스라인·뉴스레터 배너광고\n강의장 대관안내\nKMDIA 20년 HISTORY\n협회사\n산업사\n요약본\n의료기기통계정보\n의료기기 산업통계\n의료기기 품목별 통계(회원사)\n국가별 통계(회원사)\n연감\n마이페이지\n회원기본정보\n정보변경 신청\n신청내역\n회비납부내역\n업체발행내역\n01\nINTRO\n02\nNEWS\n03\nNOTICE\n04\nSERVICES\n2026 / KMDIA,\n·\n회원사와 함께 도약합니다.\n대한민국 의료기기,\n세계를 치유하는 표준이 되다\n\n한국의료기기산업협회는\n의료기기산업의 진흥, 보건 및 의료기술의 발전, 의료기기 시장의 성장을 위해\n최선을 다하겠습니다.\n\n공지사항\n회원사 가입안내\n1,200+\nMEMBER COMPANIES\n28년\nSINCE 1999\nSCROLL\nKMDIA NOTICE\n의료기기 산업의 주요 소식을 한눈에\n\n협회의 모집공고, 보도자료, 행사안내까지 신속하게 확인하세요\n\n주요 공지\n[주한미국대사관] 2027 selectUSA Investment Summit 한국 참관단 모집 안내\n[키엘연구원] 의료기기 시험·인증 인허가 지원 회원사 혜택 안내\n카테고리\n전체\n법령/고시\n공고/모집\n의견조희\n자료공유\n정보안내\n행사안내\n협회소식\n기타\n새소식 / 일반공고\n[한국의료기기산업협회] 공고_제11대 한국의료기기산업협회장 입후보 등록\nNEW\n[주한미국대사관] 2027 `select`USA Investment Summit 한국 참관단 모집 안내\n[안내] 2027학년도 대학수학능력시험 시행일 협회 업무시간 조정 안내 (11/19,목)\n[복지부·보산진] ‘연구 아이디어 기술사업화 챌린지 DEMO DAY’ 청중평가단 모집 안내\n[KOTRA] 2027 튀르키예 이스탄불 의료기기 전시 한국관 참가기업 모집 안내\n보도자료 / 행사안내\n[디지털헬스보안협회] ‘디지털 의료기기 사이버보안 실무 A to Z’ 교육 실시 안내\n행사\n[고양시] ‘2026 고양특례시 투자설명회’ 개최 안내\n행사\n[동국대학교] ‘2027년 의료기기 전문인력 양성 대학원 입학설명회’ 개최 안내\n행사\n[강남세브란스병원] ‘글로벌 의료기기 사용적합성평가 세미나’ 개최 안내\n행사\n[식품의약품안전평가원] ‘2026년 의료기기심사부 종합 업무설명회’ 개최\n행사\nNOTICE\n[주한미국대사관] 2027 selectUSA Investment Summit 한국 참관단 모집 안내\n안녕하세요. 한국의료기기산업협회에서 안내드립니다....\n자세히 보기\n[키엘연구원] 의료기기 시험·인증 인허가 지원 회원사 혜택 안내\n안녕하세요, 한국의료기기산업협회에서 안내드립니다.&nbsp;...\n자세히 보기\n표준통관\n예정보고\n요건확인\n면제\n수수료\n안내·조회\n신규업체\n등록\n회원사\n가입안내\n회원사\n조회\n구인\n구직\n뉴스\n게시판\n협회 소식 및 안내\n\n의료기기 산업의 중요한 공지사항과 실시간 정보를 확인하세요.\n\n상세 검색 필터\n공지 카테고리\n전체\n법령/고시\n공고/모집\n의사소통\n자료공유\n정보안내\n행사안내\n협회소식\n기타\n관심 카테고리\n식약처\n복지부\n심평원\n진흥원\nKMDIA\n병원&연구소\n게시일\n~\n검색 결과 적용\n정보안내\n[정보안내] 혈관용스텐트 및 카테터 자주 묻는 심사 사례집_개정 안내\n2026.12.01\n조회수 14\n상세보기\n정보안내\n[정보안내] 의료기기 소프트웨어 구성요소 명세서 분석 및 평가 고려사항 제정 안내\n2026.12.01\n조회수 15\n상세보기\n정보안내\n[정보안내] 집속형초음파자극시스템 심사 가이드라인(민원인 안내서) 제정 안내\n2026.12.01\n조회수 6\n상세보기\n정보안내\n[정보안내] 2026 자주하는 질문집 발간 안내\n2026.12.01\n조회수 24\n상세보기\n정보안내\n[정보안내] 이식형 조직 재생용 지지체 시험방법 정보자료집 발간 및 배포 안내\n2026.12.01\n조회수 13\n상세보기\n소식 더보기\n협회 주요 사업\n\n의료기기 산업의 성장을 지원하는 KMDIA의 핵심 사업을 만나보세요\n\n위탁 사업\n표준통관예정보고\n\n의료기기 수입 전 필수 신고\n식약처 위탁 통관 지원 업무\n\n회원 지원\n수출자별 허가 정보 등록 관리\n\n수출·수입 허가 정보 통합 관리\n\n자율 규제\n광고자율심의\n\n의료기기 광고 자율심의기구 운영\n\n자율 규제\n공정경쟁규약\n\n공정위 승인 업계 자율 규약\n\n숫자로 보는 K-의료기기\n\n한국 의료기기 산업의 성장과 함께합니다\n\n국내 시장 규모\n10.5조원\n▲ 연평균 8.8% (5개년)\n수출액\n7.2조원\n▲ 5.0%\n제조업체\n4,346개소\n▲ 2.9%\n수입업체\n3,058개소\n▲ 3.2%\n2024년 기준 · 자료: 식품의약품안전처(MFDS)\n협회 주요 활동\n의료기기분야 인터넷 정보시스템 운영\n의료기기 생산 및 수출, 수입, 수리실적 접수 및 보고\n국내외 의료기기 관련정보 실시간 제공\n의료기기 광고자율심의\n표준통관예정보고 확인\n위원회 및 소위원회 활동\n개인정보처리방침\n이용약관\n이메일무단수집거부\n오시는 길\n서울특별시 강남구 테헤란로 103길 6 한진빌딩 1층, 3층\n대표전화: 02-596-7404 | 팩스: 02-596-7401\n이메일: kmdia@kmdia.or.kr\n© 2026 Korea Medical Devices Industry Association. All Rights Reserved.\n유관기관 바로가기\n식품의약품안전처\n식품의약품안전평가원\n서울지방식약청\n부산지방식약청\n경인지방식약청\n대구지방식약청\n광주지방식약청\n대전지방식약청\n건강보험심사평가원\n한국보건산업진흥원\n국민건강보험공단\n한국보건사회연구원\n한국산업기술진흥원\n한국의료기기안전정보원\n한국치과의료기기산업협회\n한국체외진단의료기기협회\n한국의료기기유통협회\n한국의료기기수출입협회\n관세청\n대한무역투자진흥공사\nFTA종합지원센터\n(재)원주의료기기산업진흥원\n대구경북첨단의료산업진흥재단\n오송첨단의료산업진흥재단\n중소기업 옴부즈만\n지인씨앤티\n동방의료기\n디케이메디칼시스템즈\n한국로슈진단\n쉬엔비\n아이씨유메디칼\n스미스엔네퓨\n광우메딕스\n에이아이트릭스\n한국애보트\n힐세리온\n비앤알\n한국스트라이커\n한국존슨앤드존슨메디칼\n메드트로닉\n성곤무역\n글래드얼라이언스\n대양의료기\n메디언스\n오므론\n레오메딕스\n비브라운코리아\n파브메드\n제이더블유메디칼\n리므데에스앤비\n대화기기\n세라젬\n벡톤디킨슨코리아\n인성메디칼\n올림푸스한국\n호야렌즈\n파마리서치\n비오메리으코리아\n코어라인소프트\n주식회사 웰코멧아시아\n조선기기 주식회사\n보스톤사이언티픽코리아\n한국파비스제약\n\n\n\n\n\n오늘 하루 열지 않기\n닫기 ✕\n\n\n\n\n오늘 하루 열지 않기\n닫기 ✕"
+  }
+ }
+}
