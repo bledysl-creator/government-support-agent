@@ -1,0 +1,1650 @@
+{
+ "collected_at": "2026-12-22T11:06+09:00",
+ "sources": {
+  "경기도": {
+   "ok": true,
+   "tried": [
+    {
+     "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547",
+     "status": 200,
+     "links": 764,
+     "final": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547#page=1",
+     "title": "전체 | 고시ㆍ공고 | 공고ㆍ입법예고 | 뉴스 | 경기도청",
+     "sample": ""
+    }
+   ],
+   "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547#page=1",
+   "title": "전체 | 고시ㆍ공고 | 공고ㆍ입법예고 | 뉴스 | 경기도청",
+   "links": [
+    {
+     "t": "주메뉴 바로가기",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547#gnvBoxunder"
+    },
+    {
+     "t": "Language",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547#"
+    },
+    {
+     "t": "Tiếng việt",
+     "h": "https://vietnamese.gg.go.kr/"
+    },
+    {
+     "t": "사실은 이렇습니다",
+     "h": "https://gnews.gg.go.kr/briefing/brief_gongbo.do?subject_Code=BO03"
+    },
+    {
+     "t": "경기도청 YouTube",
+     "h": "https://www.youtube.com/ggholics"
+    },
+    {
+     "t": "경기도의회 웹진",
+     "h": "http://webzine.ggc.go.kr/"
+    },
+    {
+     "t": "공공기관 소식지",
+     "h": "https://gnews.gg.go.kr/news/webmz_list2.do?s_code=WZ01"
+    },
+    {
+     "t": "일제강점기 도보",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=683&menuId=1788"
+    },
+    {
+     "t": "경기도소식지(나의 경기도)",
+     "h": "https://www.gg.go.kr/myggd"
+    },
+    {
+     "t": "경기도 뉴스레터(나의 경기도 Hot!)",
+     "h": "https://www.gg.go.kr/myggd_hot"
+    },
+    {
+     "t": "공무원 인사교류",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=732&menuId=1593"
+    },
+    {
+     "t": "기타(민간위탁)",
+     "h": "https://www.g2b.go.kr/link/FIUA006_01/single/?untySrchSeCd=BK+BUK&rowCnt=&instCd=6410000%2C6410073%2C6410563%2C6411268%2C6410578%2C6412462%2C6412302%2C6412102%2C6412103%2C6411789%2C6410588%2C6411997%2C6410593%2C6412271%2C6411255%2C6412035%2C6412104%2C6412518%2C6412524%2C6412105%2CZY00267%2C6412230%2C6411756%2C6412871&demaInstNm=&hghrkInstCd=&prcmBsneAreaCd=%EC%A1%B0070005&prcmMthoSeCd=&frcpYn=N&laseYn=N&rsrvYn=N&chkInstCd=&urlSrchSeCd=instCd&demaInstCd=IN0100000058633%2CIN0100000043521%2CIN0100000060276%2CIN0100000034494%2CIN0100000046197%2CIN0100000103158%2CIN0100000092712%2CIN0100000078119%2CIN0100000078099%2CIN0100000044702%2CIN0100000053013%2CIN0100000067899%2CIN0100000042782%2CIN0100000090215%2CIN0100000057661%2CIN0100000071887%2CIN0100000078149%2CIN0100000107529%2CIN0100000107494%2CIN0100000078128%2CIN0100000037784%2CIN0100000089171%2CIN0100000010532%2CIN0100000128962&prcmMaagSeCd="
+    },
+    {
+     "t": "입찰공고 자료실",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=488&menuId=1579"
+    },
+    {
+     "t": "계약법규 및 서식",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=580&menuId=1584"
+    },
+    {
+     "t": "계약입찰 관련사이트",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=493&menuId=1586"
+    },
+    {
+     "t": "신기술·특허 열린창구",
+     "h": "http://newtech.gg.go.kr/"
+    },
+    {
+     "t": "건설공사(자재‧부재) 정보공개",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=716&menuId=2878"
+    },
+    {
+     "t": "공무원 임용시험",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=482&menuId=1550"
+    },
+    {
+     "t": "2026년 시험일정",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=482&menuId=1550"
+    },
+    {
+     "t": "임기제ㆍ개방형 직위",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=546&menuId=2211"
+    },
+    {
+     "t": "경기도 전입시험",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=862&menuId=1534068"
+    },
+    {
+     "t": "시험 부정행위 제보센터",
+     "h": "https://clean.go.kr/"
+    },
+    {
+     "t": "경기도 기간제 채용",
+     "h": "https://apply.jobaba.net/bsns/bsnsListView.do?tpCd1=04"
+    },
+    {
+     "t": "경기도 공무직원·청원경찰 채용정보",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=849&menuId=1534028"
+    },
+    {
+     "t": "경기도 공공기관 채용정보",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=475&menuId=1563"
+    },
+    {
+     "t": "경기도 기타 채용정보",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=476&menuId=1564"
+    },
+    {
+     "t": "타기관 채용정보",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=477&menuId=1565"
+    },
+    {
+     "t": "경기도일자리포털",
+     "h": "https://www.jobaba.net/main/main.do"
+    },
+    {
+     "t": "고용24(워크넷)",
+     "h": "https://www.work.go.kr/empInfo/empInfoSrch/list/dtlEmpSrchList.do?webIsOut=region&region=41000"
+    },
+    {
+     "t": "취업ㆍ채용 민원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=490&menuId=1568"
+    },
+    {
+     "t": "경기Free:way",
+     "h": "https://www.gg.go.kr/free/web/main.do"
+    },
+    {
+     "t": "민원서식/민원사무편람",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=620&menuId=1623"
+    },
+    {
+     "t": "열린민원실 이용안내",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=416&menuId=1598"
+    },
+    {
+     "t": "민원수수료 감면",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987031&menuId=265938"
+    },
+    {
+     "t": "민원상담 처리결과",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=428&menuId=1619"
+    },
+    {
+     "t": "법정민원 처리결과",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1232&menuId=3004"
+    },
+    {
+     "t": "과속방지턱불편신고",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=421&menuId=1603"
+    },
+    {
+     "t": "지방보조금 부정수급 신고센터",
+     "h": "https://www.epeople.go.kr/index.jsp"
+    },
+    {
+     "t": "기업SOS 신청",
+     "h": "https://www.giupsos.or.kr/"
+    },
+    {
+     "t": "건설업 페이퍼컴퍼니ㆍ하도급부조리신고",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=425&menuId=1609"
+    },
+    {
+     "t": "특별사법경찰단신고˙제보",
+     "h": "https://www.gg.go.kr/gg_special_cop"
+    },
+    {
+     "t": "다중이용업소 안전교육",
+     "h": "https://119.gg.go.kr/prog/stm/SafeTrainingCalender.do?menuId=main_002_002_004"
+    },
+    {
+     "t": "다중이용업소 소방시설",
+     "h": "https://119.gg.go.kr/main/cont.do?id=31&menuId=main_001_001_005"
+    },
+    {
+     "t": "경기도 불법사금융 피해신고센터",
+     "h": "https://gfrc.gg.go.kr/"
+    },
+    {
+     "t": "반도체 ALL-CARE 민원 접수",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987392&menuId=1534270"
+    },
+    {
+     "t": "민원조정관 제도",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1234&menuId=2999"
+    },
+    {
+     "t": "민원 만족도 조사",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1233&menuId=2998"
+    },
+    {
+     "t": "안전한 민원실 환경 조성",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1496&menuId=3404"
+    },
+    {
+     "t": "지연처리민원 보상",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1237&menuId=3002"
+    },
+    {
+     "t": "행정정보 공동이용",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=601&menuId=3003"
+    },
+    {
+     "t": "본인서명사실확인제",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1241&menuId=3014"
+    },
+    {
+     "t": "주택 및 상가 임대차 분쟁조정",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=791&menuId=2546"
+    },
+    {
+     "t": "공인중개사 자격증 교부",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1196&menuId=1626"
+    },
+    {
+     "t": "경기사랑 도민 참여단",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=440&menuId=1641"
+    },
+    {
+     "t": "120 경기도콜센터",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1015&menuId=2698"
+    },
+    {
+     "t": "120경기도콜센터 안내",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1015&menuId=2698"
+    },
+    {
+     "t": "120경기도콜센터 연혁",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1012&menuId=2695"
+    },
+    {
+     "t": "원산지종합관리 시스템",
+     "h": "http://www.naqs.go.kr/"
+    },
+    {
+     "t": "식품위생법위반업소",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=442&menuId=1651"
+    },
+    {
+     "t": "환경위반업소공개",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=460&menuId=1652"
+    },
+    {
+     "t": "부정유류위반업소 공개",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=623&menuId=1653"
+    },
+    {
+     "t": "위반 업소 신고",
+     "h": "https://www.gg.go.kr/gg_special_cop/contents/contents.do?ciIdx=1164&menuId=3317"
+    },
+    {
+     "t": "더 좋아지는 경기도",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1514&menuId=2007"
+    },
+    {
+     "t": "경기도 소속인력",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=841&menuId=2008"
+    },
+    {
+     "t": "후원명칭 사용승인 내역",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=847&menuId=1534023"
+    },
+    {
+     "t": "정보공개제도 안내",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=450&menuId=1753"
+    },
+    {
+     "t": "사전정보공표 제안 게시판",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=820&menuId=265999"
+    },
+    {
+     "t": "지방재정통합공개시스템",
+     "h": "https://www.lofin365.go.kr/"
+    },
+    {
+     "t": "정보(문서)목록(2013년 이전)",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=710&menuId=2861"
+    },
+    {
+     "t": "비공개 세부기준",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=453&menuId=1760"
+    },
+    {
+     "t": "정보공개 고객관리",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=758&menuId=3049"
+    },
+    {
+     "t": "국외출장연수정보시스템",
+     "h": "https://btis.mpm.go.kr/"
+    },
+    {
+     "t": "공공데이터 개방",
+     "h": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do"
+    },
+    {
+     "t": "행정재산 관리위탁 현황",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=831&menuId=266068"
+    },
+    {
+     "t": "예산절감 및 낭비사례집",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=604&menuId=1986"
+    },
+    {
+     "t": "중기지방재정계획",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=605&menuId=1987"
+    },
+    {
+     "t": "투자출자출연기관 예산,결산",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=606&menuId=1988"
+    },
+    {
+     "t": "경기도 예산개요",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=607&menuId=1989"
+    },
+    {
+     "t": "지방재정 투자심사",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=734&menuId=2941"
+    },
+    {
+     "t": "성과계획서 및 성과보고서",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=587&menuId=2012"
+    },
+    {
+     "t": "업무추진비 공개",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=803&menuId=1768"
+    },
+    {
+     "t": "2022.6월 이전",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=523&menuId=3415"
+    },
+    {
+     "t": "직속기관.사업소",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=537&menuId=1779&bcIdx=537"
+    },
+    {
+     "t": "경기도 감사위원회(홈페이지)",
+     "h": "https://www.gg.go.kr/audit/"
+    },
+    {
+     "t": "경기도 도민권익위원회",
+     "h": "https://www.gg.go.kr/civil-right/"
+    },
+    {
+     "t": "지방공공기관통합공시",
+     "h": "http://www.cleaneye.go.kr/"
+    },
+    {
+     "t": "지방출자출연기관이란",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987315&menuId=1534164"
+    },
+    {
+     "t": "경기도 공공기관 고용평등임금 공시",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987316&menuId=1534165"
+    },
+    {
+     "t": "월별 주민등록인구",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=547&menuId=2779"
+    },
+    {
+     "t": "자동차 등록현황",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=548&menuId=2780"
+    },
+    {
+     "t": "업무제휴 및 협약",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=753&menuId=3010"
+    },
+    {
+     "t": "국내외훈련보고서",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=807&menuId=3429"
+    },
+    {
+     "t": "멀티미디어자료실",
+     "h": "https://exciting.gg.go.kr/"
+    },
+    {
+     "t": "경기도고향사랑기부제",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1504&menuId=3420"
+    },
+    {
+     "t": "알기쉬운 경기 자치",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987141&menuId=266115"
+    },
+    {
+     "t": "경기도 도민참여 공론화",
+     "h": "https://www.gg.go.kr/governance/"
+    },
+    {
+     "t": "이주민 영상콘텐츠 공모전",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=846&menuId=1534018"
+    },
+    {
+     "t": "경기도민 정책축제",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987222&menuId=1534044"
+    },
+    {
+     "t": "경기도민 정책축제 소개",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987222&menuId=1534044"
+    },
+    {
+     "t": "경기도 통합공모",
+     "h": "https://www.gg.go.kr/gongmo/main.do"
+    },
+    {
+     "t": "경기도여성기관협의회 소식·홍보",
+     "h": "https://www.gg.go.kr/woman/bbs/board.do?bsIdx=964&menuId=4623"
+    },
+    {
+     "t": "경기데이터 드림",
+     "h": "https://data.gg.go.kr/portal/mainPage.do"
+    },
+    {
+     "t": "경기도민 표창 추천",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1250&menuId=3031"
+    },
+    {
+     "t": "후쿠시마 오염수 방류대응",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987062&menuId=265991"
+    },
+    {
+     "t": "청탁금지법 상담",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=665&menuId=1612"
+    },
+    {
+     "t": "노무법률˙산재보험 상담",
+     "h": "https://labor.gg.go.kr/counsel/application/"
+    },
+    {
+     "t": "북한이탈주민돌봄센터",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=707&menuId=2503"
+    },
+    {
+     "t": "디지털 저장매체 파기 신청",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1131&menuId=2889"
+    },
+    {
+     "t": "디지털 저장매체 파기 서비스 안내",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1131&menuId=2889"
+    },
+    {
+     "t": "디지털 저장매체 파기 신청",
+     "h": "https://apply.gg.go.kr/verify/?r=%2Fdestroy%2F"
+    },
+    {
+     "t": "공동주택 시설 보수공사 기술자문 신청",
+     "h": "https://apply.gg.go.kr/"
+    },
+    {
+     "t": "공동주택 관리지원 자문 신청",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=775&menuId=3139#page=1"
+    },
+    {
+     "t": "누리집 오류신고",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=534&menuId=1749"
+    },
+    {
+     "t": "경기도 찾아가는 규제신고센터",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987009&menuId=265916"
+    },
+    {
+     "t": "경기도 인권센터",
+     "h": "https://www.gg.go.kr/humanrights"
+    },
+    {
+     "t": "경기도노동권익센터",
+     "h": "https://labor.gg.go.kr/"
+    },
+    {
+     "t": "경기도청 성희롱·성폭력·스토킹 상담신고센터",
+     "h": "https://metoo.gg.go.kr/"
+    },
+    {
+     "t": "공정/공동체/공익",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1279&menuId=3053"
+    },
+    {
+     "t": "노인/복지/여성안전",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1284&menuId=3057"
+    },
+    {
+     "t": "주거/문화/교통",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1285&menuId=3058"
+    },
+    {
+     "t": "환경/농정/산림",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1286&menuId=3059"
+    },
+    {
+     "t": "장애인/외국인/탈북민/인권",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1287&menuId=3060"
+    },
+    {
+     "t": "내게 맞는 정보찾기",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987257&menuId=1534097"
+    },
+    {
+     "t": "내게 맞는 정보찾기",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987257&menuId=1534097"
+    },
+    {
+     "t": "청소년 시ㆍ군 부서안내",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=734&menuId=2526"
+    },
+    {
+     "t": "e-청소년안전망",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1367&menuId=3172"
+    },
+    {
+     "t": "경기도 청소년 생활장학금 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=696&menuId=2488"
+    },
+    {
+     "t": "경기도 여성청소년 생리용품 보편지원사업",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987253&menuId=1534092"
+    },
+    {
+     "t": "학교 밖 청소년",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987307&menuId=1534154"
+    },
+    {
+     "t": "가정 밖 청소년 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987310&menuId=1534157"
+    },
+    {
+     "t": "경기도 일생활균형 정책",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987376&menuId=1534252"
+    },
+    {
+     "t": "기지촌 여성 인권 기록 아카이브",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987384&menuId=1534250"
+    },
+    {
+     "t": "여성고용 안정지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=499&menuId=1867"
+    },
+    {
+     "t": "경기 가족친화 일하기 좋은 기업",
+     "h": "https://www.gg.go.kr/gg_good_corp"
+    },
+    {
+     "t": "경기도여성비전센터",
+     "h": "https://www.gg.go.kr/woman"
+    },
+    {
+     "t": "여성 폭력 피해자 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1470&menuId=3300"
+    },
+    {
+     "t": "도민을 위한 공공생리대",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1359&menuId=3161"
+    },
+    {
+     "t": "아이돌봄지원사업 안내",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=654&menuId=2370"
+    },
+    {
+     "t": "출산·양육 지원사업",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987112&menuId=266072"
+    },
+    {
+     "t": "육아종합지원센터(남부)",
+     "h": "https://gyeonggi.childcare.go.kr/ccef/main.jsp"
+    },
+    {
+     "t": "육아종합지원센터(북부)",
+     "h": "http://gyeongginorth.childcare.go.kr/"
+    },
+    {
+     "t": "아이사랑 보육 포털",
+     "h": "http://www.childcare.go.kr/"
+    },
+    {
+     "t": "자주 묻는 질문",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=798&menuId=3391"
+    },
+    {
+     "t": "복지시책·복지시설",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=641&menuId=1873"
+    },
+    {
+     "t": "요양보호사 교육기관 및 자격증",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=799&menuId=3392"
+    },
+    {
+     "t": "노인 인구 통계",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=800&menuId=3393"
+    },
+    {
+     "t": "대한노인회 경기도 연합회",
+     "h": "http://www.kscagg.or.kr/"
+    },
+    {
+     "t": "경기도노인일자리지원센터",
+     "h": "https://www.gg.go.kr/oldman_job"
+    },
+    {
+     "t": "노인일자리 검색",
+     "h": "https://www.seniorro.or.kr:4431/"
+    },
+    {
+     "t": "경기도 간병 SOS 프로젝트",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987331&menuId=1534180"
+    },
+    {
+     "t": "다문화 가족복지",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=647&menuId=1886"
+    },
+    {
+     "t": "가족지원 서비스",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1417&menuId=3306"
+    },
+    {
+     "t": "경기도1인가구 포털",
+     "h": "https://www.gg.go.kr/1ingg"
+    },
+    {
+     "t": "한부모가족 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1412&menuId=3330"
+    },
+    {
+     "t": "청소년 부모 가정 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1485&menuId=3381"
+    },
+    {
+     "t": "위기임산부 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987069&menuId=266016"
+    },
+    {
+     "t": "다문화가족 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1428&menuId=3345"
+    },
+    {
+     "t": "긴급복지 핫라인",
+     "h": "https://www.gg.go.kr/welfarehotline"
+    },
+    {
+     "t": "360도 돌봄 사업",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987084&menuId=266037"
+    },
+    {
+     "t": "건강·의료·식품",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987156&menuId=1534197"
+    },
+    {
+     "t": "심뇌혈관질환 예방관리",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987150&menuId=266135"
+    },
+    {
+     "t": "경기도 공공심야 약국",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=749&menuId=2530"
+    },
+    {
+     "t": "경기도립노인전문병원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987166&menuId=266153"
+    },
+    {
+     "t": "새로운경기도립정신병원",
+     "h": "http://www.recovery-hospital.or.kr/"
+    },
+    {
+     "t": "경기도 공공보건의료지원단",
+     "h": "https://www.ggpi.or.kr/"
+    },
+    {
+     "t": "경기도 감염병관리지원단",
+     "h": "https://www.gidcc.or.kr/"
+    },
+    {
+     "t": "응급의료분야 등 취약지 지원 사업",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987341&menuId=1534192"
+    },
+    {
+     "t": "구조 및 응급처치 교육안내",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987157&menuId=266144"
+    },
+    {
+     "t": "응급의료 정보검색",
+     "h": "https://www.e-gen.or.kr/"
+    },
+    {
+     "t": "소아 야간·휴일 진료기관",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987164&menuId=266151"
+    },
+    {
+     "t": "지역외상협력병원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987202&menuId=266190"
+    },
+    {
+     "t": "휴일지킴이 약국",
+     "h": "https://www.pharm114.or.kr/main.asp"
+    },
+    {
+     "t": "자동심장충격기(AED) 찾기",
+     "h": "https://www.e-gen.or.kr/egen/search_aed.do"
+    },
+    {
+     "t": "심뇌혈관질환센터 현황",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987342&menuId=1534193"
+    },
+    {
+     "t": "임신·출산 지원(총괄)",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987144&menuId=266125"
+    },
+    {
+     "t": "법정감염병 정보",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987145&menuId=266127"
+    },
+    {
+     "t": "감염병 예방 홍보",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987353&menuId=1534210"
+    },
+    {
+     "t": "재활 및 사회복귀",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987039&menuId=265956"
+    },
+    {
+     "t": "정신질환자 권익보호",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987043&menuId=265961"
+    },
+    {
+     "t": "정신건강증진시설 현황",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987045&menuId=265962"
+    },
+    {
+     "t": "시설개선자금 등 융자",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=908&menuId=2158"
+    },
+    {
+     "t": "위해식품 회수정보",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1239&menuId=3008"
+    },
+    {
+     "t": "경기도 비유전자변형식품 인증 및 관리사업",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1356&menuId=3156"
+    },
+    {
+     "t": "경기도 식중독 현황",
+     "h": "https://gfspi.or.kr/situation/foodpoisoning.php"
+    },
+    {
+     "t": "식중독 예방 정보",
+     "h": "https://gfspi.or.kr/information/download.php?ptype=list&code=download&category=96&code_page=&pos="
+    },
+    {
+     "t": "어린이 식생활 안전관리",
+     "h": "https://gfspi.or.kr/childfood/childfood.php"
+    },
+    {
+     "t": "반려동물 동반출입 음식점 제도",
+     "h": "https://www.foodsafetykorea.go.kr/"
+    },
+    {
+     "t": "음식점 위생등급제",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1052&menuId=2678"
+    },
+    {
+     "t": "음식문화 개선사업",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=997&menuId=2680"
+    },
+    {
+     "t": "농림ㆍ축산 ㆍ해양",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=851&menuId=1534033"
+    },
+    {
+     "t": "친환경 급식 사업",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=751&menuId=2018"
+    },
+    {
+     "t": "축산물 안전관리",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=713&menuId=2035"
+    },
+    {
+     "t": "주요 가축전염병 정보",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987065&menuId=266009"
+    },
+    {
+     "t": "농산물 안전관리",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987078&menuId=266032"
+    },
+    {
+     "t": "경기도 명품수산물 인증",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987105&menuId=266066"
+    },
+    {
+     "t": "경기도 로컬푸드 등록 직매장",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987221&menuId=1534041"
+    },
+    {
+     "t": "수산물 안전성조사 결과",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=867&menuId=1534148"
+    },
+    {
+     "t": "경기도축산진흥대회",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987442&menuId=1534342"
+    },
+    {
+     "t": "경기도평생교육진흥원",
+     "h": "https://www.gill.or.kr/"
+    },
+    {
+     "t": "온라인평생학습 지식(GSEEK)",
+     "h": "https://www.gseek.kr/"
+    },
+    {
+     "t": "경기미래교육파주캠퍼스",
+     "h": "https://www.gill.or.kr/gill/pgm/i-289/evnt/front/list.do"
+    },
+    {
+     "t": "경기미래교육양평캠퍼스",
+     "h": "https://www.gill.or.kr/gill/pgm/i-290/evnt/front/list.do"
+    },
+    {
+     "t": "경기권 통일플러스센터",
+     "h": "https://www.unipluscenter.go.kr/web/main/bbs/gyeonggi_program/list"
+    },
+    {
+     "t": "경기도일자리포털(잡아바)",
+     "h": "https://www.jobaba.net/"
+    },
+    {
+     "t": "일자리맵(잡아바)",
+     "h": "https://job.gg.go.kr/map.do?lat=37.2889398&lng=127.053822&name=%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%B2%AD"
+    },
+    {
+     "t": "경기도 지역워크넷",
+     "h": "http://gyeonggi.work.go.kr/"
+    },
+    {
+     "t": "교통ㆍ건설ㆍ환경",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987277&menuId=1534121"
+    },
+    {
+     "t": "G-Bus 소개",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=629&menuId=2344"
+    },
+    {
+     "t": "시내버스 민원 관련 안내",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987340&menuId=1534191"
+    },
+    {
+     "t": "수도권통합 요금제",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=758&menuId=2534"
+    },
+    {
+     "t": "우대용 교통카드",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=762&menuId=2538"
+    },
+    {
+     "t": "The 경기패스",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987115&menuId=266077"
+    },
+    {
+     "t": "태그리스 결제시스템",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987124&menuId=266091"
+    },
+    {
+     "t": "제2차 고속도로 건설계획(2021~2025)",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1489&menuId=3395"
+    },
+    {
+     "t": "제5차 국도·국지도 건설계획(2021~2025)",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1490&menuId=3396"
+    },
+    {
+     "t": "제4차 경기도 도로건설계획(2026~2030)",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1491&menuId=3397"
+    },
+    {
+     "t": "경기도 민자도로 운영 현황",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1492&menuId=3398"
+    },
+    {
+     "t": "경기도 건설본부",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=920&menuId=2580"
+    },
+    {
+     "t": "경기도 수자원본부",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=937&menuId=2599"
+    },
+    {
+     "t": "경기도 물정보시스템(우리동네 약수터, 물놀이시설, 물길)",
+     "h": "https://water.gg.go.kr/"
+    },
+    {
+     "t": "청정계곡 지킴이",
+     "h": "https://www.gg.go.kr/valley/valleyList.do?menuId=3203"
+    },
+    {
+     "t": "건설분야 법령모음",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987050&menuId=265970"
+    },
+    {
+     "t": "경기RE100 이야기",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=845&menuId=1534015"
+    },
+    {
+     "t": "경기RE100 홈페이지",
+     "h": "https://www.gg.go.kr/ggre100/"
+    },
+    {
+     "t": "배출사업장 관리",
+     "h": "https://www.gg.go.kr/gg_env_manage/"
+    },
+    {
+     "t": "경기국제공항추진단",
+     "h": "https://www.gg.go.kr/ggairport/"
+    },
+    {
+     "t": "자원순환마을 만들기",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987204&menuId=266192"
+    },
+    {
+     "t": "경기 흙향기 맨발길",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987452&menuId=1534357"
+    },
+    {
+     "t": "도시ㆍ주택ㆍ토지",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=669&menuId=2369"
+    },
+    {
+     "t": "경기도시정책 포럼",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=669&menuId=2369"
+    },
+    {
+     "t": "경기도 집합건물 표준관리규약",
+     "h": "https://ggarchimap.gg.go.kr/architecture-set"
+    },
+    {
+     "t": "개발제한구역(GB)",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=659&menuId=2059"
+    },
+    {
+     "t": "민간 임대 주택",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=729&menuId=2890"
+    },
+    {
+     "t": "가격열람ㆍ이의신청",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=766&menuId=2118"
+    },
+    {
+     "t": "경기 주택정책 브리프",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=880&menuId=1534367"
+    },
+    {
+     "t": "부동산 공시지가",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=656&menuId=2372"
+    },
+    {
+     "t": "부동산 관련 공고",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=561&menuId=2080"
+    },
+    {
+     "t": "부동산 거래관리시스템",
+     "h": "https://rtms.molit.go.kr/"
+    },
+    {
+     "t": "부동산 거래신고",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1291&menuId=3066"
+    },
+    {
+     "t": "기획부동산 불법행위 대처",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1511&menuId=3425"
+    },
+    {
+     "t": "전세사기 예방 및 피해지원 안내",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987468&menuId=1534366"
+    },
+    {
+     "t": "토지거래 허가제도",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=657&menuId=2088"
+    },
+    {
+     "t": "토지이용규제정보",
+     "h": "https://www.eum.go.kr/web/am/amMain.jsp"
+    },
+    {
+     "t": "토지정보 관련사이트",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=917&menuId=2108"
+    },
+    {
+     "t": "주소정보시설 안전신문고",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987390&menuId=1534265"
+    },
+    {
+     "t": "소규모 노후주택 집수리 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987001&menuId=265903"
+    },
+    {
+     "t": "빈집정비 지원사업",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987027&menuId=265934"
+    },
+    {
+     "t": "경기도 도시재생지원센터",
+     "h": "https://www.ggursc.or.kr/web/index.do;jsessionid=08D69D8D32374B3F935306E783C0EFF1"
+    },
+    {
+     "t": "산업ㆍ경제ㆍ투자",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=849&menuId=2138"
+    },
+    {
+     "t": "전통시장 시설현대화",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=870&menuId=2128"
+    },
+    {
+     "t": "착한가격업소 현황",
+     "h": "https://www.goodprice.go.kr/"
+    },
+    {
+     "t": "소상공인 생애단계별 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=897&menuId=2135"
+    },
+    {
+     "t": "지식산업센터 현황",
+     "h": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=XF4GPCZIRJHN05FS08U018694601&infSeq=1"
+    },
+    {
+     "t": "산업입지정보시스템",
+     "h": "http://www.industryland.or.kr/"
+    },
+    {
+     "t": "중소기업제품등구매실적",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=750&menuId=2136"
+    },
+    {
+     "t": "경기도 섬유산업 지원 현황",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1416&menuId=3208"
+    },
+    {
+     "t": "중소기업 ESG 경영 활성화",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987437&menuId=1534329"
+    },
+    {
+     "t": "국제교류지역 현황",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=909&menuId=3164"
+    },
+    {
+     "t": "국제개발 협력사업",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=910&menuId=2113"
+    },
+    {
+     "t": "중소기업 수출지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=912&menuId=2114"
+    },
+    {
+     "t": "수출애로 통합지원센터",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=911&menuId=2116"
+    },
+    {
+     "t": "경기경제자유구역청",
+     "h": "https://ggfez.gg.go.kr/"
+    },
+    {
+     "t": "경기도 공무국외출장 운영 계획",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=756&menuId=3027"
+    },
+    {
+     "t": "경기도 규제합리화 사례",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987348&menuId=1534199"
+    },
+    {
+     "t": "규제합리화로 달라진 경기도",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=662&menuId=2664"
+    },
+    {
+     "t": "규제합리화 자료실",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=686&menuId=2675"
+    },
+    {
+     "t": "국무조정실 규제신문고",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1125&menuId=2106"
+    },
+    {
+     "t": "중소기업 규제애로 신고센터",
+     "h": "http://www.osmb.go.kr/"
+    },
+    {
+     "t": "에너지비전 2030",
+     "h": "https://www.ggenergy.or.kr/energy/content/story/story01_01_01"
+    },
+    {
+     "t": "에너지 정책 사업",
+     "h": "https://www.ggenergy.or.kr/energy/content/business/business01_03_01"
+    },
+    {
+     "t": "에너지절약 실천방법",
+     "h": "https://www.ggenergy.or.kr/energy/content/story/story03_01_01"
+    },
+    {
+     "t": "경기도 에너지센터",
+     "h": "https://www.ggenergy.or.kr/"
+    },
+    {
+     "t": "프리랜서 플랫폼",
+     "h": "https://www.gg.go.kr/free/web/main.do"
+    },
+    {
+     "t": "경기도 가맹정보제공",
+     "h": "https://fair.gg.go.kr/"
+    },
+    {
+     "t": "경기도 공공배달앱",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987217&menuId=1534031"
+    },
+    {
+     "t": "공공배달앱 소개",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987217&menuId=1534031"
+    },
+    {
+     "t": "공공배달앱 알림마당",
+     "h": "https://www.gg.go.kr/bbs/board.do?bsIdx=850&menuId=1534032"
+    },
+    {
+     "t": "반도체·양자산업 지원",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987415&menuId=1534305"
+    },
+    {
+     "t": "문화ㆍ관광ㆍ체육",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987213&menuId=1534021"
+    },
+    {
+     "t": "문화유산 자료실",
+     "h": "https://ebook.gg.go.kr/home/list.php?code=17"
+    },
+    {
+     "t": "문화유산 갤러리",
+     "h": "https://exciting.gg.go.kr/board/boardList.do?bbsId=BBSMSTR_000000000261&nttId=0&bbsTyCode=&bbsAttrbCode=&authFlag=&pageIndex=1&searchCnd=-1"
+    },
+    {
+     "t": "시군별 문화유산",
+     "h": "http://www.heritage.go.kr/heri/cul/culRegionKgView.do?pageNo=1_1_3_1"
+    },
+    {
+     "t": "국가유산 공간정보",
+     "h": "http://gis-heritage.go.kr/main.do"
+    },
+    {
+     "t": "경기도장애인체육회",
+     "h": "https://psg.or.kr/"
+    },
+    {
+     "t": "수원월드컵경기장",
+     "h": "https://suwonworldcup.gg.go.kr/"
+    },
+    {
+     "t": "관광 홍보물 신청",
+     "h": "http://www.ggtourmap.or.kr/"
+    },
+    {
+     "t": "경기도 DMZ 비무장지대",
+     "h": "https://dmz.gg.go.kr/"
+    },
+    {
+     "t": "DMZ 체험관 예약",
+     "h": "http://dmzcamp131.or.kr/?p=17"
+    },
+    {
+     "t": "경기도 인증 웰니스 관광지",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=987306&menuId=1534152"
+    },
+    {
+     "t": "소방ㆍ재난ㆍ안전",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1050&menuId=2756"
+    },
+    {
+     "t": "응급상황대처요령",
+     "h": "https://119.gg.go.kr/main/cont.do?id=49&menuId=main_006_001"
+    },
+    {
+     "t": "화재사고대처요령",
+     "h": "https://119.gg.go.kr/main/cont.do?id=50&menuId=main_006_002_001"
+    },
+    {
+     "t": "119현장 포커스",
+     "h": "https://119.gg.go.kr/main/ntt/index.do?bbsId=gg_1_861&menuId=main_004_006"
+    },
+    {
+     "t": "소방서 견학신청",
+     "h": "https://share.gg.go.kr/ggfire?searchType=P1"
+    },
+    {
+     "t": "119이동안전체험신청",
+     "h": "https://share.gg.go.kr/ggfire?searchType=P1"
+    },
+    {
+     "t": "안전교육신청(CPR)",
+     "h": "https://share.gg.go.kr/ggfire?searchType=P1"
+    },
+    {
+     "t": "특별사법경찰단 소개",
+     "h": "https://www.gg.go.kr/gg_special_cop"
+    },
+    {
+     "t": "경기도남부자치경찰위원회",
+     "h": "https://www.gg.go.kr/ssgpcmit/"
+    },
+    {
+     "t": "경기도북부자치경찰위원회",
+     "h": "https://www.gg.go.kr/kssgpcmit/"
+    },
+    {
+     "t": "산업재해 예방 강화",
+     "h": "https://www.gg.go.kr/contents/contents.do?ciIdx=1382&menuId=3194"
+    }
+   ],
+   "text": "본문 바로가기\n주메뉴 바로가기\n태극기\n이 누리집은 대한민국 공식 전자정부 누리집입니다.\n보도자료 경기도의회 조직도 날씨 대기정보\n\n글자크기 확대\n 글자크기 \n글자크기 축소\n\n \nLanguage\n뉴스\n민원\n정보공개\n소통ㆍ참여\n분야별 정보\n경기도 소개\n검색창 이동\n전체 메뉴 열기\n\t\n자동완성 레이어\n화살표 아이콘\n검색\n\t\n홈\n\t\n뉴스\n\t\n공고ㆍ입법예고\n\t\n고시ㆍ공고\n고시ㆍ공고\n카카오톡\n네이버\n페이스북\n엑스\nURL 복사\n페이지 프린트\n전체\n고시\n공고\n입찰공고\n기타\n게시판 검색\n\t~\t\n제목+내용\n제목\n고시번호\n담당부서\n검색\n10\n20\n30\n40\n50\n\n62,307건\n\n고시ㆍ공고 목록\n\n고시ㆍ공고 목록으로 번호,제목,첨부,담당부서,등록일,조회의 정보를 제공합니다.\n\n번호\t제목\t첨부\t담당부서\t등록일\t조회\n62307\t\n예약 건설공사 안전점검 수행기관 선정결과 공고[전기차 충전인프라 해외시험인증 종합지원센터 건립(증축)공사]\n\t\t혁신성장본부 개발과\t2026-12-22\n10:00:00\t23\n62306\t\n예약 남산2지구 수리시설개보수사업 시행계획 승인\n\t\t친환경농업과\t2026-12-22\n10:00:00\t8\n62305\t\n예약 종합공사를 시공하는 건설업종 폐업에 따른 건설업 등록 말소 공고\n\t\t건설정책과\t2026-12-22\n10:00:00\t11\n62304\t\n예약 종합공사를 시공하는 건설업종 폐업에 따른 건설업 등록 말소 공고\n\t\t건설정책과\t2026-12-22\n10:00:00\t12\n62303\t\n예약 2027년 교통정보과 기간제근로자 최종합격자 공고\n\t\t교통정보과\t2026-12-22\n09:00:00\t16\n62302\t\n예약 화성 전곡해양 일반산업단지 관리기본계획 변경 승인 고시\n\t\t산업입지과\t2026-12-22\n09:00:00\t16\n62301\t\n예약 양주광석지구 택지개발사업 개발계획(6차) 변경 승인\n\t\t택지개발과\t2026-12-22\n09:00:00\t19\n62300\t\n예약 코로나19 예방접종 역학조사 지원 기간제근로자(의사) 채용 공고\n\t\t감염병관리과\t2026-12-22\n09:00:00\t17\n62299\t\n예약 「건설산업기본법」 위반 종합건설업체 행정처분(과징금부과) 공고\n\t\t건설정책과\t2026-12-22\n09:00:00\t15\n62298\t\n환경전문공사업 변경등록\n\t\t환경보건안전과\t2026-12-21\t45\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n>\n>>\n\n담당부서 경기도 콜센터\n\n 031-120\n\n 이 게시물은 \"공공누리 제 3유형(출처명시 + 변경금지)\" 조건에 따라 자유롭게 이용이 가능합니다.\n\n기관안내\n합의제행정기관/직속기관/사업소 등\n산하공공기관\n시/군\n광역시도\n국가/유관기관\n유틸리티 메뉴\n누리집 오류신고\n개인정보 처리방침\n경기도민헌장\n뷰어 다운로드\n찾아오시는길\n저작권 정책\n\n경기도청 (우 16508) 경기도 수원시 영통구 도청로 30 (이의동)\n\n / \n\n북부청사 (우 11780) 경기도 의정부시 청사로 1 (신곡동)\n\n / \n\n경기도 콜센터 031-120 (365일 24시간)\n\n© GYEONGGI PROVINCE All Rights Reserved.\n\n공무원 메일\n\n국가상징 알아보기\n경기도청 웹접근성 인증됨 -과학기술정보통신부"
+  },
+  "고용노동부": {
+   "ok": true,
+   "tried": [
+    {
+     "url": "https://www.moel.go.kr/news/notice/noticeList.do",
+     "status": 200,
+     "links": 98,
+     "final": "https://www.moel.go.kr/news/notice/noticeList.do",
+     "title": "고용노동부 > 뉴스·소식 > 공지사항 > 전체",
+     "sample": ""
+    }
+   ],
+   "url": "https://www.moel.go.kr/news/notice/noticeList.do",
+   "title": "고용노동부 > 뉴스·소식 > 공지사항 > 전체",
+   "links": [
+    {
+     "t": "누리집 안내지도",
+     "h": "https://www.moel.go.kr/site/sitemap/sitemapList.do"
+    },
+    {
+     "t": "과태료 조회·납부",
+     "h": "https://ifine.moel.go.kr/"
+    },
+    {
+     "t": "정부포상 365일 추천창구",
+     "h": "https://www.moel.go.kr/participate/posang/posangList.do"
+    },
+    {
+     "t": "적극행정 자료실",
+     "h": "https://www.moel.go.kr/participate/proactivePublic/board/list.do"
+    },
+    {
+     "t": "크리에이터 협업",
+     "h": "https://www.moel.go.kr/participate/creator/main.do"
+    },
+    {
+     "t": "뉴스·소식 열기",
+     "h": "javascript:void(0);"
+    },
+    {
+     "t": "월간내일(기관지)",
+     "h": "https://www.moel.go.kr/news/magazine/magazineList.do"
+    },
+    {
+     "t": "사전정보 공표목록",
+     "h": "https://www.moel.go.kr/info/publict/publictList.do"
+    },
+    {
+     "t": "비공개 대상정보 세부기준",
+     "h": "https://www.moel.go.kr/info/exemptInfo/exemptInfoCommon.do"
+    },
+    {
+     "t": "업무추진비 공개",
+     "h": "https://www.moel.go.kr/info/busiCost/busiCostList.do"
+    },
+    {
+     "t": "상품권 구매ㆍ사용내역",
+     "h": "https://www.moel.go.kr/info/ticket/ticketList.do"
+    },
+    {
+     "t": "정책실명제 안내",
+     "h": "https://www.moel.go.kr/info/realpolicy/realPolicyMain.do"
+    },
+    {
+     "t": "중점관리 대상사업",
+     "h": "https://www.moel.go.kr/info/policyBiz/realPolicyList.do"
+    },
+    {
+     "t": "청탁금지법 상담 및 조치",
+     "h": "https://www.moel.go.kr/info/integritycounseling/list.do"
+    },
+    {
+     "t": "예산·기금 설명",
+     "h": "https://www.moel.go.kr/agency/budget/budgetList.do"
+    },
+    {
+     "t": "최근 제·개정 법령",
+     "h": "https://www.moel.go.kr/info/lawinfo/revision/list.do"
+    },
+    {
+     "t": "훈령·예규·고시",
+     "h": "https://www.moel.go.kr/info/lawinfo/instruction/list.do"
+    },
+    {
+     "t": "행정해석(질의회시)",
+     "h": "https://www.moel.go.kr/info/publicdata/qnrinfo/qnrInfoList.do"
+    },
+    {
+     "t": "체불사업주 명단공개",
+     "h": "https://www.moel.go.kr/info/defaulter/defaulterList.do"
+    },
+    {
+     "t": "협동조합 경영공시",
+     "h": "https://www.moel.go.kr/info/coop/coopList.do"
+    },
+    {
+     "t": "재해조사보고서 공개",
+     "h": "https://www.moel.go.kr/info/dsstExaminRpt/list.do"
+    },
+    {
+     "t": "고용노동행정서비스헌장",
+     "h": "https://www.moel.go.kr/site/charter/charterList.do"
+    },
+    {
+     "t": "산업안전보건본부장",
+     "h": "https://www.moel.go.kr/agency/overview/director/intro.do"
+    },
+    {
+     "t": "기관 및 부서 검색",
+     "h": "https://www.moel.go.kr/agency/org/staff/staffList.do"
+    },
+    {
+     "t": "누리집 안내지도",
+     "h": "https://www.moel.go.kr/site/sitemap/sitemapList.do"
+    },
+    {
+     "t": "누리집 배너 모음",
+     "h": "https://www.moel.go.kr/site/banner/bannerList.do"
+    },
+    {
+     "t": "개인정보처리방침",
+     "h": "https://www.moel.go.kr/site/protect/protectList.do"
+    },
+    {
+     "t": "영상정보처리기기 운영ㆍ관리 방침",
+     "h": "https://www.moel.go.kr/site/video/videoProtectList.do"
+    },
+    {
+     "t": "누리집 이용안내",
+     "h": "https://www.moel.go.kr/site/guide/guideList.do"
+    },
+    {
+     "t": "과태료 조회·납부",
+     "h": "https://ifine.moel.go.kr/"
+    },
+    {
+     "t": "정부포상 365일 추천창구",
+     "h": "https://www.moel.go.kr/participate/posang/posangList.do"
+    },
+    {
+     "t": "적극행정 자료실",
+     "h": "https://www.moel.go.kr/participate/proactivePublic/board/list.do"
+    },
+    {
+     "t": "크리에이터 협업",
+     "h": "https://www.moel.go.kr/participate/creator/main.do"
+    },
+    {
+     "t": "월간내일(기관지)",
+     "h": "https://www.moel.go.kr/news/magazine/magazineList.do"
+    },
+    {
+     "t": "사전정보 공표목록",
+     "h": "https://www.moel.go.kr/info/publict/publictList.do"
+    },
+    {
+     "t": "비공개 대상정보 세부기준",
+     "h": "https://www.moel.go.kr/info/exemptInfo/exemptInfoCommon.do"
+    },
+    {
+     "t": "업무추진비 공개",
+     "h": "https://www.moel.go.kr/info/busiCost/busiCostList.do"
+    },
+    {
+     "t": "상품권 구매ㆍ사용내역",
+     "h": "https://www.moel.go.kr/info/ticket/ticketList.do"
+    },
+    {
+     "t": "정책실명제 안내",
+     "h": "https://www.moel.go.kr/info/realpolicy/realPolicyMain.do"
+    },
+    {
+     "t": "중점관리 대상사업",
+     "h": "https://www.moel.go.kr/info/policyBiz/realPolicyList.do"
+    },
+    {
+     "t": "청탁금지법 상담 및 조치",
+     "h": "https://www.moel.go.kr/info/integritycounseling/list.do"
+    },
+    {
+     "t": "예산·기금 설명",
+     "h": "https://www.moel.go.kr/agency/budget/budgetList.do"
+    },
+    {
+     "t": "최근 제·개정 법령",
+     "h": "https://www.moel.go.kr/info/lawinfo/revision/list.do"
+    },
+    {
+     "t": "훈령·예규·고시",
+     "h": "https://www.moel.go.kr/info/lawinfo/instruction/list.do"
+    },
+    {
+     "t": "행정해석(질의회시)",
+     "h": "https://www.moel.go.kr/info/publicdata/qnrinfo/qnrInfoList.do"
+    },
+    {
+     "t": "체불사업주 명단공개",
+     "h": "https://www.moel.go.kr/info/defaulter/defaulterList.do"
+    },
+    {
+     "t": "협동조합 경영공시",
+     "h": "https://www.moel.go.kr/info/coop/coopList.do"
+    },
+    {
+     "t": "재해조사보고서 공개",
+     "h": "https://www.moel.go.kr/info/dsstExaminRpt/list.do"
+    },
+    {
+     "t": "고용노동행정서비스헌장",
+     "h": "https://www.moel.go.kr/site/charter/charterList.do"
+    },
+    {
+     "t": "산업안전보건본부장",
+     "h": "https://www.moel.go.kr/agency/overview/director/intro.do"
+    },
+    {
+     "t": "기관 및 부서 검색",
+     "h": "https://www.moel.go.kr/agency/org/staff/staffList.do"
+    },
+    {
+     "t": "누리집 안내지도",
+     "h": "https://www.moel.go.kr/site/sitemap/sitemapList.do"
+    },
+    {
+     "t": "누리집 배너 모음",
+     "h": "https://www.moel.go.kr/site/banner/bannerList.do"
+    },
+    {
+     "t": "개인정보처리방침",
+     "h": "https://www.moel.go.kr/site/protect/protectList.do"
+    },
+    {
+     "t": "영상정보처리기기 운영ㆍ관리 방침",
+     "h": "https://www.moel.go.kr/site/video/videoProtectList.do"
+    },
+    {
+     "t": "누리집 이용안내",
+     "h": "https://www.moel.go.kr/site/guide/guideList.do"
+    },
+    {
+     "t": "보도·설명 하위 메뉴 열기",
+     "h": "https://www.moel.go.kr/news/notice/noticeList.do#"
+    },
+    {
+     "t": "홍보자료 하위 메뉴 열기",
+     "h": "https://www.moel.go.kr/news/notice/noticeList.do#"
+    },
+    {
+     "t": "[공고] 2027년 고용평등상담실 운영 희망단체 공모",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261201096"
+    },
+    {
+     "t": "[공고] 「국민 평생 직업능력 개발법」 위반사실의 공표",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261201045"
+    },
+    {
+     "t": "[기타] 2026년도 공공기관 종합청렴도 평가 결과 공개",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261201024"
+    },
+    {
+     "t": "[공고] 2027년 대·중소기업 안전보건 상생협력사업 공고",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261201005"
+    },
+    {
+     "t": "[공고] 2026년도 원격훈련기관 평가 이의신청 결과 공고",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200996"
+    },
+    {
+     "t": "[공고] 2026년도 직업능력개발훈련 집체 심사평가 이의신청 결과 공고",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200995"
+    },
+    {
+     "t": "[공고] (가칭)K-노동복지회의소 네이밍 공모 수상작 및 참가상 명단 알림",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200994"
+    },
+    {
+     "t": "[공고] 2026년 기업 맞춤형 국가기간산업직종 훈련과정 이의 신청 결과 공고(2026-638)",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200992"
+    },
+    {
+     "t": "[공고] 2026년 장애인 고용의무 불이행 기관·기업 명단공표",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200918"
+    },
+    {
+     "t": "[공고] 2027년 구직자 취업역량강화 프로그램 위탁사업 운영기관 모집 공고",
+     "h": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200828"
+    },
+    {
+     "t": "처음으로 이동 1",
+     "h": "https://www.moel.go.kr/news/notice/noticeList.do?pageIndex=1"
+    },
+    {
+     "t": "마지막으로 이동 804",
+     "h": "https://www.moel.go.kr/news/notice/noticeList.do?pageIndex=804"
+    },
+    {
+     "t": "서울지방고용노동청",
+     "h": "http://www.moel.go.kr/seoul/"
+    },
+    {
+     "t": "경기지방고용노동청",
+     "h": "http://www.moel.go.kr/gyeonggi/"
+    },
+    {
+     "t": "중부지방고용노동청",
+     "h": "http://www.moel.go.kr/jungbu/"
+    },
+    {
+     "t": "부산지방고용노동청",
+     "h": "http://www.moel.go.kr/busan/"
+    },
+    {
+     "t": "대구지방고용노동청",
+     "h": "http://www.moel.go.kr/daegu/"
+    },
+    {
+     "t": "광주지방고용노동청",
+     "h": "http://www.moel.go.kr/gwangju/"
+    },
+    {
+     "t": "대전지방고용노동청",
+     "h": "http://www.moel.go.kr/daejeon/"
+    },
+    {
+     "t": "산업재해보상보험재심사위원회",
+     "h": "http://www.iaciac.go.kr/"
+    },
+    {
+     "t": "고용보험심사위원회",
+     "h": "http://eiac.ei.go.kr/"
+    },
+    {
+     "t": "지역고용정보네트워크",
+     "h": "http://www.reis.or.kr/"
+    },
+    {
+     "t": "한국산업안전보건공단",
+     "h": "http://www.kosha.or.kr/"
+    },
+    {
+     "t": "한국산업인력공단",
+     "h": "http://www.hrdkorea.or.kr/"
+    },
+    {
+     "t": "한국장애인고용공단",
+     "h": "https://www.kead.or.kr/"
+    },
+    {
+     "t": "한국기술교육대학교",
+     "h": "http://www.koreatech.ac.kr/"
+    },
+    {
+     "t": "건설근로자공제회",
+     "h": "http://www.cwma.or.kr/"
+    },
+    {
+     "t": "한국사회적기업진흥원",
+     "h": "http://www.socialenterprise.or.kr/index.do"
+    },
+    {
+     "t": "한국고용노동교육원",
+     "h": "http://www.keli.kr/"
+    },
+    {
+     "t": "경제사회노동위원회",
+     "h": "http://www.eslc.go.kr/"
+    },
+    {
+     "t": "방송미디어통신위원회",
+     "h": "http://www.kcc.go.kr/"
+    },
+    {
+     "t": "중앙선거관리위원회",
+     "h": "http://www.nec.go.kr/"
+    },
+    {
+     "t": "과학기술정보통신부",
+     "h": "http://www.msit.go.kr/"
+    },
+    {
+     "t": "기후에너지환경부",
+     "h": "http://www.me.go.kr/"
+    },
+    {
+     "t": "식품의약품안전처",
+     "h": "http://www.mfds.go.kr/"
+    },
+    {
+     "t": "044-202-7999",
+     "h": "tel:044-202-7999"
+    },
+    {
+     "t": "고용노동행정서비스헌장",
+     "h": "https://www.moel.go.kr/site/charter/charterList.do"
+    },
+    {
+     "t": "개인정보처리방침",
+     "h": "https://www.moel.go.kr/site/protect/protectList.do"
+    },
+    {
+     "t": "영상정보처리기기 운영·관리 방침",
+     "h": "https://www.moel.go.kr/site/video/videoProtectList.do"
+    },
+    {
+     "t": "누리집 안내지도",
+     "h": "https://www.moel.go.kr/site/sitemap/sitemapList.do"
+    }
+   ],
+   "text": "메뉴 바로가기\n본문 바로가기\n\n이 누리집은 대한민국 공식 전자정부 누리집입니다.\n누리집 안내지도\n화면크기\nLanguage\n통합검색\n검색어 입력\n검색\n민원\n열기\n국민참여\n열기\n뉴스·소식\n열기\n정보공개\n열기\n정책소개\n열기\n기관소개\n열기\n이용안내\n열기\n뉴스·소식\n공지사항\n보도·설명\n하위 메뉴 열기\n홍보자료\n하위 메뉴 열기\n공지사항\n홈\n뉴스·소식\n공지사항\n현재 페이지 인쇄\n전체\n공고\n행사\n입찰\n인사\n포상대상자공개\n기타\n게시판검색\n전체\n제목\n내용\n담당부서\n검색\n\n전체 8,037\n\n10건 보기\n20건 보기\n30건 보기\n40건 보기\n50건 보기\n 보기\n\n공지사항 목록 - 번호, 제목, 담당부서, 첨부, 등록일, 조회로 구성\n번호\t제목\t담당부서\t첨부\t등록일\t조회\n8037\t\n[공고] 2027년 고용평등상담실 운영 희망단체 공모\n\t\n고용문화개선정책과\n\t\n첨부파일 있음\n\t2026.12.22\t41\n8036\t\n[공고] 「국민 평생 직업능력 개발법」 위반사실의 공표\n\t\n인적자원개발과\n\t\n첨부파일 있음\n\t2026.12.21\t1,096\n8035\t\n[기타] 2026년도 공공기관 종합청렴도 평가 결과 공개\n\t\n감사담당관\n\t\n첨부파일 있음\n\t2026.12.21\t889\n8034\t\n[공고] 2027년 대·중소기업 안전보건 상생협력사업 공고\n\t\n산재예방지원과\n\t\n첨부파일 있음\n\t2026.12.21\t3,187\n8033\t\n[공고] 2026년도 원격훈련기관 평가 이의신청 결과 공고\n\t\n인적자원개발과\n\t\n첨부파일 있음\n\t2026.12.18\t1,465\n8032\t\n[공고] 2026년도 직업능력개발훈련 집체 심사평가 이의신청 결과 공고\n\t\n인적자원개발과\n\t\n첨부파일 있음\n\t2026.12.18\t1,658\n8031\t\n[공고] (가칭)K-노동복지회의소 네이밍 공모 수상작 및 참가상 명단 알림\n\t\n노동회의소 출범 준비 TF\n\t\n첨부파일 있음\n\t2026.12.18\t2,180\n8030\t\n[공고] 2026년 기업 맞춤형 국가기간산업직종 훈련과정 이의 신청 결과 공고(2026-638)\n\t\n인적자원개발과\n\t\n첨부파일 있음\n\t2026.12.18\t1,279\n8029\t\n[공고] 2026년 장애인 고용의무 불이행 기관·기업 명단공표\n\t\n장애인고용과\n\t\n첨부파일 있음\n\t2026.12.18\t1,789\n8028\t\n[공고] 2027년 구직자 취업역량강화 프로그램 위탁사업 운영기관 모집 공고\n\t\n국가고용서비스혁신TF\n\t\n첨부파일 있음\n\t2026.12.17\t3,115\n이전\n처음으로 이동\n12345\n마지막으로 이동\n804다음\n이동할 쪽 숫자 입력\n / 804 이동\n문의안내\n* 게시물에 대한 문의는 페이지 상단의 담당자 및 전화번호 내용을 참고하세요.\n* 고객상담센터 국번없이 1350(전화연결장애문의:052-702-5016)\n소속기관(지청 및 위원회)\n업무별 누리집\n산하기관 및 관련 단체\n정부기관\n(30117) 세종특별자치시 한누리대로 422. 정부세종청사 11동\n\n대표전화 1350 (유료, 평일 09시~18시)\n\n당직실 전화 044-202-7999 (평일 18시~익일 09시, 주말 · 공휴일, '26.1.1.부터 재택당직 시행 중)\n  * 평일 근무시간(09:00~18:00) 이후 업무상담은 제한될 수 있습니다.\n\n유튜브\n페이스북\n트위터\n인스타그램\n블로그\n고용노동행정서비스헌장\n개인정보처리방침\n영상정보처리기기 운영·관리 방침\n저작권정책\n누리집 안내지도\n찾아오시는 길\n\n© Ministry of Employment and Labor. All rights reserved.\n\n상단으로 이동"
+  },
+  "중진공_연수원": {
+   "ok": false,
+   "tried": [
+    {
+     "url": "https://www.kosmes.or.kr/nsh/SH/NTS/SHNTS001M0.do",
+     "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.kosmes.or.kr/nsh/SH/NTS/SHNTS001M0.do\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "url": "https://hrd.kosmes.or.kr/",
+     "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://hrd.kosmes.or.kr/\nCall log:\n  - navigating to \"https://hrd.kosmes.or.kr/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "url": "https://www.kosmes.or.kr/",
+     "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.kosmes.or.kr/\", waiting until \"domcontentloaded\"\n"
+    }
+   ]
+  }
+ }
+}
