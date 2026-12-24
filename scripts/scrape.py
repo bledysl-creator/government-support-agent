@@ -76,14 +76,18 @@ def failed_sources():
 
 
 def open_work24_notice(page):
-    cands = page.evaluate("() => Array.from(document.querySelectorAll('a,button')).filter(a => /공지사항|더보기/.test(a.textContent + (a.title||''))).map(a => a.outerHTML.slice(0,400) + ' @@ ' + (a.parentElement ? a.parentElement.className : ''))")
-    print("DIAG", json.dumps(cands, ensure_ascii=False))
-    idx = page.evaluate("() => { const L = Array.from(document.querySelectorAll('a')); return L.findIndex(a => a.textContent.trim() === '공지사항'); }")
-    print("DIAG idx", idx)
-    if idx >= 0:
-        page.evaluate("i => document.querySelectorAll('a')[i].click()", idx)
+    import re
+    c = page.content()
+    for m in re.finditer("공지사항", c):
+        print("DIAG", " ".join(c[max(0, m.start()-350):m.end()+250].split()))
+    loc = page.locator("a", has_text=re.compile(r"^\s*공지사항\s*$"))
+    print("DIAG n", loc.count())
+    try:
+        loc.first.dispatch_event("click")
         page.wait_for_timeout(8000)
-        print("DIAG url", page.url, page.title())
+    except Exception as e:
+        print("DIAG err", str(e)[:300])
+    print("DIAG url", page.url, page.title())
 
 
 args = [a for a in sys.argv[1:] if a != "--retry"]
