@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-24T11:11+09:00",
+ "collected_at": "2026-12-24T11:12+09:00",
  "sources": {
   "고용24": {
    "ok": true,
@@ -7,17 +7,17 @@
     {
      "url": "https://www.work24.go.kr/cm/main.do",
      "status": 200,
-     "links": 171,
-     "final": "https://www.work24.go.kr/cm/main.do",
-     "title": "고용24",
+     "links": 145,
+     "final": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do",
+     "title": "공지사항 목록 | 공지사항 | 고객센터",
      "sample": ""
     }
    ],
-   "url": "https://www.work24.go.kr/cm/main.do",
-   "title": "고용24",
+   "url": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do",
+   "title": "공지사항 목록 | 공지사항 | 고객센터",
    "links": [
     {
-     "h": "https://www.work24.go.kr/cm/main.do#gnb",
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#gnb",
      "t": "주메뉴 바로가기"
     },
     {
@@ -410,243 +410,139 @@
     },
     {
      "h": "javascript:void(0);",
-     "t": "가상키보드 실행"
+     "t": "고용서비스 기관안내"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "이력서 작성가이드"
+     "h": "javascript:void(0);",
+     "t": "고용서비스우수기관"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "구직자취업역량 강화프로그램"
+     "h": "javascript:void(0);",
+     "t": "관련기관 연락처"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "잡케어(AI진로·경력설계)"
+     "h": "javascript:void(0);",
+     "t": "고용24 활용하기"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "취업똑똑 온라인 취업상담"
+     "h": "javascript:void(0);",
+     "t": "장애인 이용안내"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "재학생 맞춤형 고용서비스"
+     "h": "javascript:void(0);",
+     "t": "인증서 이용 안내"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "국민취업지원제도 신청"
+     "h": "javascript:void(0);",
+     "t": "보안프로그램 설치"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "구직촉진수당 신청"
+     "h": "javascript:void(0);",
+     "t": "고용24 활용 수기"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "취업동향 모아보기"
+     "h": "javascript:void(0);",
+     "t": "홈페이지 운영 정책"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "우리학교 취업지원실"
+     "h": "javascript:void(0);",
+     "t": "개인정보처리방침"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "구직(이력서) 관리"
+     "h": "javascript:void(0);",
+     "t": "아동·청소년 개인정보처리방침"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "AI추천(일자리)"
+     "h": "javascript:void(0);",
+     "t": "이메일주소무단수집거부"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "통합경력증명서 발급"
+     "h": "javascript:void(0);",
+     "t": "웹 접근성 정책"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "중장년 내일센터"
+     "h": "javascript:void(0);",
+     "t": "OPEN-API"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "거짓구인광고 사례조회"
+     "h": "javascript:void(0);",
+     "t": "Open-API 소개"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "국민내일배움카드"
+     "h": "javascript:void(0);",
+     "t": "서비스 소개 및 신청"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "AI추천(훈련)"
+     "h": "javascript:void(0);",
+     "t": "OPEN-API 공지사항"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "미래내일 일경험"
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
+     "t": "페이스북(공유하기)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "청년성장프로젝트"
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
+     "t": "엑스(공유하기)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "청년일자리 도약장려금"
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
+     "t": "카카오(공유하기)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "청년도전지원사업"
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
+     "t": "고용서비스 기관안내"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "수급자격 신청자 온라인 교육"
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
+     "t": "홈페이지 운영 정책"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "실업인정 인터넷 신청"
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
+     "t": "OPEN-API"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "취업특강(1차 실업 인정교육 포함)"
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
+     "t": "고용24 활용 수기"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "육아휴직 급여 신청"
+     "h": "javascript:fn_DetailInfo('637','ERF00')",
+     "t": "공지 [공통] (조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "출산전후휴가 급여신청"
+     "h": "javascript:fn_DetailInfo('636','ERF07')",
+     "t": "공지 [국민취업지원제도] 국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "수급자격신청서 인터넷 제출"
+     "h": "javascript:fn_DetailInfo('614','ERF00')",
+     "t": "공지 [공통] '26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "건 사용자 님의 신청현황"
+     "h": "javascript:fn_DetailInfo('515','ERF00')",
+     "t": "공지 [공통] 고용24 홈페이지 이용약관 개정 안내(2026.6.4. 시행)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "메뉴 추가/설정"
+     "h": "javascript:fn_DetailInfo('455','ERF00')",
+     "t": "공지 [공통] 시스템 정기 점검 안내(매주 월, 수 야간)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "메뉴 추가/설정"
+     "h": "javascript:fn_DetailInfo('640','ERF07')",
+     "t": "[국민취업지원제도] 2027년 국민취업지원제도 변경사항 안내"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "메뉴 추가/설정"
+     "h": "javascript:fn_DetailInfo('635','ERF00')",
+     "t": "[공통] [작업공지] 보안장비 재구동 안내"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "메뉴 추가/설정"
+     "h": "javascript:fn_DetailInfo('634','ERF00')",
+     "t": "[공통] 한국산업인력공단 DB 작업으로 인한 고용24 전자지갑 서비스 중지 안내(12.22.(화) 18:00~19:00)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "메뉴 추가/설정"
+     "h": "javascript:fn_DetailInfo('633','ERF00')",
+     "t": "[공통] 카드 본인확인 서비스 일부 사업자 서비스 점검 안내(12.20)"
     },
     {
-     "h": "javascript:void(0)",
-     "t": "채용공고 수 136,502건"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "지역별 일자리 정보 찾기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "직종별 일자리 정보 찾기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "테마별 일자리 정보 찾기"
-    },
-    {
-     "h": "https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf0.do?redirectUrl=%2Fa%2Fa%2F1100%2FtrnnCrsInf0Post.do&action=trnnCrsInf0Post.do&searchYn=Y",
-     "t": "교육·훈련 수 21,868건"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "국민내일배움카드 훈련과정"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "K-디지털 아카데미 훈련과정"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "정부부처별 훈련과정"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "취업준비 취업은 하고 싶은데, 어떻게 해야 할지 모르겠어요 바로가기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "일자리 찾기 내게 맞는 일자리를 찾고 싶어요 바로가기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "교육훈련 취업하기 위해 공부하거나 자격증을 따고 싶어요 바로가기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "실업급여 최근에 어쩔 수 없이 퇴사했어요.조만간 퇴사할 것 같아요 바로가기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "출산·육아 출산/육아를 위해 일을 쉬거나 근무 시간을 줄여야 할 거 같아요 바로가기"
-    },
-    {
-     "h": "https://www.work24.go.kr/cm/c/f/1100/selecPolicyList.do?concTrgtSecd=EBQ04",
-     "t": "고용정책 정보 더보기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "고용센터 찾기 가까운 고용센터를 찾아 취업지원과고용 관련 상담을 받으세요. 바로가기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "이용 방법 고용24 서비스의 다양한 기능을 쉽게활용할 수 있는 이용 방법을 확인하세요. 바로가기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "서식 자료 필요한 서식을 다운로드하여간편하게 서류를 작성하세요. 바로가기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "이용가이드 더보기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "서귀포시 2027년 유해야생동물 대리포획단 모집 2026-12-23 [한라일보] 서귀포시는 유해야생동물로 인한 농작물 및 인명 피해를 예방하기 위해 23일부터 30일까지 2027년 유해야생동물 대리포획단원을 모집한다고 23일 밝혔다. 모집인원은 총 30명(멧돼지 1..."
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "\"핵심은 일자리\" 정부, 11조 투입한다...일자리·훈련 239만개 제공 2026-12-23 [머니투데이 세종=김온유 기자, 김미루 기자] [3대 민생 프로젝트] &lt;1&gt; ━ 내년 11조 투입해 일자리·훈련 239만개…'일자리 프로젝트' 가동 ━ 정부가 내년 '국민 일자리 프..."
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "고용뉴스 더보기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "(조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00) 2026-12-22"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00) 2026-12-22"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시) 2026-11-24"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "2027년 국민취업지원제도 변경사항 안내 2026-12-23"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "공지사항 더보기"
-    },
-    {
-     "h": "javascript:void(0)",
-     "t": "기업 서비스로 이동하기"
+     "h": "javascript:fn_DetailInfo('630','ERF00')",
+     "t": "[공통] 휴대폰 본인확인 서비스 점검 안내(12.17)"
     },
     {
      "h": "javascript:void(0)",
@@ -689,19 +585,19 @@
      "t": "외국인력상담센터"
     },
     {
-     "h": "https://www.work24.go.kr/cm/main.do#none",
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
      "t": "개인정보처리방침"
     },
     {
-     "h": "https://www.work24.go.kr/cm/main.do#none",
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
      "t": "이메일무단수집거부"
     },
     {
-     "h": "https://www.work24.go.kr/cm/main.do#none",
+     "h": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1&recordCountPerPage=10&bbsClCd=kf9cT1sUygs8E64dnqWAxg%3D%3D&bbsUrl=%2Fc%2Fa%2F0100%2FselectBbttListPost.do#none",
      "t": "오픈API 서비스"
     }
    ],
-   "text": "본문 바로가기\n주메뉴 바로가기\n이 누리집은 대한민국 공식 전자정부 누리집입니다.\n개인\n기업\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n자세히 보기\n고객센터\n원격지원\n글자·화면 설정\n로그인\n회원가입\n검색\n채용정보\n취업지원\n실업급여\n직업 능력 개발\n출산휴가·육아휴직\n고용정보 콘텐츠\n전체메뉴\n고용24 개인 서비스\n\n나만의 고용서비스, 고용24\n\n전체\n가상키보드 실행\n검색\n취업준비\n일자리 찾기\n훈련 역량 강화\n실업·육아휴직\n\n일자리 찾기\n\n구직(이력서) 관리\n\n맞춤채용정보\n\nAI추천(일자리)\n\n채용행사\n\n통합경력증명서 발급\n\n중장년 내일센터\n\n거짓구인광고 사례조회\n\n채용공고와 참여 가능한\n교육·훈련을 확인해 보세요.\n채용공고 수\n136,502건\n지역별 일자리 정보 찾기\n직종별 일자리 정보 찾기\n테마별 일자리 정보 찾기\n교육·훈련 수\n21,868건\n국민내일배움카드 훈련과정\nK-디지털 아카데미 훈련과정\n정부부처별 훈련과정\n고용정책 정보\n취업준비\n\n취업은 하고 싶은데, 어떻게 해야 할지 모르겠어요\n\n바로가기\n일자리 찾기\n\n내게 맞는 일자리를 찾고 싶어요\n\n바로가기\n교육훈련\n\n취업하기 위해 공부하거나 자격증을 따고 싶어요\n\n바로가기\n실업급여\n\n최근에 어쩔 수 없이 퇴사했어요.조만간 퇴사할 것 같아요\n\n바로가기\n출산·육아\n\n출산/육아를 위해 일을 쉬거나 근무 시간을 줄여야 할 거 같아요\n\n바로가기\n고용정책 정보\n더보기\n이용가이드\n고용센터 찾기\n\n가까운 고용센터를 찾아 취업지원과\n고용 관련 상담을 받으세요.\n\n바로가기\n이용 방법\n\n고용24 서비스의 다양한 기능을 쉽게\n활용할 수 있는 이용 방법을 확인하세요.\n\n바로가기\n서식 자료\n\n필요한 서식을 다운로드하여\n간편하게 서류를 작성하세요.\n\n바로가기\n이용가이드\n더보기\n고용뉴스\n서귀포시 2027년 유해야생동물 대리포획단 모집\n\n2026-12-23\n[한라일보] 서귀포시는 유해야생동물로 인한 농작물 및 인명 피해를 예방하기 위해 23일부터 30일까지 2027년 유해야생동물 대리포획단원을 모집한다고 23일 밝혔다. 모집인원은 총 30명(멧돼지 1...\n\n\"핵심은 일자리\" 정부, 11조 투입한다...일자리·훈련 239만개 제공\n\n2026-12-23\n[머니투데이 세종=김온유 기자, 김미루 기자] [3대 민생 프로젝트] &lt;1&gt; ━ 내년 11조 투입해 일자리·훈련 239만개…'일자리 프로젝트' 가동 ━ 정부가 내년 '국민 일자리 프...\n\n고용뉴스\n더보기\n공지사항\n(조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00)\n2026-12-22\n국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00)\n2026-12-22\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n2026-11-24\n2027년 국민취업지원제도 변경사항 안내\n2026-12-23\n공지사항\n더보기\n현재 페이지\n2 / \n전체 페이지 수\n4\n멈춤\n\n기업 회원이신가요?구인 등록부터 고용 관리까지, 효율적인 인재 채용을 지원합니다.\n\n기업 서비스로 이동하기\n도우미\n맨위로\n패밀리사이트\n유관기관\n\n(27740) 충청북도 음성군 맹동면 태정로 6 한국고용정보원\n\n홈페이지 전산 이용 문의 1577-7114 (유료, 한국고용정보원 고객상담센터, 평일 09시 ~ 18시)\n\n고용·노동 분야 제도 문의 국번없이 1350 (유료, 고용노동부 고객상담센터, 평일 09시 ~ 18시)\n\n고용24는 통신판매중개자이며, 통신판매의 당사자가 아닙니다.\n상품(훈련), 상품(훈련)정보, 거래에 관한 의무와 책임은 판매자(훈련기관)에게 있습니다.\n\n이용안내\n원격지원\n이용약관\n개인정보처리방침\n이메일무단수집거부\n저작권보호정책\n오픈API 서비스\n사이트맵\n챗봇\n© Ministry of Employment and Labor, Korea Employment Information Service. All rights reserved.\n이 누리집은 고용노동부와 고용노동부 산하기관 한국고용정보원의 누리집 입니다."
+   "text": "본문 바로가기\n주메뉴 바로가기\n이 누리집은 대한민국 공식 전자정부 누리집입니다.\n개인\n기업\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n자세히 보기\n고객센터\n원격지원\n글자·화면 설정\n로그인\n회원가입\n검색\n채용정보\n취업지원\n실업급여\n직업 능력 개발\n출산휴가·육아휴직\n고용정보 콘텐츠\n전체메뉴\n고객센터\n고객센터 홈\n고용24 소개\n고용복지+센터\n고용서비스 기관안내\n이용안내\n자주하는 질문\n개선의견\n공지사항\n공지사항\n고용24 활용 수기\n설문조사\n자료실\n홈페이지 운영 정책\nOPEN-API\n페이스북(공유하기)\n엑스(공유하기)\n카카오(공유하기)\n프린트하기\n홈\n고객센터\n공지사항\n공지사항\n공지사항 목록\n공지사항\n구분\t\n전체\n공통\n기업지원금\n실업급여\n직업능력개발\n정책·제도\n채용지원\n출산휴가·육아휴직\n취업지원\n확인·신고\n채용정보\n전체\n\n등록일\t\n~\n직접입력\n오늘\n1주일\n1개월\n6개월\n1년\n\n검색어\t\n제목\n내용\n제목+내용\n삭제\n\n검색\n\n전체 217건\n\n등록일순\n제목순\n10개씩 보기\n30개씩 보기\n50개씩 보기\n적용\n번호,제목,첨부파일,출처,등록일,조회수을(를) 제공하는 표\n번호\t제목\t첨부파일\t출처\t등록일\t조회수\n1\t\n공지 [공통] (조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00)\n\t\t한고원\t2026-12-22\t2957\n2\t\n공지 [국민취업지원제도] 국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00)\n\t\t한고원\t2026-12-22\t2445\n3\t\n공지 [공통] '26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n\t\t한고원\t2026-11-24\t38616\n4\t\n공지 [공통] 고용24 홈페이지 이용약관 개정 안내(2026.6.4. 시행)\n\t\t한고원\t2026-06-17\t39465\n5\t\n공지 [공통] 시스템 정기 점검 안내(매주 월, 수 야간)\n\t\t한고원\t2026-01-26\t14029\n6\t\n[국민취업지원제도] 2027년 국민취업지원제도 변경사항 안내\n\t\t한고원\t2026-12-23\t1261\n7\t\n[공통] [작업공지] 보안장비 재구동 안내\n\t\t한고원\t2026-12-21\t1437\n8\t\n[공통] 한국산업인력공단 DB 작업으로 인한 고용24 전자지갑 서비스 중지 안내(12.22.(화) 18:00~19:00)\n\t\t한고원\t2026-12-21\t931\n9\t\n[공통] 카드 본인확인 서비스 일부 사업자 서비스 점검 안내(12.20)\n\t\t한고원\t2026-12-19\t1547\n10\t\n[공통] 휴대폰 본인확인 서비스 점검 안내(12.17)\n\t\t한고원\t2026-12-16\t2216\n처음으로 가기\n \n이전\n 1  2 3 4 5 6 7 8 9 10 \n다음\n \n마지막으로 가기\n \n도우미\n맨위로\n패밀리사이트\n유관기관\n\n(27740) 충청북도 음성군 맹동면 태정로 6 한국고용정보원\n\n홈페이지 전산 이용 문의 1577-7114 (유료, 한국고용정보원 고객상담센터, 평일 09시 ~ 18시)\n\n고용·노동 분야 제도 문의 국번없이 1350 (유료, 고용노동부 고객상담센터, 평일 09시 ~ 18시)\n\n고용24는 통신판매중개자이며, 통신판매의 당사자가 아닙니다.\n상품(훈련), 상품(훈련)정보, 거래에 관한 의무와 책임은 판매자(훈련기관)에게 있습니다.\n\n이용안내\n원격지원\n이용약관\n개인정보처리방침\n이메일무단수집거부\n저작권보호정책\n오픈API 서비스\n사이트맵\n챗봇\n© Ministry of Employment and Labor, Korea Employment Information Service. All rights reserved.\n이 누리집은 고용노동부와 고용노동부 산하기관 한국고용정보원의 누리집 입니다."
   }
  }
 }
