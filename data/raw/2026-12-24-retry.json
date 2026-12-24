@@ -1,0 +1,725 @@
+{
+ "collected_at": "2026-12-24T11:06+09:00",
+ "sources": {
+  "고용24": {
+   "ok": true,
+   "tried": [
+    {
+     "url": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1",
+     "status": 200,
+     "links": 126,
+     "final": "https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1",
+     "title": "정책/제도 안내 | 정책/제도 | 고용정보 콘텐츠",
+     "sample": "",
+     "error": "공지 목록이 비어 있음"
+    },
+    {
+     "url": "https://m.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1",
+     "status": 200,
+     "links": 126,
+     "final": "https://m.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1",
+     "title": "정책/제도 안내 | 정책/제도 | 고용정보 콘텐츠",
+     "sample": "",
+     "error": "공지 목록이 비어 있음"
+    },
+    {
+     "url": "https://www.work24.go.kr/cm/main.do",
+     "status": 200,
+     "links": 171,
+     "final": "https://www.work24.go.kr/cm/main.do",
+     "title": "고용24",
+     "sample": ""
+    }
+   ],
+   "url": "https://www.work24.go.kr/cm/main.do",
+   "title": "고용24",
+   "links": [
+    {
+     "h": "https://www.work24.go.kr/cm/main.do#gnb",
+     "t": "주메뉴 바로가기"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "3 담엔지니어링"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "4 cctv시흥"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "5 국민취업지원제도"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "6 군산 원에이치"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "7 김천시 생산직"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "8 김해시 주촌면"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "9 내일배움카드"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "1 내일배움카드"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "6 국민취업지원제도"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "채용정보 상세검색"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "AI 일자리추천"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "4차산업혁명 채용관"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "내 주변 채용정보"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "구직(이력서) 관리"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "이력서/자기소개서 관리"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "알선/입사지원 내역"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "청년일자리 강소기업"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "청년 취업역량강화"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "취업지원 프로그램 통합검색"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "청년취업역량 강화 프로그램"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "청년도전지원사업"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "청년성장프로젝트"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "우리학교 취업지원실"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "대학 재학생 맞춤형 고용서비스"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "청년일자리도약장려금"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "졸업생 특화프로그램"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "고교생 맞춤형 고용서비스"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "미래내일 일경험"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "구직자취업역량 강화프로그램"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "중장년 경력지원제"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "이력서, 자소서 작성가이드"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "직무별 자소서 작성가이드"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "취업똑똑 온라인 취업상담"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "사이버진로교육센터"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "전공별 경력가이드"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "통합경력증명 소개"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "통합경력증명서 발급"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "증명서 진위확인"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "국민취업지원제도"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "Ⅰ유형 구직촉진수당 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "Ⅱ유형 취업활동비용 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "유예·재참여 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "취업성공수당 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "수급자격 신청자 온라인 교육"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "수급자격 신청서 인터넷 제출"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "수급자격증 기재사항 변경 신고"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "수급기간 연기(변경) 신고"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "수급자격증 재교부 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "수급자격 인정명세서 발급청구"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "온라인 취업드림수첩 조회"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "실업인정 인터넷 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "온라인 취업특강(1차 실업인정 교육 포함)"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "상병급여(일반)청구"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "상병급여(출산시)청구"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "개별연장급여 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "반복수급자 재취업계획서 작성"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "실업인정 특례 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "실업인정 마일리지"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "조기재취업수당 청구"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "광역구직활동비 청구"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "직업 능력 개발"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "훈련 찾기·신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "국민내일배움카드 훈련과정"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "K-디지털 훈련"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "사업주 훈련과정"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "유관기관 훈련과정"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "정부부처별 훈련과정"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "STEP 이러닝"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "국가인적자원개발컨소시엄훈련"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "K-뉴딜 아카데미 훈련과정"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "국민내일배움카드"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "지원대상 및 휴직기간변경"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "계좌한도 추가지원 안내"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "본인부담금 결제처리(KDC)"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "돌봄서비스 환급신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "훈련 기관·강사"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "훈련기관평가정보"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "스타훈련교사조회"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "NCS확인강사 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "K-DT 교강사 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "출산휴가·육아휴직"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "출산전후(유산·사산·난임치료, 배우자 출산·유산·사산)휴가 급여 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "기간제·파견근로자 출산전후휴가 급여등에 상당하는 금액 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "예술인·노무제공자 출산전후급여등 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "고용보험 미적용자 출산(유산·사산) 급여 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "출산휴가 사용현황"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "육아휴직급여 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "육아기 근로시간 단축 급여 신청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "육아휴직/육아기 근로시간 단축 사용현황"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "육아휴직 급여 사후지급금 확인 요청"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "고용정보 콘텐츠"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "고용정보 콘텐츠"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "정책/제도 안내"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "지원금 모의계산"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "직종별 임금정보"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "쉽게보는 고용정보"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "뉴스레터 모아보기"
+    },
+    {
+     "h": "javascript:void(0);",
+     "t": "가상키보드 실행"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "이력서 작성가이드"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "구직자취업역량 강화프로그램"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "잡케어(AI진로·경력설계)"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "취업똑똑 온라인 취업상담"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "재학생 맞춤형 고용서비스"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "국민취업지원제도 신청"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "구직촉진수당 신청"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "취업동향 모아보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "우리학교 취업지원실"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "구직(이력서) 관리"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "AI추천(일자리)"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "통합경력증명서 발급"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "중장년 내일센터"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "거짓구인광고 사례조회"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "국민내일배움카드"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "AI추천(훈련)"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "미래내일 일경험"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "청년성장프로젝트"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "청년일자리 도약장려금"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "청년도전지원사업"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "수급자격 신청자 온라인 교육"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "실업인정 인터넷 신청"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "취업특강(1차 실업 인정교육 포함)"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "육아휴직 급여 신청"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "출산전후휴가 급여신청"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "수급자격신청서 인터넷 제출"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "건 사용자 님의 신청현황"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "채용공고 수 136,502건"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "지역별 일자리 정보 찾기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "직종별 일자리 정보 찾기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "테마별 일자리 정보 찾기"
+    },
+    {
+     "h": "https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf0.do?redirectUrl=%2Fa%2Fa%2F1100%2FtrnnCrsInf0Post.do&action=trnnCrsInf0Post.do&searchYn=Y",
+     "t": "교육·훈련 수 21,868건"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "국민내일배움카드 훈련과정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "K-디지털 아카데미 훈련과정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "정부부처별 훈련과정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "취업준비 취업은 하고 싶은데, 어떻게 해야 할지 모르겠어요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "일자리 찾기 내게 맞는 일자리를 찾고 싶어요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "교육훈련 취업하기 위해 공부하거나 자격증을 따고 싶어요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "실업급여 최근에 어쩔 수 없이 퇴사했어요.조만간 퇴사할 것 같아요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "출산·육아 출산/육아를 위해 일을 쉬거나 근무 시간을 줄여야 할 거 같아요 바로가기"
+    },
+    {
+     "h": "https://www.work24.go.kr/cm/c/f/1100/selecPolicyList.do?concTrgtSecd=EBQ04",
+     "t": "고용정책 정보 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "고용센터 찾기 가까운 고용센터를 찾아 취업지원과고용 관련 상담을 받으세요. 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "이용 방법 고용24 서비스의 다양한 기능을 쉽게활용할 수 있는 이용 방법을 확인하세요. 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "서식 자료 필요한 서식을 다운로드하여간편하게 서류를 작성하세요. 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "이용가이드 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "서귀포시 2027년 유해야생동물 대리포획단 모집 2026-12-23 [한라일보] 서귀포시는 유해야생동물로 인한 농작물 및 인명 피해를 예방하기 위해 23일부터 30일까지 2027년 유해야생동물 대리포획단원을 모집한다고 23일 밝혔다. 모집인원은 총 30명(멧돼지 1..."
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "\"핵심은 일자리\" 정부, 11조 투입한다...일자리·훈련 239만개 제공 2026-12-23 [머니투데이 세종=김온유 기자, 김미루 기자] [3대 민생 프로젝트] &lt;1&gt; ━ 내년 11조 투입해 일자리·훈련 239만개…'일자리 프로젝트' 가동 ━ 정부가 내년 '국민 일자리 프..."
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "고용뉴스 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "(조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00) 2026-12-22"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00) 2026-12-22"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시) 2026-11-24"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "2027년 국민취업지원제도 변경사항 안내 2026-12-23"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "공지사항 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "기업 서비스로 이동하기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "놓치고 있는 혜택 확인"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "일자리, 교육훈련, 자격증 추천"
+    },
+    {
+     "h": "https://www.eps.go.kr/index.jsp",
+     "t": "외국인고용(외국인전용)"
+    },
+    {
+     "h": "https://www.work.go.kr/cyberedu/main.do",
+     "t": "사이버진로교육센터"
+    },
+    {
+     "h": "https://saeil.mogef.go.kr/hom/HOM_Main.do",
+     "t": "여성새로일하기센터"
+    },
+    {
+     "h": "https://www.4insure.or.kr/pbiz/main/main.do",
+     "t": "4대사회보험정보연계센터"
+    },
+    {
+     "h": "https://www.hrdkorea.or.kr/",
+     "t": "한국산업인력공단"
+    },
+    {
+     "h": "https://www.koreatech.ac.kr/index.es?sid=01",
+     "t": "한국기술교육대학교"
+    },
+    {
+     "h": "https://eps.hrdkorea.or.kr/h2/main/main.do",
+     "t": "외국국적동포(H-2)취업교육홈페이지"
+    },
+    {
+     "h": "http://www.hugkorea.or.kr/",
+     "t": "외국인력상담센터"
+    },
+    {
+     "h": "https://www.work24.go.kr/cm/main.do#none",
+     "t": "개인정보처리방침"
+    },
+    {
+     "h": "https://www.work24.go.kr/cm/main.do#none",
+     "t": "이메일무단수집거부"
+    },
+    {
+     "h": "https://www.work24.go.kr/cm/main.do#none",
+     "t": "오픈API 서비스"
+    }
+   ],
+   "text": "본문 바로가기\n주메뉴 바로가기\n이 누리집은 대한민국 공식 전자정부 누리집입니다.\n개인\n기업\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n자세히 보기\n고객센터\n원격지원\n글자·화면 설정\n로그인\n회원가입\n검색\n채용정보\n취업지원\n실업급여\n직업 능력 개발\n출산휴가·육아휴직\n고용정보 콘텐츠\n전체메뉴\n고용24 개인 서비스\n\n나만의 고용서비스, 고용24\n\n전체\n가상키보드 실행\n검색\n취업준비\n일자리 찾기\n훈련 역량 강화\n실업·육아휴직\n\n일자리 찾기\n\n구직(이력서) 관리\n\n맞춤채용정보\n\nAI추천(일자리)\n\n채용행사\n\n통합경력증명서 발급\n\n중장년 내일센터\n\n거짓구인광고 사례조회\n\n채용공고와 참여 가능한\n교육·훈련을 확인해 보세요.\n채용공고 수\n136,502건\n지역별 일자리 정보 찾기\n직종별 일자리 정보 찾기\n테마별 일자리 정보 찾기\n교육·훈련 수\n21,868건\n국민내일배움카드 훈련과정\nK-디지털 아카데미 훈련과정\n정부부처별 훈련과정\n고용정책 정보\n취업준비\n\n취업은 하고 싶은데, 어떻게 해야 할지 모르겠어요\n\n바로가기\n일자리 찾기\n\n내게 맞는 일자리를 찾고 싶어요\n\n바로가기\n교육훈련\n\n취업하기 위해 공부하거나 자격증을 따고 싶어요\n\n바로가기\n실업급여\n\n최근에 어쩔 수 없이 퇴사했어요.조만간 퇴사할 것 같아요\n\n바로가기\n출산·육아\n\n출산/육아를 위해 일을 쉬거나 근무 시간을 줄여야 할 거 같아요\n\n바로가기\n고용정책 정보\n더보기\n이용가이드\n고용센터 찾기\n\n가까운 고용센터를 찾아 취업지원과\n고용 관련 상담을 받으세요.\n\n바로가기\n이용 방법\n\n고용24 서비스의 다양한 기능을 쉽게\n활용할 수 있는 이용 방법을 확인하세요.\n\n바로가기\n서식 자료\n\n필요한 서식을 다운로드하여\n간편하게 서류를 작성하세요.\n\n바로가기\n이용가이드\n더보기\n고용뉴스\n서귀포시 2027년 유해야생동물 대리포획단 모집\n\n2026-12-23\n[한라일보] 서귀포시는 유해야생동물로 인한 농작물 및 인명 피해를 예방하기 위해 23일부터 30일까지 2027년 유해야생동물 대리포획단원을 모집한다고 23일 밝혔다. 모집인원은 총 30명(멧돼지 1...\n\n\"핵심은 일자리\" 정부, 11조 투입한다...일자리·훈련 239만개 제공\n\n2026-12-23\n[머니투데이 세종=김온유 기자, 김미루 기자] [3대 민생 프로젝트] &lt;1&gt; ━ 내년 11조 투입해 일자리·훈련 239만개…'일자리 프로젝트' 가동 ━ 정부가 내년 '국민 일자리 프...\n\n고용뉴스\n더보기\n공지사항\n(조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00)\n2026-12-22\n국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00)\n2026-12-22\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n2026-11-24\n2027년 국민취업지원제도 변경사항 안내\n2026-12-23\n공지사항\n더보기\n현재 페이지\n2 / \n전체 페이지 수\n4\n멈춤\n\n기업 회원이신가요?구인 등록부터 고용 관리까지, 효율적인 인재 채용을 지원합니다.\n\n기업 서비스로 이동하기\n도우미\n맨위로\n패밀리사이트\n유관기관\n\n(27740) 충청북도 음성군 맹동면 태정로 6 한국고용정보원\n\n홈페이지 전산 이용 문의 1577-7114 (유료, 한국고용정보원 고객상담센터, 평일 09시 ~ 18시)\n\n고용·노동 분야 제도 문의 국번없이 1350 (유료, 고용노동부 고객상담센터, 평일 09시 ~ 18시)\n\n고용24는 통신판매중개자이며, 통신판매의 당사자가 아닙니다.\n상품(훈련), 상품(훈련)정보, 거래에 관한 의무와 책임은 판매자(훈련기관)에게 있습니다.\n\n이용안내\n원격지원\n이용약관\n개인정보처리방침\n이메일무단수집거부\n저작권보호정책\n오픈API 서비스\n사이트맵\n챗봇\n© Ministry of Employment and Labor, Korea Employment Information Service. All rights reserved.\n이 누리집은 고용노동부와 고용노동부 산하기관 한국고용정보원의 누리집 입니다."
+  }
+ }
+}
