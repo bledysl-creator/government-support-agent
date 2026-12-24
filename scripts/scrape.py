@@ -37,7 +37,8 @@ SOURCES = {
     "GBSA":           ["https://www.gbsa.or.kr/board/notice.do", "https://www.egbiz.or.kr/", "https://www.gbsa.or.kr/"],
     "경기테크노파크": ["https://pms.gtp.or.kr/web/business/webBusinessList.do", "https://www.gtp.or.kr/"],
     "고용노동부":     ["https://www.moel.go.kr/news/notice/noticeList.do"],
-    "고용24":         ["https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1", "https://m.work24.go.kr/cm/main.do"],
+    # 고용24 공지사항 게시판. 목록이 비어 나오면 최근 공지 몇 건이 보이는 메인 화면으로 대신한다
+    "고용24":         ["https://www.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1", "https://m.work24.go.kr/cm/c/a/0100/selectBbttList.do?currentPageNo=1", "https://www.work24.go.kr/cm/main.do"],
     "고용노동부_지원제도": ["https://www.moel.go.kr/info/govsupport/govsupportcon/govSupportConList.do"],
     "KHIDI":          ["https://www.khidi.or.kr/board?menuId=MENU01108", "https://www.khidi.or.kr/main"],
     # 교육 분야 (임직원·중소기업 교육, 사업주훈련, 의료기기 규제·인허가 교육)
@@ -136,6 +137,9 @@ with sync_playwright() as p:
                 text = (text or "")[:30000]
                 status = r.status if r else None
                 res["tried"].append({"url": url, "status": status, "links": len(links), "final": page.url, "title": (page.title() or "")[:80], "sample": " ".join((text or "").split())[:300] if len(links) < 5 else ""})
+                if name == "고용24" and "selectBbttList" in url and "등록된 내용이 없습니다" in text:
+                    res["tried"][-1]["error"] = "공지 목록이 비어 있음"
+                    continue
                 last = urls[-1] if not isinstance(urls[-1], tuple) else urls[-1][0]
                 gate_followed = len(urls) > len(SOURCES[name])
                 if status and status < 400 and len(links) >= 5 and not url.rstrip("/").endswith((".or.kr", ".go.kr")) or (status and status < 400 and (url == last or gate_followed) and len(links) >= 5):
