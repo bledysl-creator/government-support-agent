@@ -37,7 +37,7 @@ SOURCES = {
     "GBSA":           ["https://www.gbsa.or.kr/board/notice.do", "https://www.egbiz.or.kr/", "https://www.gbsa.or.kr/"],
     "경기테크노파크": ["https://pms.gtp.or.kr/web/business/webBusinessList.do", "https://www.gtp.or.kr/"],
     "고용노동부":     ["https://www.moel.go.kr/news/notice/noticeList.do"],
-    # 고용24 공지사항은 고정 주소가 없어 메인 화면에서 "공지사항" 메뉴를 눌러 들어간다 (open_work24_notice)
+    # 고용24 공지사항은 고정 주소가 없어 메인 화면에서 "공지사항 더보기"를 눌러 들어간다 (open_work24_notice)
     "고용24":         ["https://www.work24.go.kr/cm/main.do", "https://m.work24.go.kr/cm/main.do"],
     "고용노동부_지원제도": ["https://www.moel.go.kr/info/govsupport/govsupportcon/govSupportConList.do"],
     "KHIDI":          ["https://www.khidi.or.kr/board?menuId=MENU01108", "https://www.khidi.or.kr/main"],
@@ -76,18 +76,17 @@ def failed_sources():
 
 
 def open_work24_notice(page):
-    import re
-    c = page.content()
-    for m in re.finditer("공지사항", c):
-        print("DIAG", " ".join(c[max(0, m.start()-350):m.end()+250].split()))
-    loc = page.locator("a", has_text=re.compile(r"^\s*공지사항\s*$"))
-    print("DIAG n", loc.count())
+    """고용24 메인 화면에서 공지사항 '더보기'를 눌러 공지 목록으로 이동한다. 실패하면 오류를 던진다.
+    (사이트가 브라우저 기본 기능을 덮어써서 locator 클릭은 동작하지 않아 evaluate로 누른다)"""
+    with page.expect_navigation(wait_until="domcontentloaded", timeout=30000):
+        page.evaluate("() => { document.querySelector('.notice a.btn_more').click(); }")
     try:
-        loc.first.dispatch_event("click")
-        page.wait_for_timeout(8000)
-    except Exception as e:
-        print("DIAG err", str(e)[:300])
-    print("DIAG url", page.url, page.title())
+        page.wait_for_load_state("networkidle", timeout=15000)
+    except Exception:
+        pass
+    page.wait_for_timeout(2000)
+    if "공지사항" not in (page.title() or ""):
+        raise RuntimeError("공지사항 목록으로 이동하지 못함: " + (page.title() or "")[:80])
 
 
 args = [a for a in sys.argv[1:] if a != "--retry"]
