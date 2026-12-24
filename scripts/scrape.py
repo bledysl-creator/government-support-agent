@@ -37,7 +37,7 @@ SOURCES = {
     "GBSA":           ["https://www.gbsa.or.kr/board/notice.do", "https://www.egbiz.or.kr/", "https://www.gbsa.or.kr/"],
     "경기테크노파크": ["https://pms.gtp.or.kr/web/business/webBusinessList.do", "https://www.gtp.or.kr/"],
     "고용노동부":     ["https://www.moel.go.kr/news/notice/noticeList.do"],
-    # 고용24 공지사항은 고정 주소가 없어 메인 화면에서 "공지사항 더보기"를 눌러 들어간다 (open_work24_notice)
+    # 고용24 공지사항은 목록 주소만 열면 빈 화면이 나와 메인 화면에서 "공지사항 더보기"를 눌러 들어간다 (open_work24_notice)
     "고용24":         ["https://www.work24.go.kr/cm/main.do", "https://m.work24.go.kr/cm/main.do"],
     "고용노동부_지원제도": ["https://www.moel.go.kr/info/govsupport/govsupportcon/govSupportConList.do"],
     "KHIDI":          ["https://www.khidi.or.kr/board?menuId=MENU01108", "https://www.khidi.or.kr/main"],
