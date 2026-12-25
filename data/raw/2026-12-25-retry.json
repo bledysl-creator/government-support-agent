@@ -1,23 +1,27 @@
 {
- "collected_at": "2026-12-25T11:10+09:00",
+ "collected_at": "2026-12-25T16:45+09:00",
  "sources": {
   "고용24": {
    "ok": true,
    "tried": [
     {
      "url": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1",
+     "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "url": "https://m.work24.go.kr/cm/main.do",
      "status": 200,
-     "links": 144,
-     "final": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1",
-     "title": "서식자료실 | 자료실 | 고객센터",
+     "links": 171,
+     "final": "https://m.work24.go.kr/cm/main.do",
+     "title": "고용24",
      "sample": ""
     }
    ],
-   "url": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1",
-   "title": "서식자료실 | 자료실 | 고객센터",
+   "url": "https://m.work24.go.kr/cm/main.do",
+   "title": "고용24",
    "links": [
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#gnb",
+     "h": "https://m.work24.go.kr/cm/main.do#gnb",
      "t": "주메뉴 바로가기"
     },
     {
@@ -410,135 +414,243 @@
     },
     {
      "h": "javascript:void(0);",
-     "t": "고용서비스 기관안내"
+     "t": "가상키보드 실행"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "고용서비스우수기관"
+     "h": "javascript:void(0)",
+     "t": "이력서 작성가이드"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "관련기관 연락처"
+     "h": "javascript:void(0)",
+     "t": "구직자취업역량 강화프로그램"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "고용24 활용하기"
+     "h": "javascript:void(0)",
+     "t": "잡케어(AI진로·경력설계)"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "장애인 이용안내"
+     "h": "javascript:void(0)",
+     "t": "취업똑똑 온라인 취업상담"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "인증서 이용 안내"
+     "h": "javascript:void(0)",
+     "t": "재학생 맞춤형 고용서비스"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "보안프로그램 설치"
+     "h": "javascript:void(0)",
+     "t": "국민취업지원제도 신청"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "고용24 활용 수기"
+     "h": "javascript:void(0)",
+     "t": "구직촉진수당 신청"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "홈페이지 운영 정책"
+     "h": "javascript:void(0)",
+     "t": "취업동향 모아보기"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "개인정보처리방침"
+     "h": "javascript:void(0)",
+     "t": "우리학교 취업지원실"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "아동·청소년 개인정보처리방침"
+     "h": "javascript:void(0)",
+     "t": "구직(이력서) 관리"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "이메일주소무단수집거부"
+     "h": "javascript:void(0)",
+     "t": "AI추천(일자리)"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "웹 접근성 정책"
+     "h": "javascript:void(0)",
+     "t": "통합경력증명서 발급"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "OPEN-API"
+     "h": "javascript:void(0)",
+     "t": "중장년 내일센터"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "Open-API 소개"
+     "h": "javascript:void(0)",
+     "t": "거짓구인광고 사례조회"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "서비스 소개 및 신청"
+     "h": "javascript:void(0)",
+     "t": "국민내일배움카드"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "OPEN-API 공지사항"
+     "h": "javascript:void(0)",
+     "t": "AI추천(훈련)"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "페이스북(공유하기)"
+     "h": "javascript:void(0)",
+     "t": "미래내일 일경험"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "엑스(공유하기)"
+     "h": "javascript:void(0)",
+     "t": "청년성장프로젝트"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "카카오(공유하기)"
+     "h": "javascript:void(0)",
+     "t": "청년일자리 도약장려금"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "고용서비스 기관안내"
+     "h": "javascript:void(0)",
+     "t": "청년도전지원사업"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "홈페이지 운영 정책"
+     "h": "javascript:void(0)",
+     "t": "수급자격 신청자 온라인 교육"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "OPEN-API"
+     "h": "javascript:void(0)",
+     "t": "실업인정 인터넷 신청"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001754')",
-     "t": "출산육아기 고용안정장려금 지급 신청서(업무분담 지원금)"
+     "h": "javascript:void(0)",
+     "t": "취업특강(1차 실업 인정교육 포함)"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001753')",
-     "t": "출산육아기 고용안정장려금 지급 신청서(대체인력지원금)"
+     "h": "javascript:void(0)",
+     "t": "육아휴직 급여 신청"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001752')",
-     "t": "출산육아기 고용안정장려금 지급 신청서(육아휴직, 육아기 근로시간 단축 지원금)"
+     "h": "javascript:void(0)",
+     "t": "출산전후휴가 급여신청"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001751')",
-     "t": "출산육아기 고용안정장려금 지급 신청서(육아휴직, 육아기 근로시간 단축 지원금)"
+     "h": "javascript:void(0)",
+     "t": "수급자격신청서 인터넷 제출"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001750')",
-     "t": "무급 고용유지조치 실시에 대한 근로자 확인서"
+     "h": "javascript:void(0)",
+     "t": "건 사용자 님의 신청현황"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001749')",
-     "t": "무급 고용유지지원금 신청서"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001748')",
-     "t": "무급 고용유지조치계획 승인 통지서"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001747')",
-     "t": "무급 고용유지조치계획 심사표"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001746')",
-     "t": "무급 고용유지조치계획 (반려, 불승인) 통지서"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001745')",
-     "t": "무급 고용유지조치계획 검토보고서"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "채용공고 수 137,246건"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "지역별 일자리 정보 찾기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "직종별 일자리 정보 찾기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "테마별 일자리 정보 찾기"
+    },
+    {
+     "h": "https://m.work24.go.kr/hr/a/a/1100/trnnCrsInf0.do?redirectUrl=%2Fa%2Fa%2F1100%2FtrnnCrsInf0Post.do&action=trnnCrsInf0Post.do&searchYn=Y",
+     "t": "교육·훈련 수 21,964건"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "국민내일배움카드 훈련과정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "K-디지털 아카데미 훈련과정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "정부부처별 훈련과정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "취업준비 취업은 하고 싶은데, 어떻게 해야 할지 모르겠어요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "일자리 찾기 내게 맞는 일자리를 찾고 싶어요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "교육훈련 취업하기 위해 공부하거나 자격증을 따고 싶어요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "실업급여 최근에 어쩔 수 없이 퇴사했어요.조만간 퇴사할 것 같아요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "출산·육아 출산/육아를 위해 일을 쉬거나 근무 시간을 줄여야 할 거 같아요 바로가기"
+    },
+    {
+     "h": "https://m.work24.go.kr/cm/c/f/1100/selecPolicyList.do?concTrgtSecd=EBQ04",
+     "t": "고용정책 정보 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "고용센터 찾기 가까운 고용센터를 찾아 취업지원과고용 관련 상담을 받으세요. 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "이용 방법 고용24 서비스의 다양한 기능을 쉽게활용할 수 있는 이용 방법을 확인하세요. 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "서식 자료 필요한 서식을 다운로드하여간편하게 서류를 작성하세요. 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "이용가이드 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "부산 미음산단에 돌아온 쌍용전력… 100억원 투자·50명 채용 2026-12-24 베트남에 생산기지를 운영해 온 전력설비 제조기업 쌍용전력이 부산으로 돌아온다. 미음일반산업단지에 약 100억원을 투자해 제조공장과 연구소를 구축하고, 지역 청년을 중심으로 50여 명을 신규 채..."
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "경북도, 영덕군·한전KPS와 풍력발전 전문인력 양성 협약…교육부터 취업까지 연계 2026-12-24 경북도는 23일 동부청사 환동해지역본부에서 영덕군, 한전KPS㈜와 '풍력발전 전문인력 양성 및 교육기반 고도화를 위한 상호협력 업무협약'을 체결했다. 풍력발전 유지보수 인력의 교육부터 취업까지 연계..."
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "고용뉴스 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "(조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00) 2026-12-22"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00) 2026-12-22"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시) 2026-11-24"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "2027년 국민취업지원제도 변경사항 안내 2026-12-23"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "공지사항 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "기업 서비스로 이동하기"
     },
     {
      "h": "javascript:void(0)",
@@ -581,19 +693,19 @@
      "t": "외국인력상담센터"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
+     "h": "https://m.work24.go.kr/cm/main.do#none",
      "t": "개인정보처리방침"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
+     "h": "https://m.work24.go.kr/cm/main.do#none",
      "t": "이메일무단수집거부"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
+     "h": "https://m.work24.go.kr/cm/main.do#none",
      "t": "오픈API 서비스"
     }
    ],
-   "text": "본문 바로가기\n주메뉴 바로가기\n이 누리집은 대한민국 공식 전자정부 누리집입니다.\n개인\n기업\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n자세히 보기\n고객센터\n원격지원\n글자·화면 설정\n로그인\n회원가입\n검색\n채용정보\n취업지원\n실업급여\n직업 능력 개발\n출산휴가·육아휴직\n고용정보 콘텐츠\n전체메뉴\n고객센터\n고객센터 홈\n고용24 소개\n고용복지+센터\n고용서비스 기관안내\n이용안내\n자주하는 질문\n개선의견\n공지사항\n자료실\n서식자료실\n홍보자료실\n홈페이지 운영 정책\nOPEN-API\n페이스북(공유하기)\n엑스(공유하기)\n카카오(공유하기)\n프린트하기\n홈\n고객센터\n자료실\n서식자료실\n서식자료실\n서식자료실\n검색어\t\n제목\n내용\n제목+내용\n삭제\n\n검색\n\n전체 979건\n\n등록일순\n제목순\n10개씩 보기\n30개씩 보기\n50개씩 보기\n적용\n번호,서식유형,정책서비스명,서식명,첨부파일을(를) 제공하는 표\n번호\t서식유형\t정책서비스명\t서식명\t첨부파일\n1\t신청서\t업무분담 지원금\t\n출산육아기 고용안정장려금 지급 신청서(업무분담 지원금)\n\t\n다운로드\n\n2\t신청서\t대체인력지원금\t\n출산육아기 고용안정장려금 지급 신청서(대체인력지원금)\n\t\n다운로드\n\n3\t신청서\t육아기근로시간단축지원금\t\n출산육아기 고용안정장려금 지급 신청서(육아휴직, 육아기 근로시간 단축 지원금)\n\t\n다운로드\n\n4\t신청서\t육아휴직지원금\t\n출산육아기 고용안정장려금 지급 신청서(육아휴직, 육아기 근로시간 단축 지원금)\n\t\n다운로드\n\n5\t확인서\t무급 고용유지조치\t\n무급 고용유지조치 실시에 대한 근로자 확인서\n\t\n6\t신청서\t무급 고용유지조치\t\n무급 고용유지지원금 신청서\n\t\n7\t통지서\t무급 고용유지조치\t\n무급 고용유지조치계획 승인 통지서\n\t\n8\t기타\t무급 고용유지조치\t\n무급 고용유지조치계획 심사표\n\t\n9\t통지서\t무급 고용유지조치\t\n무급 고용유지조치계획 (반려, 불승인) 통지서\n\t\n10\t기타\t무급 고용유지조치\t\n무급 고용유지조치계획 검토보고서\n\t\n처음으로 가기\n \n이전\n 1  2 3 4 5 6 7 8 9 10 \n다음\n \n마지막으로 가기\n \n도우미\n맨위로\n패밀리사이트\n유관기관\n\n(27740) 충청북도 음성군 맹동면 태정로 6 한국고용정보원\n\n홈페이지 전산 이용 문의 1577-7114 (유료, 한국고용정보원 고객상담센터, 평일 09시 ~ 18시)\n\n고용·노동 분야 제도 문의 국번없이 1350 (유료, 고용노동부 고객상담센터, 평일 09시 ~ 18시)\n\n고용24는 통신판매중개자이며, 통신판매의 당사자가 아닙니다.\n상품(훈련), 상품(훈련)정보, 거래에 관한 의무와 책임은 판매자(훈련기관)에게 있습니다.\n\n이용안내\n원격지원\n이용약관\n개인정보처리방침\n이메일무단수집거부\n저작권보호정책\n오픈API 서비스\n사이트맵\n챗봇\n© Ministry of Employment and Labor, Korea Employment Information Service. All rights reserved.\n이 누리집은 고용노동부와 고용노동부 산하기관 한국고용정보원의 누리집 입니다."
+   "text": "2027년 국민취업지원제도 변경사항 안내\n\n\n\n\n\n \n일주일동안 보지 않기\n닫기\n팝업 닫기\n본문 바로가기\n주메뉴 바로가기\n이 누리집은 대한민국 공식 전자정부 누리집입니다.\n개인\n기업\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n자세히 보기\n고객센터\n원격지원\n글자·화면 설정\n로그인\n회원가입\n검색\n채용정보\n취업지원\n실업급여\n직업 능력 개발\n출산휴가·육아휴직\n고용정보 콘텐츠\n전체메뉴\n고용24 개인 서비스\n\n나만의 고용서비스, 고용24\n\n전체\n가상키보드 실행\n검색\n취업준비\n일자리 찾기\n훈련 역량 강화\n실업·육아휴직\n\n일자리 찾기\n\n구직(이력서) 관리\n\n맞춤채용정보\n\nAI추천(일자리)\n\n채용행사\n\n통합경력증명서 발급\n\n중장년 내일센터\n\n거짓구인광고 사례조회\n\n채용공고와 참여 가능한\n교육·훈련을 확인해 보세요.\n채용공고 수\n137,246건\n지역별 일자리 정보 찾기\n직종별 일자리 정보 찾기\n테마별 일자리 정보 찾기\n교육·훈련 수\n21,964건\n국민내일배움카드 훈련과정\nK-디지털 아카데미 훈련과정\n정부부처별 훈련과정\n고용정책 정보\n취업준비\n\n취업은 하고 싶은데, 어떻게 해야 할지 모르겠어요\n\n바로가기\n일자리 찾기\n\n내게 맞는 일자리를 찾고 싶어요\n\n바로가기\n교육훈련\n\n취업하기 위해 공부하거나 자격증을 따고 싶어요\n\n바로가기\n실업급여\n\n최근에 어쩔 수 없이 퇴사했어요.조만간 퇴사할 것 같아요\n\n바로가기\n출산·육아\n\n출산/육아를 위해 일을 쉬거나 근무 시간을 줄여야 할 거 같아요\n\n바로가기\n고용정책 정보\n더보기\n이용가이드\n고용센터 찾기\n\n가까운 고용센터를 찾아 취업지원과\n고용 관련 상담을 받으세요.\n\n바로가기\n이용 방법\n\n고용24 서비스의 다양한 기능을 쉽게\n활용할 수 있는 이용 방법을 확인하세요.\n\n바로가기\n서식 자료\n\n필요한 서식을 다운로드하여\n간편하게 서류를 작성하세요.\n\n바로가기\n이용가이드\n더보기\n고용뉴스\n부산 미음산단에 돌아온 쌍용전력… 100억원 투자·50명 채용\n\n2026-12-24\n베트남에 생산기지를 운영해 온 전력설비 제조기업 쌍용전력이 부산으로 돌아온다. 미음일반산업단지에 약 100억원을 투자해 제조공장과 연구소를 구축하고, 지역 청년을 중심으로 50여 명을 신규 채...\n\n경북도, 영덕군·한전KPS와 풍력발전 전문인력 양성 협약…교육부터 취업까지 연계\n\n2026-12-24\n경북도는 23일 동부청사 환동해지역본부에서 영덕군, 한전KPS㈜와 '풍력발전 전문인력 양성 및 교육기반 고도화를 위한 상호협력 업무협약'을 체결했다. 풍력발전 유지보수 인력의 교육부터 취업까지 연계...\n\n고용뉴스\n더보기\n공지사항\n(조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00)\n2026-12-22\n국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00)\n2026-12-22\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n2026-11-24\n2027년 국민취업지원제도 변경사항 안내\n2026-12-23\n공지사항\n더보기\n현재 페이지\n2 / \n전체 페이지 수\n4\n멈춤\n\n기업 회원이신가요?구인 등록부터 고용 관리까지, 효율적인 인재 채용을 지원합니다.\n\n기업 서비스로 이동하기\n도우미\n맨위로\n패밀리사이트\n유관기관\n\n(27740) 충청북도 음성군 맹동면 태정로 6 한국고용정보원\n\n홈페이지 전산 이용 문의 1577-7114 (유료, 한국고용정보원 고객상담센터, 평일 09시 ~ 18시)\n\n고용·노동 분야 제도 문의 국번없이 1350 (유료, 고용노동부 고객상담센터, 평일 09시 ~ 18시)\n\n고용24는 통신판매중개자이며, 통신판매의 당사자가 아닙니다.\n상품(훈련), 상품(훈련)정보, 거래에 관한 의무와 책임은 판매자(훈련기관)에게 있습니다.\n\n이용안내\n원격지원\n이용약관\n개인정보처리방침\n이메일무단수집거부\n저작권보호정책\n오픈API 서비스\n사이트맵\n챗봇\n© Ministry of Employment and Labor, Korea Employment Information Service. All rights reserved.\n이 누리집은 고용노동부와 고용노동부 산하기관 한국고용정보원의 누리집 입니다."
   },
   "중진공_연수원": {
    "ok": false,
