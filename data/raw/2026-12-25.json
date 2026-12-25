@@ -1,0 +1,13 @@
+{
+ "collected_at": "2026-12-25T08:56+09:00",
+ "sources": {
+  "bizinfo": {
+   "ok": false,
+   "error": "<urlopen error timed out>"
+  },
+  "kstartup": {
+   "ok": false,
+   "error": "['kisedKstartupService02', 'getAnnouncementInformation02']: <urlopen error timed out> / ['kisedKstartupService02', 'getAnnouncementInformation01']: <urlopen error timed out> / ['kisedKstartupService01', 'getAnnouncementInformation01']: <urlopen error timed out>"
+  }
+ }
+}
