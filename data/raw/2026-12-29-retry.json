@@ -1,23 +1,27 @@
 {
- "collected_at": "2026-12-29T11:11+09:00",
+ "collected_at": "2026-12-29T17:27+09:00",
  "sources": {
   "고용24": {
    "ok": true,
    "tried": [
     {
      "url": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1",
+     "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "url": "https://m.work24.go.kr/cm/main.do",
      "status": 200,
-     "links": 144,
-     "final": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1",
-     "title": "서식자료실 | 자료실 | 고객센터",
+     "links": 171,
+     "final": "https://m.work24.go.kr/cm/main.do",
+     "title": "고용24",
      "sample": ""
     }
    ],
-   "url": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1",
-   "title": "서식자료실 | 자료실 | 고객센터",
+   "url": "https://m.work24.go.kr/cm/main.do",
+   "title": "고용24",
    "links": [
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#gnb",
+     "h": "https://m.work24.go.kr/cm/main.do#gnb",
      "t": "주메뉴 바로가기"
     },
     {
@@ -410,135 +414,243 @@
     },
     {
      "h": "javascript:void(0);",
-     "t": "고용서비스 기관안내"
+     "t": "가상키보드 실행"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "고용서비스우수기관"
+     "h": "javascript:void(0)",
+     "t": "이력서 작성가이드"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "관련기관 연락처"
+     "h": "javascript:void(0)",
+     "t": "구직자취업역량 강화프로그램"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "고용24 활용하기"
+     "h": "javascript:void(0)",
+     "t": "잡케어(AI진로·경력설계)"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "장애인 이용안내"
+     "h": "javascript:void(0)",
+     "t": "취업똑똑 온라인 취업상담"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "인증서 이용 안내"
+     "h": "javascript:void(0)",
+     "t": "재학생 맞춤형 고용서비스"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "보안프로그램 설치"
+     "h": "javascript:void(0)",
+     "t": "국민취업지원제도 신청"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "고용24 활용 수기"
+     "h": "javascript:void(0)",
+     "t": "구직촉진수당 신청"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "홈페이지 운영 정책"
+     "h": "javascript:void(0)",
+     "t": "취업동향 모아보기"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "개인정보처리방침"
+     "h": "javascript:void(0)",
+     "t": "우리학교 취업지원실"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "아동·청소년 개인정보처리방침"
+     "h": "javascript:void(0)",
+     "t": "구직(이력서) 관리"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "이메일주소무단수집거부"
+     "h": "javascript:void(0)",
+     "t": "AI추천(일자리)"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "웹 접근성 정책"
+     "h": "javascript:void(0)",
+     "t": "통합경력증명서 발급"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "OPEN-API"
+     "h": "javascript:void(0)",
+     "t": "중장년 내일센터"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "Open-API 소개"
+     "h": "javascript:void(0)",
+     "t": "거짓구인광고 사례조회"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "서비스 소개 및 신청"
+     "h": "javascript:void(0)",
+     "t": "국민내일배움카드"
     },
     {
-     "h": "javascript:void(0);",
-     "t": "OPEN-API 공지사항"
+     "h": "javascript:void(0)",
+     "t": "AI추천(훈련)"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "페이스북(공유하기)"
+     "h": "javascript:void(0)",
+     "t": "미래내일 일경험"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "엑스(공유하기)"
+     "h": "javascript:void(0)",
+     "t": "청년성장프로젝트"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "카카오(공유하기)"
+     "h": "javascript:void(0)",
+     "t": "청년일자리 도약장려금"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "고용서비스 기관안내"
+     "h": "javascript:void(0)",
+     "t": "청년도전지원사업"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "홈페이지 운영 정책"
+     "h": "javascript:void(0)",
+     "t": "수급자격 신청자 온라인 교육"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
-     "t": "OPEN-API"
+     "h": "javascript:void(0)",
+     "t": "실업인정 인터넷 신청"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001754')",
-     "t": "출산육아기 고용안정장려금 지급 신청서(업무분담 지원금)"
+     "h": "javascript:void(0)",
+     "t": "취업특강(1차 실업 인정교육 포함)"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001753')",
-     "t": "출산육아기 고용안정장려금 지급 신청서(대체인력지원금)"
+     "h": "javascript:void(0)",
+     "t": "육아휴직 급여 신청"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001752')",
-     "t": "출산육아기 고용안정장려금 지급 신청서(육아휴직, 육아기 근로시간 단축 지원금)"
+     "h": "javascript:void(0)",
+     "t": "출산전후휴가 급여신청"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001751')",
-     "t": "출산육아기 고용안정장려금 지급 신청서(육아휴직, 육아기 근로시간 단축 지원금)"
+     "h": "javascript:void(0)",
+     "t": "수급자격신청서 인터넷 제출"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001750')",
-     "t": "무급 고용유지조치 실시에 대한 근로자 확인서"
+     "h": "javascript:void(0)",
+     "t": "건 사용자 님의 신청현황"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001749')",
-     "t": "무급 고용유지지원금 신청서"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001748')",
-     "t": "무급 고용유지조치계획 승인 통지서"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001747')",
-     "t": "무급 고용유지조치계획 심사표"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001746')",
-     "t": "무급 고용유지조치계획 (반려, 불승인) 통지서"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
     },
     {
-     "h": "javascript:fn_DetailInfo('FM00001745')",
-     "t": "무급 고용유지조치계획 검토보고서"
+     "h": "javascript:void(0)",
+     "t": "메뉴 추가/설정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "채용공고 수 131,210건"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "지역별 일자리 정보 찾기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "직종별 일자리 정보 찾기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "테마별 일자리 정보 찾기"
+    },
+    {
+     "h": "https://m.work24.go.kr/hr/a/a/1100/trnnCrsInf0.do?redirectUrl=%2Fa%2Fa%2F1100%2FtrnnCrsInf0Post.do&action=trnnCrsInf0Post.do&searchYn=Y",
+     "t": "교육·훈련 수 21,962건"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "국민내일배움카드 훈련과정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "K-디지털 아카데미 훈련과정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "정부부처별 훈련과정"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "취업준비 취업은 하고 싶은데, 어떻게 해야 할지 모르겠어요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "일자리 찾기 내게 맞는 일자리를 찾고 싶어요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "교육훈련 취업하기 위해 공부하거나 자격증을 따고 싶어요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "실업급여 최근에 어쩔 수 없이 퇴사했어요.조만간 퇴사할 것 같아요 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "출산·육아 출산/육아를 위해 일을 쉬거나 근무 시간을 줄여야 할 거 같아요 바로가기"
+    },
+    {
+     "h": "https://m.work24.go.kr/cm/c/f/1100/selecPolicyList.do?concTrgtSecd=EBQ04",
+     "t": "고용정책 정보 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "고용센터 찾기 가까운 고용센터를 찾아 취업지원과고용 관련 상담을 받으세요. 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "이용 방법 고용24 서비스의 다양한 기능을 쉽게활용할 수 있는 이용 방법을 확인하세요. 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "서식 자료 필요한 서식을 다운로드하여간편하게 서류를 작성하세요. 바로가기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "이용가이드 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "AI교육 수료 청년 채용기업 1인당 月 최대 235만원 지원 2026-12-29 ‘청년 AI 첫 일자리 경력 지원사업’ 내년 기업 500곳 신입 1000명 대상 ‘K-뉴딜 아카데미’ 예산도 5배 확대 정부가 내년 인공지능(AI) 교육을 마친 청년을 채용해 AI 전환(AX) ..."
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "GTX 서울역 3D 지도 만든 청년들…서울시, AI 공간정보 인재 28명 모집 2026-12-29 [머니투데이 이민하 기자] 서울시가 인공지능(AI)을 활용해 공공시설의 3차원(3D) 실내지도를 제작하고 디지털 지도 서비스를 개발할 청년 28명을 모집한다. 올해 사업 참여자 30명 가운데 11명..."
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "고용뉴스 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "(조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00) 2026-12-22"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00) 2026-12-22"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시) 2026-11-24"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "공공 마이데이터 연계 첨부파일 서비스 중단 안내 (2026년 12월 29일(화) 18:00~19:00) 2026-12-29"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "공지사항 더보기"
+    },
+    {
+     "h": "javascript:void(0)",
+     "t": "기업 서비스로 이동하기"
     },
     {
      "h": "javascript:void(0)",
@@ -581,1017 +693,19 @@
      "t": "외국인력상담센터"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
+     "h": "https://m.work24.go.kr/cm/main.do#none",
      "t": "개인정보처리방침"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
+     "h": "https://m.work24.go.kr/cm/main.do#none",
      "t": "이메일무단수집거부"
     },
     {
-     "h": "https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1#none",
+     "h": "https://m.work24.go.kr/cm/main.do#none",
      "t": "오픈API 서비스"
     }
    ],
-   "text": "본문 바로가기\n주메뉴 바로가기\n이 누리집은 대한민국 공식 전자정부 누리집입니다.\n개인\n기업\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n자세히 보기\n고객센터\n원격지원\n글자·화면 설정\n로그인\n회원가입\n검색\n채용정보\n취업지원\n실업급여\n직업 능력 개발\n출산휴가·육아휴직\n고용정보 콘텐츠\n전체메뉴\n고객센터\n고객센터 홈\n고용24 소개\n고용복지+센터\n고용서비스 기관안내\n이용안내\n자주하는 질문\n개선의견\n공지사항\n자료실\n서식자료실\n홍보자료실\n홈페이지 운영 정책\nOPEN-API\n페이스북(공유하기)\n엑스(공유하기)\n카카오(공유하기)\n프린트하기\n홈\n고객센터\n자료실\n서식자료실\n서식자료실\n서식자료실\n검색어\t\n제목\n내용\n제목+내용\n삭제\n\n검색\n\n전체 979건\n\n등록일순\n제목순\n10개씩 보기\n30개씩 보기\n50개씩 보기\n적용\n번호,서식유형,정책서비스명,서식명,첨부파일을(를) 제공하는 표\n번호\t서식유형\t정책서비스명\t서식명\t첨부파일\n1\t신청서\t업무분담 지원금\t\n출산육아기 고용안정장려금 지급 신청서(업무분담 지원금)\n\t\n다운로드\n\n2\t신청서\t대체인력지원금\t\n출산육아기 고용안정장려금 지급 신청서(대체인력지원금)\n\t\n다운로드\n\n3\t신청서\t육아기근로시간단축지원금\t\n출산육아기 고용안정장려금 지급 신청서(육아휴직, 육아기 근로시간 단축 지원금)\n\t\n다운로드\n\n4\t신청서\t육아휴직지원금\t\n출산육아기 고용안정장려금 지급 신청서(육아휴직, 육아기 근로시간 단축 지원금)\n\t\n다운로드\n\n5\t확인서\t무급 고용유지조치\t\n무급 고용유지조치 실시에 대한 근로자 확인서\n\t\n6\t신청서\t무급 고용유지조치\t\n무급 고용유지지원금 신청서\n\t\n7\t통지서\t무급 고용유지조치\t\n무급 고용유지조치계획 승인 통지서\n\t\n8\t기타\t무급 고용유지조치\t\n무급 고용유지조치계획 심사표\n\t\n9\t통지서\t무급 고용유지조치\t\n무급 고용유지조치계획 (반려, 불승인) 통지서\n\t\n10\t기타\t무급 고용유지조치\t\n무급 고용유지조치계획 검토보고서\n\t\n처음으로 가기\n \n이전\n 1  2 3 4 5 6 7 8 9 10 \n다음\n \n마지막으로 가기\n \n도우미\n맨위로\n패밀리사이트\n유관기관\n\n(27740) 충청북도 음성군 맹동면 태정로 6 한국고용정보원\n\n홈페이지 전산 이용 문의 1577-7114 (유료, 한국고용정보원 고객상담센터, 평일 09시 ~ 18시)\n\n고용·노동 분야 제도 문의 국번없이 1350 (유료, 고용노동부 고객상담센터, 평일 09시 ~ 18시)\n\n고용24는 통신판매중개자이며, 통신판매의 당사자가 아닙니다.\n상품(훈련), 상품(훈련)정보, 거래에 관한 의무와 책임은 판매자(훈련기관)에게 있습니다.\n\n이용안내\n원격지원\n이용약관\n개인정보처리방침\n이메일무단수집거부\n저작권보호정책\n오픈API 서비스\n사이트맵\n챗봇\n© Ministry of Employment and Labor, Korea Employment Information Service. All rights reserved.\n이 누리집은 고용노동부와 고용노동부 산하기관 한국고용정보원의 누리집 입니다."
-  },
-  "중진공_연수원": {
-   "ok": true,
-   "tried": [
-    {
-     "url": "https://www.kosmes.or.kr/nsh/SH/NTS/SHNTS001M0.do",
-     "status": 200,
-     "links": 245,
-     "final": "https://www.kosmes.or.kr/nsh/SH/NTS/SHNTS001M0.do?nowPage=1&searchC=&searchG=titleCon&searchT=&tabPage=01",
-     "title": "[중소벤처기업진흥공단] 알림광장>공지/알림>공지사항>중소벤처기업진흥공단",
-     "sample": ""
-    }
-   ],
-   "url": "https://www.kosmes.or.kr/nsh/SH/NTS/SHNTS001M0.do?nowPage=1&searchC=&searchG=titleCon&searchT=&tabPage=01",
-   "title": "[중소벤처기업진흥공단] 알림광장>공지/알림>공지사항>중소벤처기업진흥공단",
-   "links": [
-    {
-     "t": "단축키 자세히 알아보기",
-     "h": "javascript:fn_openKrdsPopKey();"
-    },
-    {
-     "t": "자주 하는 질문",
-     "h": "javascript:goUrl('/nsh/SH/IFS/SHIFS018M0.do');"
-    },
-    {
-     "t": "국민질문방(문의하기)",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS001M0.do');"
-    },
-    {
-     "t": "님 회원 메뉴 선택 열기",
-     "h": "javascript:void(0);"
-    },
-    {
-     "t": "마이페이지 이동",
-     "h": "javascript:goUrl('/my/map/main.do');"
-    },
-    {
-     "t": "융자대상 및 제한기업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI002M0.do');"
-    },
-    {
-     "t": "지역본지부 예산현황",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI098M0.do');"
-    },
-    {
-     "t": "지역본지부 신청일정 안내",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI099M0.do');"
-    },
-    {
-     "t": "기업온라인 서비스",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET009M0.do');"
-    },
-    {
-     "t": "온라인수출지원사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI019M0.do');"
-    },
-    {
-     "t": "글로벌강소기업 1,000+ 프로젝트",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET022M0.do');"
-    },
-    {
-     "t": "전자상거래수출 시장진출",
-     "h": "javascript:goUrl('/nsh/SH/REM/SHREM021M0.do');"
-    },
-    {
-     "t": "글로벌협력기반 구축",
-     "h": "javascript:goUrl('/nsh/SH/REM/SHREM024M0.do');"
-    },
-    {
-     "t": "글로벌비즈니스센터",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI101M0.do');"
-    },
-    {
-     "t": "K-스타트업센터",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI102M0.do');"
-    },
-    {
-     "t": "공유사무실/해외거점협력신청",
-     "h": "javascript:goUrl('/nsh/SH/REI/SHREI106M0.do');"
-    },
-    {
-     "t": "인력양성 사업소개",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI092M0.do');"
-    },
-    {
-     "t": "청년창업사관학교",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI035M0.do');"
-    },
-    {
-     "t": "기업인력애로센터",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI107M0.do');"
-    },
-    {
-     "t": "기술사관 육성사업",
-     "h": "https://www.smes.go.kr/sanhakin/?w2xPath=/wqxml/usr/10intd/intdBizTecho.xml"
-    },
-    {
-     "t": "중소기업 계약학과",
-     "h": "https://www.smes.go.kr/sanhakin/?w2xPath=/wqxml/usr/10intd/intdBizCndept.xml"
-    },
-    {
-     "t": "성과보상공제사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI118M0.do');"
-    },
-    {
-     "t": "외국전문인력 지원사업",
-     "h": "https://k-work.or.kr/"
-    },
-    {
-     "t": "밸류체인 안정화",
-     "h": "javascript:goUrl('/nsh/SH/ARF/SHARF001M0.do');"
-    },
-    {
-     "t": "동반성장 네트워크론",
-     "h": "javascript:goUrl('/nsh/SH/ARF/SHARF201M0.do');"
-    },
-    {
-     "t": "중소기업 진단사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI070M0.do');"
-    },
-    {
-     "t": "사업소개 및 지원내용",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI070M0.do');"
-    },
-    {
-     "t": "구조혁신지원사업",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET021M0.do');"
-    },
-    {
-     "t": "사업전환지원사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI048M0.do');"
-    },
-    {
-     "t": "중소기업 혁신바우처사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI094M0.do');"
-    },
-    {
-     "t": "재창업자금 지원기업에 대한 이행보증 지원",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI075M0.do');"
-    },
-    {
-     "t": "도약(Jump-Up) 프로그램",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET029M0.do');"
-    },
-    {
-     "t": "중소기업 탄소중립 지원사업",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET031M0.do');"
-    },
-    {
-     "t": "세무회계증명 온라인 제출",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET003M0.do');"
-    },
-    {
-     "t": "온라인 증명 시스템",
-     "h": "javascript:goUrl('/my/SH/MYP/SHMYP007M0.do');"
-    },
-    {
-     "t": "수출 신고정보 열람/이용 동의",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI080M0.do');"
-    },
-    {
-     "t": "대금청구 구비서류 제출",
-     "h": "javascript:goUrl('/nsh/SH/PAY/SHPAY001M0.do');"
-    },
-    {
-     "t": "신성장분야 혁신기업 육성사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI119M0.do');"
-    },
-    {
-     "t": "불법 브로커 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS004M0.do');"
-    },
-    {
-     "t": "예산낭비신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS006M0.do');"
-    },
-    {
-     "t": "기업성장응답센터(규제애로신고)",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS017M0.do');"
-    },
-    {
-     "t": "인권침해 신고상담센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS015M0.do');"
-    },
-    {
-     "t": "계약불편 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS016M0.do');"
-    },
-    {
-     "t": "불건전 외부전문가 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS022M0.do');"
-    },
-    {
-     "t": "부패공익통합신고",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS030M0.do');"
-    },
-    {
-     "t": "갑질피해 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS011M0.do');"
-    },
-    {
-     "t": "외부익명신고(레드휘슬 헬프라인)",
-     "h": "https://www.redwhistle.org/report/reportCheck.asp?organ=8045"
-    },
-    {
-     "t": "수의계약 체결현황",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS006M0.do');"
-    },
-    {
-     "t": "수의계약 사전공개",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS011M0.do');"
-    },
-    {
-     "t": "개인채무자 관련 통지 공시",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS009M0.do');"
-    },
-    {
-     "t": "자주 하는 질문",
-     "h": "javascript:goUrl('/nsh/SH/IFS/SHIFS018M0.do');"
-    },
-    {
-     "t": "규정 제·개정 예고",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS004M0.do');"
-    },
-    {
-     "t": "해외출장결과보고서(외부지원)",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS008M0.do');"
-    },
-    {
-     "t": "비공개 세부기준",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP003M0.do');"
-    },
-    {
-     "t": "기부금 모금액/활용실적",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP013M0.do');"
-    },
-    {
-     "t": "알리오 통합공시",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT025M0.do');"
-    },
-    {
-     "t": "중진공 자율공시",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT026M0.do');"
-    },
-    {
-     "t": "공공데이터 개방",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP008M0.do');"
-    },
-    {
-     "t": "공공데이터 개방 안내",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP008M0.do');"
-    },
-    {
-     "t": "공공데이터 활용 및 우수사례",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP017M0.do');"
-    },
-    {
-     "t": "기관역할과 사업개요",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT135M0.do');"
-    },
-    {
-     "t": "조직도 및 직원검색",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT009M0.do');"
-    },
-    {
-     "t": "중진공 시설 개방 안내",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT107M0.do');"
-    },
-    {
-     "t": "중진공 기업민원 보호·서비스헌장",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT124M0.do');"
-    },
-    {
-     "t": "유관 기관과 함께 해결",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT142M0.do');"
-    },
-    {
-     "t": "직무·근무지 소개",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT014M0.do');"
-    },
-    {
-     "t": "고객만족경영 추진현황",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT017M0.do');"
-    },
-    {
-     "t": "고객만족경영 추진활동",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT022M0.do');"
-    },
-    {
-     "t": "기관 윤리·인권경영 소개",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT084M0.do');"
-    },
-    {
-     "t": "윤리·인권경영 규범·방침",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT088M0.do');"
-    },
-    {
-     "t": "윤리·인권경영 추진활동",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT093M0.do');"
-    },
-    {
-     "t": "윤리·인권경영 신고·상담",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT094M0.do');"
-    },
-    {
-     "t": "기관 ESG 소개",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT127M0.do');"
-    },
-    {
-     "t": "ESG 경영보고서",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT143M0.do');"
-    },
-    {
-     "t": "안전보건 경영방침",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT115M0.do');"
-    },
-    {
-     "t": "안전경영 조직구성",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT137M0.do');"
-    },
-    {
-     "t": "주요 안전보건 활동",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT138M0.do');"
-    },
-    {
-     "t": "자주 하는 질문",
-     "h": "javascript:goUrl('/nsh/SH/IFS/SHIFS018M0.do');"
-    },
-    {
-     "t": "국민질문방(문의하기)",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS001M0.do');"
-    },
-    {
-     "t": "융자대상 및 제한기업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI002M0.do');"
-    },
-    {
-     "t": "지역본지부 예산현황",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI098M0.do');"
-    },
-    {
-     "t": "지역본지부 신청일정 안내",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI099M0.do');"
-    },
-    {
-     "t": "기업온라인 서비스",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI099M0.do');"
-    },
-    {
-     "t": "온라인수출지원사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI019M0.do');"
-    },
-    {
-     "t": "글로벌강소기업 1,000+ 프로젝트",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET022M0.do');"
-    },
-    {
-     "t": "전자상거래수출 시장진출",
-     "h": "javascript:goUrl('/nsh/SH/REM/SHREM021M0.do');"
-    },
-    {
-     "t": "글로벌협력기반 구축",
-     "h": "javascript:goUrl('/nsh/SH/REM/SHREM024M0.do');"
-    },
-    {
-     "t": "글로벌비즈니스센터",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI101M0.do');"
-    },
-    {
-     "t": "K-스타트업센터",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI102M0.do');"
-    },
-    {
-     "t": "공유사무실/해외거점협력신청",
-     "h": "javascript:goUrl('/nsh/SH/REI/SHREI106M0.do');"
-    },
-    {
-     "t": "인력양성 사업소개",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI092M0.do');"
-    },
-    {
-     "t": "청년창업사관학교",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI035M0.do');"
-    },
-    {
-     "t": "기업인력애로센터",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI107M0.do');"
-    },
-    {
-     "t": "기술사관 육성사업",
-     "h": "https://www.smes.go.kr/sanhakin/?w2xPath=/wqxml/usr/10intd/intdBizTecho.xml"
-    },
-    {
-     "t": "중소기업 계약학과",
-     "h": "https://www.smes.go.kr/sanhakin/?w2xPath=/wqxml/usr/10intd/intdBizCndept.xml"
-    },
-    {
-     "t": "성과보상공제사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI118M0.do');"
-    },
-    {
-     "t": "외국전문인력 지원사업",
-     "h": "https://k-work.or.kr/"
-    },
-    {
-     "t": "밸류체인 안정화",
-     "h": "javascript:goUrl('/nsh/SH/ARF/SHARF001M0.do');"
-    },
-    {
-     "t": "동반성장 네트워크론",
-     "h": "javascript:goUrl('/nsh/SH/ARF/SHARF201M0.do');"
-    },
-    {
-     "t": "중소기업 진단지원",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI070M0.do');"
-    },
-    {
-     "t": "사업소개 및 지원내용",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI070M0.do');"
-    },
-    {
-     "t": "구조혁신지원사업",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET021M0.do');"
-    },
-    {
-     "t": "사업전환지원사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI048M0.do');"
-    },
-    {
-     "t": "중소기업 혁신바우처사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI094M0.do');"
-    },
-    {
-     "t": "재창업자금 지원기업에 대한 이행보증 지원",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI075M0.do');"
-    },
-    {
-     "t": "도약(Jump-Up) 프로그램",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET029M0.do');"
-    },
-    {
-     "t": "중소기업 탄소중립 지원사업",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET031M0.do');"
-    },
-    {
-     "t": "세무회계증명 온라인 제출",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET003M0.do');"
-    },
-    {
-     "t": "온라인 증명 시스템",
-     "h": "javascript:goUrl('/my/SH/MYP/SHMYP007M0.do');"
-    },
-    {
-     "t": "수출 신고정보 열람/이용 동의",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI080M0.do');"
-    },
-    {
-     "t": "대금청구 구비서류 제출",
-     "h": "javascript:goUrl('/nsh/SH/PAY/SHPAY001M0.do');"
-    },
-    {
-     "t": "신성장분야 혁신기업 육성사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI119M0.do');"
-    },
-    {
-     "t": "불법 브로커 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS004M0.do');"
-    },
-    {
-     "t": "예산낭비신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS006M0.do');"
-    },
-    {
-     "t": "기업성장응답센터(규제애로신고)",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS017M0.do');"
-    },
-    {
-     "t": "인권침해 신고상담센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS015M0.do');"
-    },
-    {
-     "t": "계약불편 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS016M0.do');"
-    },
-    {
-     "t": "불건전 외부전문가 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS022M0.do');"
-    },
-    {
-     "t": "부패공익통합신고",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS030M0.do');"
-    },
-    {
-     "t": "갑질피해 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS011M0.do');"
-    },
-    {
-     "t": "외부익명신고(레드휘슬 헬프라인)",
-     "h": "https://www.redwhistle.org/report/reportCheck.asp?organ=8045"
-    },
-    {
-     "t": "수의계약 체결현황",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS006M0.do');"
-    },
-    {
-     "t": "수의계약 사전공개",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS011M0.do');"
-    },
-    {
-     "t": "개인채무자 관련 통지 공시",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS009M0.do');"
-    },
-    {
-     "t": "자주 하는 질문",
-     "h": "javascript:goUrl('/nsh/SH/IFS/SHIFS018M0.do');"
-    },
-    {
-     "t": "규정 제·개정 예고",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS004M0.do');"
-    },
-    {
-     "t": "해외출장결과보고서(외부지원)",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS008M0.do');"
-    },
-    {
-     "t": "비공개 세부기준",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP003M0.do');"
-    },
-    {
-     "t": "기부금 모금액/활용실적",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP013M0.do');"
-    },
-    {
-     "t": "알리오 통합공시",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT025M0.do');"
-    },
-    {
-     "t": "중진공 자율공시",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT026M0.do');"
-    },
-    {
-     "t": "공공데이터 개방",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP008M0.do');"
-    },
-    {
-     "t": "공공데이터 개방 안내",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP008M0.do');"
-    },
-    {
-     "t": "공공데이터 활용 및 우수사례",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP017M0.do');"
-    },
-    {
-     "t": "기관역할과 사업개요",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT135M0.do');"
-    },
-    {
-     "t": "조직도 및 직원검색",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT009M0.do');"
-    },
-    {
-     "t": "중진공 시설 개방 안내",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT107M0.do');"
-    },
-    {
-     "t": "중진공 기업민원 보호·서비스헌장",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT124M0.do');"
-    },
-    {
-     "t": "유관 기관과 함께 해결",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT142M0.do');"
-    },
-    {
-     "t": "직무·근무지 소개",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT014M0.do');"
-    },
-    {
-     "t": "고객만족경영 추진현황",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT017M0.do');"
-    },
-    {
-     "t": "고객만족경영 추진활동",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT022M0.do');"
-    },
-    {
-     "t": "기관 윤리·인권경영 소개",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT084M0.do');"
-    },
-    {
-     "t": "윤리·인권경영 규범·방침",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT088M0.do');"
-    },
-    {
-     "t": "윤리·인권경영 추진활동",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT093M0.do');"
-    },
-    {
-     "t": "윤리·인권경영 신고·상담",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT094M0.do');"
-    },
-    {
-     "t": "기관 ESG 소개",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT127M0.do');"
-    },
-    {
-     "t": "ESG 경영보고서",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT143M0.do');"
-    },
-    {
-     "t": "안전보건 경영방침",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT115M0.do');"
-    },
-    {
-     "t": "안전경영 조직구성",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT137M0.do');"
-    },
-    {
-     "t": "주요 안전보건 활동",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT138M0.do');"
-    },
-    {
-     "t": "통합회원 로그인",
-     "h": "javascript:goUrl('/sso/login.do')"
-    },
-    {
-     "t": "융자대상 및 제한기업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI002M0.do');"
-    },
-    {
-     "t": "지역본지부 예산현황",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI098M0.do');"
-    },
-    {
-     "t": "지역본지부 신청일정 안내",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI099M0.do');"
-    },
-    {
-     "t": "기업온라인 서비스",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET009M0.do');"
-    },
-    {
-     "t": "온라인수출지원사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI019M0.do');"
-    },
-    {
-     "t": "글로벌강소기업 1,000+ 프로젝트",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET022M0.do');"
-    },
-    {
-     "t": "전자상거래수출 시장진출",
-     "h": "javascript:goUrl('/nsh/SH/REM/SHREM021M0.do');"
-    },
-    {
-     "t": "글로벌협력기반 구축",
-     "h": "javascript:void(0);"
-    },
-    {
-     "t": "글로벌비즈니스센터",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI101M0.do');"
-    },
-    {
-     "t": "K-스타트업센터",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI102M0.do');"
-    },
-    {
-     "t": "공유사무실/해외거점협력신청",
-     "h": "javascript:goUrl('/nsh/SH/REI/SHREI106M0.do');"
-    },
-    {
-     "t": "인력양성 사업소개",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI092M0.do');"
-    },
-    {
-     "t": "청년창업사관학교",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI035M0.do');"
-    },
-    {
-     "t": "기업인력애로센터",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI107M0.do');"
-    },
-    {
-     "t": "기술사관 육성사업",
-     "h": "https://www.smes.go.kr/sanhakin/?w2xPath=/wqxml/usr/10intd/intdBizTecho.xml"
-    },
-    {
-     "t": "중소기업 계약학과",
-     "h": "https://www.smes.go.kr/sanhakin/?w2xPath=/wqxml/usr/10intd/intdBizCndept.xml"
-    },
-    {
-     "t": "성과보상공제사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI118M0.do');"
-    },
-    {
-     "t": "외국전문인력 지원사업",
-     "h": "https://k-work.or.kr/"
-    },
-    {
-     "t": "밸류체인 안정화",
-     "h": "javascript:void(0);"
-    },
-    {
-     "t": "동반성장 네트워크론",
-     "h": "javascript:goUrl('/nsh/SH/ARF/SHARF201M0.do');"
-    },
-    {
-     "t": "중소기업 진단지원",
-     "h": "javascript:void(0);"
-    },
-    {
-     "t": "사업소개 및 지원내용",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI070M0.do');"
-    },
-    {
-     "t": "구조혁신지원사업",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET021M0.do');"
-    },
-    {
-     "t": "사업전환지원사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI048M0.do');"
-    },
-    {
-     "t": "중소기업 혁신바우처사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI094M0.do');"
-    },
-    {
-     "t": "재창업자금 지원기업에 대한 이행보증 지원",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI075M0.do');"
-    },
-    {
-     "t": "도약(Jump-Up) 프로그램",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET029M0.do');"
-    },
-    {
-     "t": "중소기업 탄소중립 지원사업",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET031M0.do');"
-    },
-    {
-     "t": "세무회계증명 온라인 제출",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET003M0.do');"
-    },
-    {
-     "t": "온라인 증명 시스템",
-     "h": "javascript:goUrl('/my/SH/MYP/SHMYP007M0.do');"
-    },
-    {
-     "t": "수출 신고정보 열람/이용 동의",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI080M0.do');"
-    },
-    {
-     "t": "대금청구 구비서류 제출",
-     "h": "javascript:goUrl('/nsh/SH/PAY/SHPAY001M0.do');"
-    },
-    {
-     "t": "신성장분야 혁신기업 육성사업",
-     "h": "javascript:goUrl('/nsh/SH/SBI/SHSBI119M0.do');"
-    },
-    {
-     "t": "불법 브로커 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS004M0.do');"
-    },
-    {
-     "t": "예산낭비신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS006M0.do');"
-    },
-    {
-     "t": "기업성장응답센터(규제애로신고)",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS017M0.do');"
-    },
-    {
-     "t": "인권침해 신고상담센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS015M0.do');"
-    },
-    {
-     "t": "계약불편 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS016M0.do');"
-    },
-    {
-     "t": "불건전 외부전문가 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS022M0.do');"
-    },
-    {
-     "t": "부패공익통합신고",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS030M0.do');"
-    },
-    {
-     "t": "갑질피해 신고센터",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS011M0.do');"
-    },
-    {
-     "t": "외부익명신고(레드휘슬 헬프라인)",
-     "h": "https://www.redwhistle.org/report/reportCheck.asp?organ=8045"
-    },
-    {
-     "t": "수의계약 체결현황",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS006M0.do');"
-    },
-    {
-     "t": "수의계약 사전공개",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS011M0.do');"
-    },
-    {
-     "t": "개인채무자 관련 통지 공시",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS009M0.do');"
-    },
-    {
-     "t": "자주 하는 질문",
-     "h": "javascript:goUrl('/nsh/SH/IFS/SHIFS018M0.do');"
-    },
-    {
-     "t": "규정 제·개정 예고",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS004M0.do');"
-    },
-    {
-     "t": "해외출장결과보고서(외부지원)",
-     "h": "javascript:goUrl('/nsh/SH/NTS/SHNTS008M0.do');"
-    },
-    {
-     "t": "비공개 세부기준",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP003M0.do');"
-    },
-    {
-     "t": "기부금 모금액/활용실적",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP013M0.do');"
-    },
-    {
-     "t": "알리오 통합공시",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT025M0.do');"
-    },
-    {
-     "t": "중진공 자율공시",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT026M0.do');"
-    },
-    {
-     "t": "공공데이터 개방",
-     "h": "javascript:void(0);"
-    },
-    {
-     "t": "공공데이터 개방 안내",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP008M0.do');"
-    },
-    {
-     "t": "공공데이터 활용 및 우수사례",
-     "h": "javascript:goUrl('/nsh/SH/IOP/SHIOP017M0.do');"
-    },
-    {
-     "t": "기관역할과 사업개요",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT135M0.do');"
-    },
-    {
-     "t": "조직도 및 직원검색",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT009M0.do');"
-    },
-    {
-     "t": "중진공 시설 개방 안내",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT107M0.do');"
-    },
-    {
-     "t": "중진공 기업민원 보호·서비스헌장",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT124M0.do');"
-    },
-    {
-     "t": "유관 기관과 함께 해결",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT142M0.do');"
-    },
-    {
-     "t": "직무·근무지 소개",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT014M0.do');"
-    },
-    {
-     "t": "고객만족경영 추진현황",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT017M0.do');"
-    },
-    {
-     "t": "고객만족경영 추진활동",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT022M0.do');"
-    },
-    {
-     "t": "기관 윤리·인권경영 소개",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT084M0.do');"
-    },
-    {
-     "t": "윤리·인권경영 규범·방침",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT088M0.do');"
-    },
-    {
-     "t": "윤리·인권경영 추진활동",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT093M0.do');"
-    },
-    {
-     "t": "윤리·인권경영 신고·상담",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT094M0.do');"
-    },
-    {
-     "t": "기관 ESG 소개",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT127M0.do');"
-    },
-    {
-     "t": "ESG 경영보고서",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT143M0.do');"
-    },
-    {
-     "t": "안전보건 경영방침",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT115M0.do');"
-    },
-    {
-     "t": "안전경영 조직구성",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT137M0.do');"
-    },
-    {
-     "t": "주요 안전보건 활동",
-     "h": "javascript:goUrl('/nsh/SH/SIT/SHSIT138M0.do');"
-    },
-    {
-     "t": "수의계약 체결현황",
-     "h": "javascript:fn_goUrl('/nsh/SH/NTS/SHNTS006M0.do')"
-    },
-    {
-     "t": "수의계약 사전공개",
-     "h": "javascript:fn_goUrl('/nsh/SH/NTS/SHNTS006M0.do')"
-    },
-    {
-     "t": "개인채무자 관련 통지 공시",
-     "h": "javascript:fn_goUrl('/nsh/SH/NTS/SHNTS009M0.do')"
-    },
-    {
-     "t": "자주 하는 질문",
-     "h": "javascript:fn_goUrl('/nsh/SH/IFS/SHIFS018M0.do')"
-    },
-    {
-     "t": "중소벤처기업진흥공단",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "PHP 보안취약점(PHP2Shell) 관련 기업 보안 대응 수칙",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "새정부 출범, 중소벤처기업과 함께 뛴 중진공의 성과",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "2027년 글로벌 강소기업 1000+ 프로젝트 참여기업 모집공고",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "2027년 수출지원기반활용사업 수출성장패키지 1차 모집공고",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "[중소벤처기업진흥공단] 2027년 성장기업회사채발행지원금융(P-CBO) 주관증권사 선정 공고",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "2027년 중소기업 정책자금 융자계획 공고",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "2027년 「대·중소기업 상생 일자리 프로그램」 보조사업자 모집 공고",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "2027년도 「선제적 자율구조개선 프로그램」 경영개선계획수립(약식, 심층) 수행 회계법인 모집공고",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "「신성장 분야 혁신기업 육성」사업 참여기업 모집",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "2026년 중소기업 정책자금 융자계획 공고 개정(5차)",
-     "h": "javascript:void(0)"
-    },
-    {
-     "t": "개인정보처리방침",
-     "h": "javascript:goUrl('/nsh/SH/IFS/SHIFS007M0.do');"
-    },
-    {
-     "t": "누리집 이용안내",
-     "h": "javascript:goUrl('/nsh/SH/IFS/SHIFS001M0.do');"
-    },
-    {
-     "t": "누리집 개선의견",
-     "h": "javascript:goUrl('/nsh/SH/PTS/SHPTS001M0.do');"
-    },
-    {
-     "t": "이메일무단수집거부",
-     "h": "javascript:goUrl('/nsh/SH/IFS/SHIFS004M0.do');"
-    },
-    {
-     "t": "누리집 안내지도",
-     "h": "javascript:goUrl('/nsh/SH/IFS/SHIFS021M0.do');"
-    },
-    {
-     "t": "KOSME 통합신고센터",
-     "h": "javascript:goUrl('/nsh/SH/RET/SHRET014M0.do');"
-    }
-   ],
-   "text": "본문바로가기\n누리집\n디지털지점\n알려드려요\n공지사항\n자주 하는 질문\n국민질문방(문의하기)\n통합회원 로그인\n로그인\n회원가입\nEnglish\n지원사업\n참여광장\n알림광장\n정보공개\n중진공소개\n지원사업\n참여광장\n알림광장\n정보공개\n중진공소개\n\n전체메뉴\n\n검색\n공지사항\n\n알림광장\n공지/알림\n공지사항\n전체\n컨설팅\n자금지원\n공제사업\n연수\n해외마케팅\n정보제공\n인력\n수출인큐베이터\n창업지원\n기타\n제목+내용\n제목\n내용\n검색\n중소벤처기업진흥공단\n유관기관\n중진공 공지사항표이며 번호, 구분, 제목, 사업시작일(게시일), 사업종료일(게시종료일) 항목으로 구성되어 있다.\n번호\t유형\t구분\t제목\t사업시작일\n(게시일)\t사업종료일\n(게시종료일)\n38\t중요\t정보제공\t\nPHP 보안취약점(PHP2Shell) 관련 기업 보안 대응 수칙\n\t2026-10-23 13:00\t2026-12-31 00:00\n37\t중요\t컨설팅\t\n새정부 출범, 중소벤처기업과 함께 뛴 중진공의 성과\n\t2026-09-22 00:00\t2026-12-31 00:00\n36\t공지\t해외마케팅\t\n2027년 글로벌 강소기업 1000+ 프로젝트 참여기업 모집공고\n\t2026-12-29 10:00\t2027-01-15 17:00\n35\t공지\t해외마케팅\t\n2027년 수출지원기반활용사업 수출성장패키지 1차 모집공고\n\t2026-12-29 10:00\t2027-01-15 17:00\n34\t공지\t자금지원\t\n[중소벤처기업진흥공단] 2027년 성장기업회사채발행지원금융(P-CBO) 주관증권사 선정 공고\n\t2026-12-29 10:00\t2027-01-22 23:50\n33\t공지\t자금지원\t\n2027년 중소기업 정책자금 융자계획 공고\n\t2026-12-22 00:00\t2027-12-31 23:50\n32\t공지\t기타\t\n2027년 「대·중소기업 상생 일자리 프로그램」 보조사업자 모집 공고\n\t2026-12-16 14:00\t2027-01-01 18:00\n31\t공지\t기타\t\n2027년도 「선제적 자율구조개선 프로그램」 경영개선계획수립(약식, 심층) 수행 회계법인 모집공고\n\t2026-12-16 09:00\t2026-12-29 18:00\n30\t공지\t컨설팅\t\n「신성장 분야 혁신기업 육성」사업 참여기업 모집\n\t2026-12-07 12:00\t2026-12-31 18:00\n29\t공지\t자금지원\t\n2026년 중소기업 정책자금 융자계획 공고 개정(5차)\n\t2026-11-24 00:00\t2026-12-31 00:00\n1\n2\n3\n4\n개인정보처리방침\n누리집 설명서\n누리집 이용안내\n누리집 개선의견\n저작권정책\n회원약관\n이메일무단수집거부\n오시는길\n누리집 안내지도\n\n중소기업 통합콜센터 국번없이 1357\n\n(52851)경상남도 진주시 동진로 430 (충무공동) 사업자등록번호 : 116-82-01561 대표번호 : 1357\n\nCOPYRIGHT ⓒKOSME All Right Reserved.\n\n원격지원\nKOSME 통합신고센터\nTOP"
+   "text": "본문 바로가기\n주메뉴 바로가기\n이 누리집은 대한민국 공식 전자정부 누리집입니다.\n개인\n기업\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n자세히 보기\n고객센터\n원격지원\n글자·화면 설정\n로그인\n회원가입\n검색\n채용정보\n취업지원\n실업급여\n직업 능력 개발\n출산휴가·육아휴직\n고용정보 콘텐츠\n전체메뉴\n고용24 개인 서비스\n\n나만의 고용서비스, 고용24\n\n전체\n가상키보드 실행\n검색\n취업준비\n일자리 찾기\n훈련 역량 강화\n실업·육아휴직\n\n일자리 찾기\n\n구직(이력서) 관리\n\n맞춤채용정보\n\nAI추천(일자리)\n\n채용행사\n\n통합경력증명서 발급\n\n중장년 내일센터\n\n거짓구인광고 사례조회\n\n채용공고와 참여 가능한\n교육·훈련을 확인해 보세요.\n채용공고 수\n131,210건\n지역별 일자리 정보 찾기\n직종별 일자리 정보 찾기\n테마별 일자리 정보 찾기\n교육·훈련 수\n21,962건\n국민내일배움카드 훈련과정\nK-디지털 아카데미 훈련과정\n정부부처별 훈련과정\n고용정책 정보\n취업준비\n\n취업은 하고 싶은데, 어떻게 해야 할지 모르겠어요\n\n바로가기\n일자리 찾기\n\n내게 맞는 일자리를 찾고 싶어요\n\n바로가기\n교육훈련\n\n취업하기 위해 공부하거나 자격증을 따고 싶어요\n\n바로가기\n실업급여\n\n최근에 어쩔 수 없이 퇴사했어요.조만간 퇴사할 것 같아요\n\n바로가기\n출산·육아\n\n출산/육아를 위해 일을 쉬거나 근무 시간을 줄여야 할 거 같아요\n\n바로가기\n고용정책 정보\n더보기\n이용가이드\n고용센터 찾기\n\n가까운 고용센터를 찾아 취업지원과\n고용 관련 상담을 받으세요.\n\n바로가기\n이용 방법\n\n고용24 서비스의 다양한 기능을 쉽게\n활용할 수 있는 이용 방법을 확인하세요.\n\n바로가기\n서식 자료\n\n필요한 서식을 다운로드하여\n간편하게 서류를 작성하세요.\n\n바로가기\n이용가이드\n더보기\n고용뉴스\nAI교육 수료 청년 채용기업 1인당 月 최대 235만원 지원\n\n2026-12-29\n‘청년 AI 첫 일자리 경력 지원사업’ 내년 기업 500곳 신입 1000명 대상 ‘K-뉴딜 아카데미’ 예산도 5배 확대 정부가 내년 인공지능(AI) 교육을 마친 청년을 채용해 AI 전환(AX) ...\n\nGTX 서울역 3D 지도 만든 청년들…서울시, AI 공간정보 인재 28명 모집\n\n2026-12-29\n[머니투데이 이민하 기자] 서울시가 인공지능(AI)을 활용해 공공시설의 3차원(3D) 실내지도를 제작하고 디지털 지도 서비스를 개발할 청년 28명을 모집한다. 올해 사업 참여자 30명 가운데 11명...\n\n고용뉴스\n더보기\n공지사항\n(조치 완료) 고용24 직무능력인정서, 통합경력증명서 발급 서비스 일시 중단 안내('26.12.22.(화) 18:00 ~ '26.12.23.(수) 09:00)\n2026-12-22\n국민취업지원제도 '27년 지침 시행에 따른 시스템 중단 안내(12.31, 18:00~24:00)\n2026-12-22\n'26년도 고용보험 지원금 지급 마감 관련 공지(2026.12.28. 18시 ~ 2027.01.05. 14시)\n2026-11-24\n공공 마이데이터 연계 첨부파일 서비스 중단 안내 (2026년 12월 29일(화) 18:00~19:00)\n2026-12-29\n공지사항\n더보기\n현재 페이지\n2 / \n전체 페이지 수\n3\n멈춤\n\n기업 회원이신가요?구인 등록부터 고용 관리까지, 효율적인 인재 채용을 지원합니다.\n\n기업 서비스로 이동하기\n도우미\n맨위로\n패밀리사이트\n유관기관\n\n(27740) 충청북도 음성군 맹동면 태정로 6 한국고용정보원\n\n홈페이지 전산 이용 문의 1577-7114 (유료, 한국고용정보원 고객상담센터, 평일 09시 ~ 18시)\n\n고용·노동 분야 제도 문의 국번없이 1350 (유료, 고용노동부 고객상담센터, 평일 09시 ~ 18시)\n\n고용24는 통신판매중개자이며, 통신판매의 당사자가 아닙니다.\n상품(훈련), 상품(훈련)정보, 거래에 관한 의무와 책임은 판매자(훈련기관)에게 있습니다.\n\n이용안내\n원격지원\n이용약관\n개인정보처리방침\n이메일무단수집거부\n저작권보호정책\n오픈API 서비스\n사이트맵\n챗봇\n© Ministry of Employment and Labor, Korea Employment Information Service. All rights reserved.\n이 누리집은 고용노동부와 고용노동부 산하기관 한국고용정보원의 누리집 입니다."
   }
  }
 }
