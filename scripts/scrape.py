@@ -37,7 +37,8 @@ SOURCES = {
     "GBSA":           ["https://www.gbsa.or.kr/board/notice.do", "https://www.egbiz.or.kr/", "https://www.gbsa.or.kr/"],
     "경기테크노파크": ["https://pms.gtp.or.kr/web/business/webBusinessList.do", "https://www.gtp.or.kr/"],
     "고용노동부":     ["https://www.moel.go.kr/news/notice/noticeList.do"],
-    "고용24":         ["https://m.work24.go.kr/cm/c/b/1100/selectBbttList.do?currentPageNo=1", "https://m.work24.go.kr/cm/main.do"],
+    # 고용24 공지사항은 목록 주소만 열면 빈 화면이 나와 메인 화면에서 "공지사항 더보기"를 눌러 들어간다 (open_work24_notice)
+    "고용24":         ["https://www.work24.go.kr/cm/main.do", "https://m.work24.go.kr/cm/main.do"],
     "고용노동부_지원제도": ["https://www.moel.go.kr/info/govsupport/govsupportcon/govSupportConList.do"],
     "KHIDI":          ["https://www.khidi.or.kr/board?menuId=MENU01108", "https://www.khidi.or.kr/main"],
     # 교육 분야 (임직원·중소기업 교육, 사업주훈련, 의료기기 규제·인허가 교육)
@@ -72,6 +73,20 @@ def failed_sources():
             n = s.get("name", "")
             names.add("K-Startup_웹" if n == "K-Startup" else n.replace(" ", "_"))
     return names
+
+
+def open_work24_notice(page):
+    """고용24 메인 화면에서 공지사항 '더보기'를 눌러 공지 목록으로 이동한다. 실패하면 오류를 던진다.
+    (사이트가 브라우저 기본 기능을 덮어써서 locator 클릭은 동작하지 않아 evaluate로 누른다)"""
+    with page.expect_navigation(wait_until="domcontentloaded", timeout=30000):
+        page.evaluate("() => { document.querySelector('.notice a.btn_more').click(); }")
+    try:
+        page.wait_for_load_state("networkidle", timeout=15000)
+    except Exception:
+        pass
+    page.wait_for_timeout(2000)
+    if "공지사항" not in (page.title() or ""):
+        raise RuntimeError("공지사항 목록으로 이동하지 못함: " + (page.title() or "")[:80])
 
 
 args = [a for a in sys.argv[1:] if a != "--retry"]
@@ -118,6 +133,8 @@ with sync_playwright() as p:
                         page.wait_for_load_state("networkidle", timeout=15000)
                     except Exception:
                         pass
+                if name == "고용24":
+                    open_work24_notice(page)
                 links = []
                 for fr in page.frames:  # 프레임 안에 목록이 있는 사이트 대비
                     try:
